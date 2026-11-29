@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-28T19:18:03.631Z",
+  "lastUpdated": "2026-11-29T00:55:07.173Z",
   "week": 12,
   "summary": {
-    "total_players": 776,
-    "ir": 93,
-    "suspended": 1
+    "total_players": 774,
+    "ir": 94,
+    "suspended": 0
   },
   "ir": [
     {
@@ -305,19 +305,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "10226",
-      "source_id": "4368003",
-      "player_name": "Andrei Iosivas",
-      "position": "WR",
-      "team_abbr": "CIN",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Thumb",
-      "est_return_date": "2026-11-29",
-      "injury_comment": "Iosivas (thumb) is questionable for Sunday's game against the Saints."
     },
     {
       "player_id": "8800",
@@ -671,6 +658,19 @@
       "injury_comment": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports."
     },
     {
+      "player_id": "10214",
+      "source_id": "4426553",
+      "player_name": "Davis Allen",
+      "position": "TE",
+      "team_abbr": "LAR",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "The Rams placed Allen (ankle) on injured reserve Saturday."
+    },
+    {
       "player_id": "13597",
       "source_id": "4877717",
       "player_name": "Matthew Caldwell",
@@ -799,6 +799,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "5859",
+      "source_id": "4047646",
+      "player_name": "A.J. Brown",
+      "position": "WR",
+      "team_abbr": "NE",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports."
     },
     {
       "player_id": "8121",
@@ -1217,19 +1230,5 @@
       "injury_comment": null
     }
   ],
-  "suspended": [
-    {
-      "player_id": "6806",
-      "source_id": "4241985",
-      "player_name": "J.K. Dobbins",
-      "position": "RB",
-      "team_abbr": "DEN",
-      "injury_status": "news",
-      "injury_designation": "Suspension",
-      "injury_description": null,
-      "injury_detail": "Suspension",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "The Broncos placed Dobbins on the reserve/suspended list Wednesday, Zac Stevens of TheDNVR.com reports."
-    }
-  ]
+  "suspended": []
 }
