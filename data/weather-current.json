@@ -1,6 +1,6 @@
 {
   "week": 12,
-  "lastUpdated": "2026-11-28T17:59:07.836Z",
+  "lastUpdated": "2026-11-29T02:51:33.271Z",
   "games": [
     {
       "game_id": "401873079",
@@ -9,10 +9,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 76,
-        "wind": "5 mph SE",
+        "temp": 59,
+        "wind": "0 to 5 mph ESE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "1%"
+        "precipitation": "0%"
       }
     },
     {
@@ -38,10 +38,10 @@
       "stadium": "Highmark Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "23 mph W",
-        "conditions": "Slight Chance Rain Showers",
-        "precipitation": "17%"
+        "temp": 40,
+        "wind": "8 to 14 mph SW",
+        "conditions": "Chance Rain Showers",
+        "precipitation": "30%"
       }
     },
     {
@@ -51,10 +51,10 @@
       "stadium": "Acrisure Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 44,
-        "wind": "10 to 15 mph SW",
-        "conditions": "Partly Sunny",
-        "precipitation": "1%"
+        "temp": 33,
+        "wind": "6 mph S",
+        "conditions": "Mostly Clear",
+        "precipitation": "0%"
       }
     },
     {
@@ -98,10 +98,10 @@
       "stadium": "Hard Rock Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 81,
-        "wind": "3 to 7 mph E",
+        "temp": 80,
+        "wind": "3 to 8 mph E",
         "conditions": "Mostly Cloudy",
-        "precipitation": "5%"
+        "precipitation": "6%"
       }
     },
     {
@@ -128,9 +128,9 @@
       "is_dome": false,
       "weather": {
         "temp": 67,
-        "wind": "1 to 7 mph SE",
+        "wind": "2 to 9 mph SE",
         "conditions": "Cloudy",
-        "precipitation": "6%"
+        "precipitation": "8%"
       }
     },
     {
@@ -149,9 +149,9 @@
       "is_dome": false,
       "weather": {
         "temp": 66,
-        "wind": "7 to 17 mph SSE",
+        "wind": "8 to 18 mph SSE",
         "conditions": "Light Rain",
-        "precipitation": "98%"
+        "precipitation": "90%"
       }
     },
     {
@@ -161,7 +161,7 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 74,
+        "temp": 75,
         "wind": "5 to 10 mph ESE",
         "conditions": "Mostly Sunny",
         "precipitation": "4%"
@@ -174,10 +174,10 @@
       "stadium": "Raymond James Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 62,
-        "wind": "5 mph NNE",
-        "conditions": "Chance Showers And Thunderstorms",
-        "precipitation": "38%"
+        "temp": 65,
+        "wind": "3 mph N",
+        "conditions": "Scattered Rain Showers",
+        "precipitation": "39%"
       }
     }
   ]
