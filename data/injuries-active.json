@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-28T15:20:23.499Z",
+  "lastUpdated": "2026-11-29T02:55:30.544Z",
   "week": 12,
   "summary": {
-    "total_players": 777,
-    "questionable": 22,
-    "doubtful": 3,
-    "out": 46
+    "total_players": 774,
+    "questionable": 19,
+    "doubtful": 2,
+    "out": 45
   },
   "questionable": [
     {
@@ -22,19 +22,6 @@
       "injury_comment": "Long (ankle) is questionable for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports."
     },
     {
-      "player_id": "12473",
-      "source_id": "4683243",
-      "player_name": "Mitchell Evans",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Achilles",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "Evans (Achilles) was a limited participant at practice Friday."
-    },
-    {
       "player_id": "7531",
       "source_id": "4034948",
       "player_name": "Feleipe Franks",
@@ -45,46 +32,7 @@
       "injury_description": null,
       "injury_detail": "Wrist",
       "est_return_date": "2026-11-30",
-      "injury_comment": "Franks (wrist) was a limited participant at practice Friday."
-    },
-    {
-      "player_id": "12526",
-      "source_id": "4685472",
-      "player_name": "Tetairoa McMillan",
-      "position": "WR",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Foot",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "McMillan (foot) was not in uniform for the team stretch portion of Friday's practice, but he did suit up afterward, Joe Person of The Athletic reports."
-    },
-    {
-      "player_id": "7694",
-      "source_id": "4372780",
-      "player_name": "Tommy Tremble",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "Tremble (knee) remained a limited participant at practice Friday."
-    },
-    {
-      "player_id": "2505",
-      "source_id": "2576925",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "Waller (knee) practiced in a limited fashion Friday."
+      "injury_comment": "Franks (wrist) is questionable for Monday night's game against the Bucs."
     },
     {
       "player_id": "11560",
@@ -111,6 +59,19 @@
       "injury_detail": "Hamstring",
       "est_return_date": "2026-11-29",
       "injury_comment": "After not practicing Friday, Higgins (hamstring) is listed as questionable for Sunday's game against the Saints, Katherine Terrell of ESPN.com reports."
+    },
+    {
+      "player_id": "10226",
+      "source_id": "4368003",
+      "player_name": "Andrei Iosivas",
+      "position": "WR",
+      "team_abbr": "CIN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2026-11-29",
+      "injury_comment": "The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
     },
     {
       "player_id": "13346",
@@ -201,7 +162,7 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-03",
-      "injury_comment": "Higbee (chest) is considered week-to-week, though it's too early to tell if he may be available Thursday, Dec. 3, against the Chiefs, Adam Schefter of ESPN reports Friday."
+      "injury_comment": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports."
     },
     {
       "player_id": "5857",
@@ -292,7 +253,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2026-11-30",
-      "injury_comment": "Johnson did not participate in Friday's practice due to an illness."
+      "injury_comment": "Johnson (illness) is questionable for Monday night's game against the Panthers."
     }
   ],
   "doubtful": [
@@ -307,7 +268,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Loveland (knee) is slated to get a second opinion on his knee injury and won't be placed on injured reserve for now, though he is considered week-to-week, Adam Schefter of ESPN reports."
+      "injury_comment": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports."
     },
     {
       "player_id": "13380",
@@ -321,19 +282,6 @@
       "injury_detail": "Hamstring",
       "est_return_date": "2026-11-29",
       "injury_comment": "Thompson (hamstring) is listed as doubtful for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports."
-    },
-    {
-      "player_id": "10214",
-      "source_id": "4426553",
-      "player_name": "Davis Allen",
-      "position": "TE",
-      "team_abbr": "LAR",
-      "injury_status": "active",
-      "injury_designation": "Doubtful",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-03",
-      "injury_comment": "Allen is dealing with a high-ankle sprain, according to sources, Ian Rapoport of NFL Network reports."
     }
   ],
   "out": [
@@ -752,19 +700,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "5859",
-      "source_id": "4047646",
-      "player_name": "A.J. Brown",
-      "position": "WR",
-      "team_abbr": "NE",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Brown (hamstring) has been ruled out for Sunday's game against the Chargers, Doug Kyed of the Boston Herald reports."
     },
     {
       "player_id": "11564",
