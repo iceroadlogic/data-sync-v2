@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T21:31:52.921Z",
+  "lastUpdated": "2026-11-30T02:57:19.109Z",
   "week": 12,
   "summary": {
     "total_players": 774,
-    "questionable": 13,
+    "questionable": 20,
     "doubtful": 1,
-    "out": 64
+    "out": 68
   },
   "questionable": [
     {
@@ -35,17 +35,17 @@
       "injury_comment": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports."
     },
     {
-      "player_id": "13346",
-      "source_id": "4832800",
-      "player_name": "Denzel Boston",
-      "position": "WR",
-      "team_abbr": "CLE",
+      "player_id": "6770",
+      "source_id": "3915511",
+      "player_name": "Joe Burrow",
+      "position": "QB",
+      "team_abbr": "CIN",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Quadriceps",
-      "est_return_date": "2026-11-29",
-      "injury_comment": "Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a \"long shot\" to play, barring a surprise, Jeremy Fowler of ESPN.com reports."
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of the contest, according to Jay Morrison of SI.com."
     },
     {
       "player_id": "8167",
@@ -87,9 +87,9 @@
       "injury_comment": "Chiefs head coach Andy Reid said that Royals (ankle) won't participate in Sunday's practice, Sam McDowell of The Kansas City Star reports."
     },
     {
-      "player_id": "11604",
-      "source_id": "4432665",
-      "player_name": "Brock Bowers",
+      "player_id": "4995",
+      "source_id": "4045305",
+      "player_name": "Ian Thomas",
       "position": "TE",
       "team_abbr": "LV",
       "injury_status": "active",
@@ -97,7 +97,33 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-11-29",
-      "injury_comment": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports."
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "10234",
+      "source_id": "4362477",
+      "player_name": "Derius Davis",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports."
+    },
+    {
+      "player_id": "11647",
+      "source_id": "4430968",
+      "player_name": "Kimani Vidal",
+      "position": "RB",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Vidal (knee) is questionable to return to Sunday's game against the Patriots."
     },
     {
       "player_id": "3271",
@@ -110,7 +136,46 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-03",
-      "injury_comment": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports."
+      "injury_comment": "Higbee (chest) was spotted in pads during Sunday's practice session, Adam Grosbard of The Orange County Register reports."
+    },
+    {
+      "player_id": "11610",
+      "source_id": "4569603",
+      "player_name": "Malik Washington",
+      "position": "WR",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Washington (knee) won't return to Sunday's game against the Jets."
+    },
+    {
+      "player_id": "4177",
+      "source_id": "2991662",
+      "player_name": "Mack Hollins",
+      "position": "WR",
+      "team_abbr": "NE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers."
+    },
+    {
+      "player_id": "12481",
+      "source_id": "4696981",
+      "player_name": "Cam Skattebo",
+      "position": "RB",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Skattebo said he tweaked his calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports."
     },
     {
       "player_id": "4866",
@@ -176,6 +241,32 @@
       "injury_detail": "Illness",
       "est_return_date": "2026-11-30",
       "injury_comment": "Johnson (illness) is questionable for Monday night's game against the Panthers."
+    },
+    {
+      "player_id": "11650",
+      "source_id": "4426948",
+      "player_name": "Luke McCaffrey",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Neck",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "McCaffrey has cleared his concussion evaluation but will not return to Sunday's game against the Cardinals due to a stinger."
+    },
+    {
+      "player_id": "13301",
+      "source_id": "5081432",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Williams (knee) will undergo an MRI on Monday, John Keim of ESPN.com reports."
     }
   ],
   "doubtful": [
@@ -362,6 +453,45 @@
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
       "injury_comment": "Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports."
+    },
+    {
+      "player_id": "13346",
+      "source_id": "4832800",
+      "player_name": "Denzel Boston",
+      "position": "WR",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Quadriceps",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Boston (quadriceps) is inactive for Sunday's game against the Raiders."
+    },
+    {
+      "player_id": "12486",
+      "source_id": "4427238",
+      "player_name": "Dillon Gabriel",
+      "position": "QB",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Gabriel (coach's decision) is inactive for Sunday's game versus the Raiders but will serve as the Browns' emergency quarterback."
+    },
+    {
+      "player_id": "13306",
+      "source_id": "4431325",
+      "player_name": "Taylen Green",
+      "position": "QB",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "inactive"
     },
     {
       "player_id": "13435",
@@ -611,6 +741,32 @@
       "injury_comment": "Walker (groin) participated in Sunday's practice, according to Pete Sweeney of the Kansas City Star."
     },
     {
+      "player_id": "11604",
+      "source_id": "4432665",
+      "player_name": "Brock Bowers",
+      "position": "TE",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Bowers (ankle) is inactive for Sunday's game at Cleveland."
+    },
+    {
+      "player_id": "12541",
+      "source_id": "4432775",
+      "player_name": "Dont'e Thornton Jr.",
+      "position": "WR",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "inactive"
+    },
+    {
       "player_id": "6797",
       "source_id": "4038941",
       "player_name": "Justin Herbert",
@@ -674,19 +830,6 @@
       "injury_detail": "Coach's Decision",
       "est_return_date": "2026-12-06",
       "injury_comment": "Joly (coach's decision) is inactive for Sunday's matchup against the Jets, Alain Poupart of SI.com reports."
-    },
-    {
-      "player_id": "11610",
-      "source_id": "4569603",
-      "player_name": "Malik Washington",
-      "position": "WR",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Washington (knee) won't return to Sunday's game against the Jets."
     },
     {
       "player_id": "11056",

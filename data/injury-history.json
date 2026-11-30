@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:31:52.921Z",
+  "lastUpdated": "2026-11-30T02:57:19.109Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -3983,6 +3983,13 @@
           "date": "2026-11-08",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "NE"
         }
       ]
     },
@@ -6269,6 +6276,13 @@
           "date": "2026-11-21",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "LV"
         }
       ]
     },
@@ -10681,6 +10695,13 @@
           "date": "2026-09-20",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "CIN"
         }
       ]
     },
@@ -25846,6 +25867,13 @@
           "date": "2026-09-17",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "LAC"
         }
       ]
     },
@@ -30905,6 +30933,13 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "LV"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Ankle",
+          "team": "LV"
         }
       ]
     },
@@ -30971,6 +31006,13 @@
           "date": "2026-11-29",
           "from": "Healthy",
           "to": "Out",
+          "detail": "Knee",
+          "team": "MIA"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Out",
+          "to": "Questionable",
           "detail": "Knee",
           "team": "MIA"
         }
@@ -33484,6 +33526,19 @@
         }
       ]
     },
+    "11647": {
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "transitions": [
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "LAC"
+        }
+      ]
+    },
     "11648": {
       "name": "Kedon Slovis",
       "position": "QB",
@@ -33599,6 +33654,13 @@
           "date": "2026-10-05",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Neck",
+          "team": "WAS"
         }
       ]
     },
@@ -36956,6 +37018,13 @@
           "date": "2026-11-13",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Calf",
+          "team": "NYG"
         }
       ]
     },
@@ -37372,6 +37441,13 @@
           "date": "2026-11-16",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -41144,6 +41220,13 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -45408,6 +45491,19 @@
         }
       ]
     },
+    "13301": {
+      "name": "Antonio Williams",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "WAS"
+        }
+      ]
+    },
     "13302": {
       "name": "Adam Randall",
       "position": "RB",
@@ -45638,6 +45734,13 @@
           "date": "2026-11-16",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -46348,6 +46451,13 @@
           "from": "Healthy",
           "to": "Questionable",
           "detail": "Toe",
+          "team": "CLE"
+        },
+        {
+          "date": "2026-11-30",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Quadriceps",
           "team": "CLE"
         }
       ]
