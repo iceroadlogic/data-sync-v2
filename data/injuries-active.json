@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-11-30T18:53:15.456Z",
-  "week": 12,
+  "lastUpdated": "2026-12-01T09:36:41.190Z",
+  "week": 13,
   "summary": {
-    "total_players": 774,
+    "total_players": 779,
     "questionable": 20,
     "doubtful": 2,
-    "out": 39
+    "out": 41
   },
   "questionable": [
     {
-      "player_id": "7531",
-      "source_id": "4034948",
-      "player_name": "Feleipe Franks",
-      "position": "TE",
-      "team_abbr": "CAR",
+      "player_id": "13670",
+      "source_id": "4699354",
+      "player_name": "Harrison Wallace III",
+      "position": "WR",
+      "team_abbr": "ARI",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Wrist",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "Franks (wrist) is questionable for Monday night's game against Tampa Bay."
+      "injury_detail": "Quadriceps",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports."
     },
     {
       "player_id": "11560",
@@ -45,7 +45,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of the contest, according to Jay Morrison of SI.com."
+      "injury_comment": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
     },
     {
       "player_id": "11617",
@@ -71,7 +71,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Ian Rapoport of NFL Network reported Sunday that \"there's some hope\" that Watson (concussion) plays next Sunday at New Orleans."
+      "injury_comment": "Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but has already passed some of the testing since exiting Wednesday's 26-13 loss to the Rams, Rob Demovsky of ESPN.com reports."
     },
     {
       "player_id": "9480",
@@ -97,7 +97,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-03",
-      "injury_comment": "Chiefs head coach Andy Reid said that Royals (ankle) won't participate in Sunday's practice, Sam McDowell of The Kansas City Star reports."
+      "injury_comment": "Royals (ankle) did not participate in Monday's practice."
     },
     {
       "player_id": "4995",
@@ -126,19 +126,6 @@
       "injury_comment": "Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports."
     },
     {
-      "player_id": "11647",
-      "source_id": "4430968",
-      "player_name": "Kimani Vidal",
-      "position": "RB",
-      "team_abbr": "LAC",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Vidal (knee) is questionable to return to Sunday's game against the Patriots."
-    },
-    {
       "player_id": "3271",
       "source_id": "2573401",
       "player_name": "Tyler Higbee",
@@ -149,7 +136,20 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-03",
-      "injury_comment": "Higbee (chest) was spotted in pads during Sunday's practice session, Adam Grosbard of The Orange County Register reports."
+      "injury_comment": "Higbee (chest) was limited in Monday's practice, Sarah Barshop of ESPN.com reports."
+    },
+    {
+      "player_id": "8150",
+      "source_id": "4430737",
+      "player_name": "Kyren Williams",
+      "position": "RB",
+      "team_abbr": "LAR",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Toe",
+      "est_return_date": "2026-12-03",
+      "injury_comment": "Williams (toe) was deemed a limited participant in Monday's practice, Adam Caplan of SiriusXM NFL Radio reports."
     },
     {
       "player_id": "4177",
@@ -163,6 +163,19 @@
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
       "injury_comment": "Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers."
+    },
+    {
+      "player_id": "12545",
+      "source_id": "4360689",
+      "player_name": "Tyler Shough",
+      "position": "QB",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. \"We should know in the next day or so,\" Moore said."
     },
     {
       "player_id": "12481",
@@ -204,19 +217,6 @@
       "injury_comment": "Goedert (shoulder) had his right arm in a sling following Thursday's 39-38 victory over the Cowboys, Jimmy Kempski of PhillyVoice.com reports."
     },
     {
-      "player_id": "8129",
-      "source_id": "4360238",
-      "player_name": "Dameon Pierce",
-      "position": "RB",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
-    },
-    {
       "player_id": "7525",
       "source_id": "4241478",
       "player_name": "DeVonta Smith",
@@ -240,20 +240,20 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Samuel secured six of eight targets for 87 yards and rushed five times for 22 yards in the 49ers' 20-17 win over the Seahawks on Sunday. However, he suffered a shoulder injury late in the contest and didn't return, Harrison Rich and Eric Branch of the San Francisco Chronicle report."
+      "injury_comment": "Coach Kyle Shanahan noted Monday that Samuel (shoulder), who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN reports."
     },
     {
-      "player_id": "12485",
-      "source_id": "4608810",
-      "player_name": "Tez Johnson",
-      "position": "WR",
+      "player_id": "7567",
+      "source_id": "4371733",
+      "player_name": "Kenny Gainwell",
+      "position": "RB",
       "team_abbr": "TB",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Illness",
-      "est_return_date": "2026-11-30",
-      "injury_comment": "Johnson (illness) is questionable for Monday night's game against the Panthers."
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Gainwell is dealing with a shoulder injury and is questionable to return to Monday's matchup against Carolina."
     },
     {
       "player_id": "11650",
@@ -266,22 +266,22 @@
       "injury_description": null,
       "injury_detail": "Neck",
       "est_return_date": "2026-12-06",
-      "injury_comment": "McCaffrey has cleared his concussion evaluation but will not return to Sunday's game against the Cardinals due to a stinger."
+      "injury_comment": "Head coach Dan Quinn said Monday that McCaffrey will undergo tests on his neck after he sustained a stinger injury during the Commanders' 27-17 win over the Cardinals on Sunday, John Keim of ESPN.com reports."
     }
   ],
   "doubtful": [
     {
-      "player_id": "4017",
-      "source_id": "3122840",
-      "player_name": "Deshaun Watson",
-      "position": "QB",
-      "team_abbr": "CLE",
+      "player_id": "11647",
+      "source_id": "4430968",
+      "player_name": "Kimani Vidal",
+      "position": "RB",
+      "team_abbr": "LAC",
       "injury_status": "active",
       "injury_designation": "Doubtful",
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-06",
-      "injury_comment": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson was admitted to University Hospitals as a precaution and is slated to undergo further testing to determine the severity of his injury, Kelsey Russo of the Browns' official site reports."
+      "injury_comment": "Vidal is expected to be sidelined multiple weeks after suffering a sprained MCL in Sunday's loss to the Patriots, Adam Schefter of ESPN reports."
     },
     {
       "player_id": "13301",
@@ -292,7 +292,7 @@
       "injury_status": "active",
       "injury_designation": "Doubtful",
       "injury_description": null,
-      "injury_detail": "Knee",
+      "injury_detail": "Knee - Meniscus",
       "est_return_date": "2026-12-06",
       "injury_comment": "Williams is expected to have surgery on his meniscus in the coming days, Ian Rapoport of NFL Network reports."
     }
@@ -309,7 +309,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-06",
-      "injury_comment": "out"
+      "injury_comment": "Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports."
     },
     {
       "player_id": "11716",
@@ -364,6 +364,19 @@
       "injury_comment": "out"
     },
     {
+      "player_id": "13415",
+      "source_id": "4428993",
+      "player_name": "Haynes King",
+      "position": "QB",
+      "team_abbr": "CAR",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "King (coach's decision) is inactive but will operate as the emergency third quarterback against the Buccaneers on Monday, Darin Gantt of the Panthers' official site reports."
+    },
+    {
       "player_id": "10235",
       "source_id": "4426386",
       "player_name": "Roschon Johnson",
@@ -400,7 +413,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach Zac Taylor said after Sunday's 19-9 win over the Saints that the Bengals opted to make Higgins (hamstring) inactive for the contest in part due to the rainy conditions in Cincinnati, Ben Baby of ESPN.com reports. \"The smart thing to do was to sit him down,\" Taylor said."
+      "injury_comment": "Coach Zac Taylor noted Monday that  Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports."
     },
     {
       "player_id": "13346",
@@ -414,6 +427,19 @@
       "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-06",
       "injury_comment": "out"
+    },
+    {
+      "player_id": "4017",
+      "source_id": "3122840",
+      "player_name": "Deshaun Watson",
+      "position": "QB",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson was admitted to University Hospitals as a precaution and is slated to undergo further testing to determine the severity of his injury, Kelsey Russo of the Browns' official site reports."
     },
     {
       "player_id": "13435",
@@ -439,7 +465,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-07",
-      "injury_comment": "out"
+      "injury_comment": "Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough practice, Calvin Watkins of The Dallas Morning News reports."
     },
     {
       "player_id": "10225",
@@ -585,19 +611,6 @@
       "injury_comment": "out"
     },
     {
-      "player_id": "8151",
-      "source_id": "4567048",
-      "player_name": "Kenneth Walker III",
-      "position": "RB",
-      "team_abbr": "KC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Groin",
-      "est_return_date": "2026-12-03",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "11604",
       "source_id": "4432665",
       "player_name": "Brock Bowers",
@@ -621,7 +634,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "out"
+      "injury_comment": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports."
     },
     {
       "player_id": "9511",
@@ -645,9 +658,9 @@
       "injury_status": "active",
       "injury_designation": "Out",
       "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Thompson (hamstring) is inactive for Sunday's game against New England."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "11610",
@@ -764,7 +777,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "out"
+      "injury_comment": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports."
     },
     {
       "player_id": "12634",
@@ -777,7 +790,7 @@
       "injury_description": null,
       "injury_detail": "Groin",
       "est_return_date": "2026-12-06",
-      "injury_comment": "out"
+      "injury_comment": "49ers coach Kyle Shanahan said Monday that Watkins (groin) has a \"good chance\" to practice Wednesday, Nick Wagoner of ESPN.com reports."
     },
     {
       "player_id": "11651",
@@ -804,6 +817,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "6185",
+      "source_id": "3120590",
+      "player_name": "Easton Stick",
+      "position": "QB",
+      "team_abbr": "TB",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Stick (coach's decision) is inactive but will serve as the emergency third quarterback Monday night against the Panthers."
     }
   ]
 }
