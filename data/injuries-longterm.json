@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-01T00:38:08.431Z",
-  "week": 12,
+  "lastUpdated": "2026-12-02T09:45:15.175Z",
+  "week": 13,
   "summary": {
-    "total_players": 776,
-    "ir": 94,
+    "total_players": 778,
+    "ir": 97,
     "suspended": 0
   },
   "ir": [
@@ -148,7 +148,7 @@
       "injury_description": null,
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-27",
-      "injury_comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will reevaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports."
+      "injury_comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports."
     },
     {
       "player_id": "5008",
@@ -213,7 +213,7 @@
       "injury_description": null,
       "injury_detail": "Groin",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Brooks (groin) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Buccaneers, Mike Kaye of ESPN.com reports."
+      "injury_comment": "Panthers head coach Dave Canales said Tuesday that Brooks (groin) will be activated from injured reserve this week, Joe Person of The Athletic reports."
     },
     {
       "player_id": "8423",
@@ -263,9 +263,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Abdomen",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "The Bears designated Large (abdomen) to return from injured reserve, Courtney Cronin of ESPN.com reports."
     },
     {
       "player_id": "11299",
@@ -305,6 +305,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "4017",
+      "source_id": "3122840",
+      "player_name": "Deshaun Watson",
+      "position": "QB",
+      "team_abbr": "CLE",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Browns placed Watson (knee) on injured reserve Tuesday."
     },
     {
       "player_id": "8800",
@@ -762,6 +775,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "11610",
+      "source_id": "4569603",
+      "player_name": "Malik Washington",
+      "position": "WR",
+      "team_abbr": "MIA",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Dolphins placed Washington (knee) on injured reserve Tuesday."
+    },
+    {
       "player_id": "8161",
       "source_id": "4242512",
       "player_name": "Malik Willis",
@@ -1069,9 +1095,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "San Francisco head coach Kyle Shanahan said Wednesday that Stribling (ankle) is likely at least \"a couple weeks away\" from returning to practice, Harrison Rich of the San Francisco Chronicle reports. \"I don't know. I mean, nothing's changed,\" Shanahan said, regarding a timeline for the rookie receiver."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8698",
@@ -1121,9 +1147,22 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "The Seahawks placed Holani (knee) on injured reserve Monday, John Boyle of the team's official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
+    },
+    {
+      "player_id": "5854",
+      "source_id": "3924327",
+      "player_name": "Drew Lock",
+      "position": "QB",
+      "team_abbr": "SEA",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Elbow",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports."
     },
     {
       "player_id": "11618",
@@ -1199,9 +1238,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Calf",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Brown (calf) could return before the end of the 2026 season, Tashan Reed of The Washington Post reported Monday."
     },
     {
       "player_id": "5927",
