@@ -1,26 +1,13 @@
 {
-  "lastUpdated": "2026-12-02T12:21:00.047Z",
+  "lastUpdated": "2026-12-03T16:24:07.900Z",
   "week": 13,
   "summary": {
-    "total_players": 778,
-    "questionable": 42,
-    "doubtful": 2,
-    "out": 16
+    "total_players": 783,
+    "questionable": 57,
+    "doubtful": 3,
+    "out": 17
   },
   "questionable": [
-    {
-      "player_id": "13272",
-      "source_id": "4430841",
-      "player_name": "Carson Beck",
-      "position": "QB",
-      "team_abbr": "ARI",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Back",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports."
-    },
     {
       "player_id": "13670",
       "source_id": "4699354",
@@ -32,7 +19,7 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports."
+      "injury_comment": "Wallace (quadriceps) was a limited participant in Wednesday's practice, Darren Urban of the Cardinals' official site reports."
     },
     {
       "player_id": "7597",
@@ -48,19 +35,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "13320",
-      "source_id": "4870612",
-      "player_name": "Zachariah Branch",
-      "position": "WR",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
-    },
-    {
       "player_id": "8119",
       "source_id": "4361409",
       "player_name": "Jahan Dotson",
@@ -71,33 +45,20 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Dotson (hamstring) did not practice Wednesday."
     },
     {
-      "player_id": "10235",
-      "source_id": "4426386",
-      "player_name": "Roschon Johnson",
-      "position": "RB",
-      "team_abbr": "CHI",
+      "player_id": "2505",
+      "source_id": "2576925",
+      "player_name": "Darren Waller",
+      "position": "TE",
+      "team_abbr": "CAR",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Ankle",
+      "injury_detail": "Knee",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
-    },
-    {
-      "player_id": "11560",
-      "source_id": "4431611",
-      "player_name": "Caleb Williams",
-      "position": "QB",
-      "team_abbr": "CHI",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the Chicago Sun-Times reports."
+      "injury_comment": "Waller (knee) was a non-participant in Wednesday's practice, Darin Gantt of the Panthers' official site reports."
     },
     {
       "player_id": "6770",
@@ -110,7 +71,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Coach Zac Taylor said Monday that Burrow (ankle) will probably be \"pretty sore\" following Sunday's 19-9 win over the Saints, and when asked if there's any concern whether the QB will play this weekend in Cleveland, Taylor said not on his end, but he still wants to see how Burrow moves around at practice Wednesday, Kelsey Conway of The Cincinnati Enquirer reports."
+      "injury_comment": "Burrow (ankle) was listed as a limited participant on Wednesday's practice report, Ben Baby of ESPN.com reports."
     },
     {
       "player_id": "6801",
@@ -123,7 +84,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Coach Zac Taylor noted Monday that Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports."
+      "injury_comment": "Bengals head coach Zac Taylor said that Higgins (hamstring) won't practice Wednesday, Jay Morrison of SI.com reports."
     },
     {
       "player_id": "13346",
@@ -136,7 +97,20 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "The Browns listed Boston (quadriceps) as a non-participant in Wednesday's practice."
+    },
+    {
+      "player_id": "13298",
+      "source_id": "4870653",
+      "player_name": "KC Concepcion",
+      "position": "WR",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Concepcion (hamstring) was listed as a limited participant in practice Wednesday, Scott Petrak of the Elyria Chronicle-Telegram reports."
     },
     {
       "player_id": "11617",
@@ -147,9 +121,35 @@
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Thigh",
+      "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Corley sustained a thigh injury in Sunday's 16-13 loss to the Raiders."
+      "injury_comment": "Corley isn't in line to practice Wednesday due to a quad injury, Scott Petrak of the Elyria Chronicle-Telegram reports."
+    },
+    {
+      "player_id": "12506",
+      "source_id": "5083076",
+      "player_name": "Harold Fannin Jr.",
+      "position": "TE",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Fannin has been diagnosed with a concussion and won't practice Wednesday, Zac Jackson of The Athletic reports."
+    },
+    {
+      "player_id": "6783",
+      "source_id": "4241463",
+      "player_name": "Jerry Jeudy",
+      "position": "WR",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hip",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Jeudy (hip) was limited in Wednesday's practice, Daniel Oyefusi of ESPN.com reports."
     },
     {
       "player_id": "8110",
@@ -162,7 +162,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-07",
-      "injury_comment": "Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough, Calvin Watkins of The Dallas Morning News reports."
+      "injury_comment": "Ferguson (knee) worked off to the side at Wednesday's practice, Tommy Yarrish of the Cowboys' official site reports."
     },
     {
       "player_id": "10225",
@@ -178,6 +178,19 @@
       "injury_comment": "questionable"
     },
     {
+      "player_id": "12501",
+      "source_id": "4701936",
+      "player_name": "Matthew Golden",
+      "position": "WR",
+      "team_abbr": "GB",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Golden (ankle) was listed as a limited participant on Wednesday's injury report, Matt Schneidman of The Athletic reports."
+    },
+    {
       "player_id": "5850",
       "source_id": "4047365",
       "player_name": "Josh Jacobs",
@@ -188,7 +201,7 @@
       "injury_description": null,
       "injury_detail": "Finger",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Jacobs (finger) was listed as a limited participant in Wednesday's practice, Matt Schneidman of The Athletic reports."
     },
     {
       "player_id": "8167",
@@ -201,7 +214,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but already has passed some of the testing since exiting Wednesday's 26-13 loss to the Rams, Rob Demovsky of ESPN.com reports."
+      "injury_comment": "Watson was a limited participant in Wednesday's practice due to a concussion and a rib injury, Matt Schneidman of The Athletic reports."
     },
     {
       "player_id": "9504",
@@ -214,7 +227,20 @@
       "injury_description": null,
       "injury_detail": "Hip",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports."
+    },
+    {
+      "player_id": "11628",
+      "source_id": "4432708",
+      "player_name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Harrison (hamstring) was listed as a limited participant in Wednesday's practice."
     },
     {
       "player_id": "7568",
@@ -227,7 +253,59 @@
       "injury_description": null,
       "injury_detail": "Finger",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Jordan (finger/foot) was listed as a limited participant in Wednesday's practice."
+    },
+    {
+      "player_id": "5892",
+      "source_id": "4035538",
+      "player_name": "David Montgomery",
+      "position": "RB",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Foot",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Montgomery (foot) was listed as a limited participant  in Wednesday's practice."
+    },
+    {
+      "player_id": "11320",
+      "source_id": "4372716",
+      "player_name": "Nikko Remigio",
+      "position": "WR",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Remigio (concussion) did not participate in Wednesday's practice."
+    },
+    {
+      "player_id": "5947",
+      "source_id": "3916433",
+      "player_name": "Jakobi Meyers",
+      "position": "WR",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Meyers (ankle) was listed as a limited participant on Wednesday's injury report."
+    },
+    {
+      "player_id": "7536",
+      "source_id": "4244049",
+      "player_name": "Quintin Morris",
+      "position": "TE",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Morris (ankle) was a limited participant in Wednesday's practice."
     },
     {
       "player_id": "9480",
@@ -240,7 +318,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans."
+      "injury_comment": "Strange (concussion) did not practice Wednesday."
     },
     {
       "player_id": "12490",
@@ -253,7 +331,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Coach Liam Coen said Wednesday that Tuten (ankle/foot) \"won't do a ton over the course of the week,\" adding that the Jaguars will have a better idea of the running back's chances of playing Sunday against the Bears by Friday, Sara Walsh of NFL Network reports."
     },
     {
       "player_id": "9487",
@@ -266,20 +344,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
-    },
-    {
-      "player_id": "12505",
-      "source_id": "5082630",
-      "player_name": "Jalen Royals",
-      "position": "WR",
-      "team_abbr": "KC",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-03",
-      "injury_comment": "Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports."
+      "injury_comment": "Washington (shoulder) didn't practice Wednesday."
     },
     {
       "player_id": "4995",
@@ -305,7 +370,20 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Davis (concussion) has been ruled out for the remainder of Sunday's game against the Patriots, Noah Furtado of The Athletic reports."
+      "injury_comment": "Davis (concussion) did not participate in Wednesday's practice, Noah Furtado of The Athletic reports."
+    },
+    {
+      "player_id": "12509",
+      "source_id": "4686612",
+      "player_name": "Tre' Harris",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Harris (back) was a limited participant in Wednesday's practice."
     },
     {
       "player_id": "6797",
@@ -318,7 +396,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports."
+      "injury_comment": "Herbert (concussion) was listed as a limited participant in Wednesday's practice."
     },
     {
       "player_id": "9511",
@@ -331,7 +409,20 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Mitchell (knee) isn't participating in Wednesday's practice, Noah Furtado of The Athletic reports."
+    },
+    {
+      "player_id": "4033",
+      "source_id": "3123076",
+      "player_name": "David Njoku",
+      "position": "TE",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Njoku (shoulder) is not practicing Wednesday, Noah Furtado of The Athletic reports."
     },
     {
       "player_id": "13380",
@@ -344,33 +435,33 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Thompson (hamstring) was a limited participant in Thursday's practice."
     },
     {
-      "player_id": "3271",
-      "source_id": "2573401",
-      "player_name": "Tyler Higbee",
+      "player_id": "8172",
+      "source_id": "4367209",
+      "player_name": "Greg Dulcich",
       "position": "TE",
-      "team_abbr": "LAR",
+      "team_abbr": "MIA",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Chest",
-      "est_return_date": "2026-12-03",
-      "injury_comment": "Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports."
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Dulcich (knee) was limited at practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
     },
     {
-      "player_id": "8150",
-      "source_id": "4430737",
-      "player_name": "Kyren Williams",
+      "player_id": "12495",
+      "source_id": "4711533",
+      "player_name": "Ollie Gordon II",
       "position": "RB",
-      "team_abbr": "LAR",
+      "team_abbr": "MIA",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Toe",
-      "est_return_date": "2026-12-03",
-      "injury_comment": "Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports."
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports."
     },
     {
       "player_id": "11056",
@@ -383,7 +474,20 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Wayne (quadriceps) did not participate in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports."
+    },
+    {
+      "player_id": "13075",
+      "source_id": "4430656",
+      "player_name": "Myles Price",
+      "position": "WR",
+      "team_abbr": "MIN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Groin",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Price (groin) was a limited participant in Minnesota's practice Wednesday,Ben Goessling of The Minnesota Star Tribune reports."
     },
     {
       "player_id": "9756",
@@ -396,7 +500,7 @@
       "injury_description": null,
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Addison (thumb) was listed as a limited participant in Wednesday's practice, Ben Goessling of The Minnesota Star Tribune reports."
     },
     {
       "player_id": "4177",
@@ -409,7 +513,20 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers."
+      "injury_comment": "Hollins (ankle) was limited at practice Wednesday."
+    },
+    {
+      "player_id": "5857",
+      "source_id": "4036131",
+      "player_name": "Noah Fant",
+      "position": "TE",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Fant (calf) was a limited participant in Wednesday's practice, Jeff Nowak of The Big 870 New Orleans reports."
     },
     {
       "player_id": "7002",
@@ -422,7 +539,20 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "questionable"
+      "injury_comment": "Johnson (hamstring/wrist) was a limited participant in Wednesday's practice, Jeff Nowak of The Big 870 New Orleans reports."
+    },
+    {
+      "player_id": "11632",
+      "source_id": "4595348",
+      "player_name": "Malik Nabers",
+      "position": "WR",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Heel",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Nabers was not spotted at Wednesday's practice, Dan Duggan of The Athletic reports."
     },
     {
       "player_id": "12481",
@@ -435,7 +565,20 @@
       "injury_description": null,
       "injury_detail": "Calf",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Skattebo said he tweaked his right calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports."
+      "injury_comment": "Skattebo (calf) did not participate in Wednesday's practice, Dan Salomone of the Giants' official site reports."
+    },
+    {
+      "player_id": "2306",
+      "source_id": "2969939",
+      "player_name": "Jameis Winston",
+      "position": "QB",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Winston is dealing with a minor hamstring injury but is expected to be available for Sunday's game against the 49ers, Jordan Raanan of ESPN.com reports."
     },
     {
       "player_id": "4866",
@@ -448,20 +591,20 @@
       "injury_description": null,
       "injury_detail": "Neck",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Barkley suffered a stinger during Thursday's game in Dallas."
+      "injury_comment": "Barkley (neck) was listed as a limited participant on Wednesday's injury report."
     },
     {
-      "player_id": "5022",
-      "source_id": "3121023",
-      "player_name": "Dallas Goedert",
-      "position": "TE",
+      "player_id": "11577",
+      "source_id": "4431545",
+      "player_name": "Will Shipley",
+      "position": "RB",
       "team_abbr": "PHI",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Shoulder",
+      "injury_detail": "Foot",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Goedert (shoulder) had his right arm in a sling following Thursday's 39-38 victory over the Cowboys, Jimmy Kempski of PhillyVoice.com reports."
+      "injury_comment": "Shipley (foot) was a limited participant in Wednesday's practice."
     },
     {
       "player_id": "7525",
@@ -472,9 +615,35 @@
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Back",
+      "injury_detail": null,
       "est_return_date": "2026-12-06",
-      "injury_comment": "Smith (back) was seen limping badly in the locker room after Thursday's 39-38 win over the Cowboys, Martin Frank of the Delaware News Journal reports."
+      "injury_comment": "Smith wasn't spotted at Wednesday's practice after he fell hard on his tailbone midway through the fourth quarter of last Thursday's 39-38 win over the Cowboys, EJ Smith of The Philadelphia Inquirer reports."
+    },
+    {
+      "player_id": "2216",
+      "source_id": "16737",
+      "player_name": "Mike Evans",
+      "position": "WR",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Achilles",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) won't practice Wednesday in what amounts to a maintenance day, Cam Inman of The San Jose Mercury News reports."
+    },
+    {
+      "player_id": "7527",
+      "source_id": "4241464",
+      "player_name": "Mac Jones",
+      "position": "QB",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports."
     },
     {
       "player_id": "8183",
@@ -487,7 +656,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's ready to return to practice, Matt Barrows of The Athletic reports."
+      "injury_comment": "San Francisco head coach Kyle Shanahan said that Purdy (ankle) will take part in Wednesday's practice in a limited capacity, Matt Maiocco of NBC Sports Bay Area reports."
     },
     {
       "player_id": "5872",
@@ -500,7 +669,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Coach Kyle Shanahan noted Monday that Samuel, who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN.com reports."
+      "injury_comment": "Samuel (shoulder) isn't practicing Wednesday, Cam Inman of the Bay Area News Group reports."
     },
     {
       "player_id": "12634",
@@ -516,17 +685,30 @@
       "injury_comment": "49ers coach Kyle Shanahan said Monday that Watkins (groin) has a \"good chance\" to practice Wednesday, Nick Wagoner of ESPN.com reports."
     },
     {
-      "player_id": "7567",
-      "source_id": "4371733",
-      "player_name": "Kenny Gainwell",
-      "position": "RB",
-      "team_abbr": "TB",
+      "player_id": "12540",
+      "source_id": "4431268",
+      "player_name": "Chimere Dike",
+      "position": "WR",
+      "team_abbr": "TEN",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Gainwell is dealing with a shoulder injury and is questionable to return to Monday's matchup against Carolina."
+      "injury_comment": "Dike will miss Wednesday's practice due to a shoulder injury, Terry McCormick of TitanInsider.com reports."
+    },
+    {
+      "player_id": "13279",
+      "source_id": "4871023",
+      "player_name": "Carnell Tate",
+      "position": "WR",
+      "team_abbr": "TEN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Tate (shoulder/neck) was listed as a limited participant in Wednesday's practice."
     },
     {
       "player_id": "8135",
@@ -539,7 +721,20 @@
       "injury_description": null,
       "injury_detail": "Hip",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideout will \"be limited, for sure\" to begin Week 13 prep while he recovers from a hip injury, Zach Selby of the team's official site reports."
+      "injury_comment": "Burks (hip) was a limited participant in Wednesday's practice."
+    },
+    {
+      "player_id": "4663",
+      "source_id": "3068267",
+      "player_name": "Austin Ekeler",
+      "position": "RB",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Ekeler was a limited participant in Wednesday's practice due to knee and ankle injuries."
     },
     {
       "player_id": "11650",
@@ -552,10 +747,23 @@
       "injury_description": null,
       "injury_detail": "Neck",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach Dan Quinn said Monday that McCaffrey will undergo tests on his neck after he sustained a stinger injury during the Commanders' 27-17 win over the Cardinals on Sunday, John Keim of ESPN.com reports."
+      "injury_comment": "McCaffrey (neck) did not participate at the Commanders' practice Wednesday."
     }
   ],
   "doubtful": [
+    {
+      "player_id": "13272",
+      "source_id": "4430841",
+      "player_name": "Carson Beck",
+      "position": "QB",
+      "team_abbr": "ARI",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "Beck (back) won't practice Wednesday, and coach Mike LaFleur said the Cardinals are proceeding as if Kedon Slovis will start Sunday against the Eagles, Darren Urban of the Cardinals' official site reports."
+    },
     {
       "player_id": "11647",
       "source_id": "4430968",
@@ -565,22 +773,22 @@
       "injury_status": "active",
       "injury_designation": "Doubtful",
       "injury_description": null,
-      "injury_detail": "Knee",
+      "injury_detail": "Knee - MCL",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Vidal is expected to be sidelined multiple weeks after suffering a sprained MCL in Sunday's loss to the Patriots, Adam Schefter of ESPN reports."
+      "injury_comment": "Vidal (knee) isn't practicing Wednesday, Noah Furtado of The Athletic reports."
     },
     {
-      "player_id": "13301",
-      "source_id": "5081432",
-      "player_name": "Antonio Williams",
-      "position": "WR",
-      "team_abbr": "WAS",
+      "player_id": "5022",
+      "source_id": "3121023",
+      "player_name": "Dallas Goedert",
+      "position": "TE",
+      "team_abbr": "PHI",
       "injury_status": "active",
       "injury_designation": "Doubtful",
       "injury_description": null,
-      "injury_detail": "Knee - Meniscus",
+      "injury_detail": "Shoulder",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Williams is expected to undergo surgery on his meniscus in the coming days, and the Commanders are hopeful that he'll be able to return after missing \"just a few weeks,\" Ian Rapoport of NFL Network reports."
+      "injury_comment": "Goedert (shoulder) is expected to miss Sunday's game against the Cardinals and is considered week-to-week, Ian Rapoport of NFL Network reports."
     }
   ],
   "out": [
@@ -737,8 +945,8 @@
       "injury_designation": "Out",
       "injury_description": null,
       "injury_detail": "Shoulder - AC Joint",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports."
+      "est_return_date": "2027-12-27",
+      "injury_comment": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports."
     },
     {
       "player_id": "11895",
@@ -791,6 +999,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "13301",
+      "source_id": "5081432",
+      "player_name": "Antonio Williams",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee - Meniscus",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports."
     }
   ]
 }
