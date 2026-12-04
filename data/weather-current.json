@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "lastUpdated": "2026-12-03T12:18:47.686Z",
+  "lastUpdated": "2026-12-04T08:52:54.732Z",
   "games": [
     {
       "game_id": "401873096",
@@ -9,10 +9,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 68,
-        "wind": "5 to 10 mph SE",
-        "conditions": "Chance Light Rain",
-        "precipitation": "25%"
+        "temp": 52,
+        "wind": "5 mph NNW",
+        "conditions": "Mostly Clear",
+        "precipitation": "2%"
       }
     },
     {
@@ -30,10 +30,10 @@
       "stadium": "Soldier Field",
       "is_dome": false,
       "weather": {
-        "temp": 52,
-        "wind": "10 to 25 mph ENE",
+        "temp": 55,
+        "wind": "10 to 20 mph NE",
         "conditions": "Rain",
-        "precipitation": "96%"
+        "precipitation": "100%"
       }
     },
     {
@@ -43,10 +43,10 @@
       "stadium": "Huntington Bank Field",
       "is_dome": false,
       "weather": {
-        "temp": 59,
-        "wind": "3 to 13 mph SE",
-        "conditions": "Cloudy then Light Rain",
-        "precipitation": "78%"
+        "temp": 62,
+        "wind": "5 to 20 mph SE",
+        "conditions": "Mostly Cloudy then Light Rain",
+        "precipitation": "96%"
       }
     },
     {
@@ -56,8 +56,8 @@
       "stadium": "Nissan Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 73,
-        "wind": "5 to 20 mph S",
+        "temp": 74,
+        "wind": "10 to 20 mph S",
         "conditions": "Showers And Thunderstorms",
         "precipitation": "100%"
       }
@@ -77,10 +77,10 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 54,
-        "wind": "8 mph NE",
+        "temp": 56,
+        "wind": "9 mph E",
         "conditions": "Mostly Cloudy",
-        "precipitation": "11%"
+        "precipitation": "9%"
       }
     },
     {
@@ -90,9 +90,9 @@
       "stadium": "Raymond James Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 83,
+        "temp": 84,
         "wind": "3 to 8 mph SSE",
-        "conditions": "Sunny",
+        "conditions": "Patchy Fog then Sunny",
         "precipitation": "1%"
       }
     },
@@ -103,10 +103,10 @@
       "stadium": "Empower Field at Mile High",
       "is_dome": false,
       "weather": {
-        "temp": 35,
-        "wind": "2 to 10 mph NNE",
-        "conditions": "Snow Showers Likely",
-        "precipitation": "71%"
+        "temp": 37,
+        "wind": "3 to 12 mph NNE",
+        "conditions": "Light Snow Likely",
+        "precipitation": "73%"
       }
     },
     {
@@ -135,7 +135,7 @@
         "temp": 45,
         "wind": "3 to 7 mph NE",
         "conditions": "Partly Sunny",
-        "precipitation": "9%"
+        "precipitation": "7%"
       }
     },
     {
@@ -145,10 +145,10 @@
       "stadium": "Acrisure Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 49,
-        "wind": "13 to 16 mph S",
+        "temp": 52,
+        "wind": "14 to 17 mph S",
         "conditions": "Light Rain",
-        "precipitation": "99%"
+        "precipitation": "100%"
       }
     },
     {
@@ -158,10 +158,10 @@
       "stadium": "Lumen Field",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "3 mph S",
+        "temp": 49,
+        "wind": "5 mph S",
         "conditions": "Mostly Cloudy",
-        "precipitation": "12%"
+        "precipitation": "8%"
       }
     }
   ]
