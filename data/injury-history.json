@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:54:46.665Z",
+  "lastUpdated": "2026-12-05T03:29:27.766Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -8683,6 +8683,11 @@
           "to": "Questionable",
           "detail": "Foot",
           "team": "HOU"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -14420,6 +14425,11 @@
           "to": "Questionable",
           "detail": "Finger",
           "team": "HOU"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -20274,6 +20284,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Personal",
+          "team": "SF"
         }
       ]
     },
@@ -24081,6 +24098,13 @@
           "date": "2026-11-13",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Shoulder",
+          "team": "HOU"
         }
       ]
     },
@@ -24187,6 +24211,13 @@
           "date": "2026-12-02",
           "from": "Out",
           "to": "Questionable",
+          "detail": "Hip",
+          "team": "HOU"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Hip",
           "team": "HOU"
         }
@@ -28523,6 +28554,13 @@
           "date": "2026-12-03",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Concussion",
+          "team": "HOU"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Concussion",
           "team": "HOU"
         }
@@ -42422,6 +42460,11 @@
           "to": "Questionable",
           "detail": "Groin",
           "team": "SF"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -42699,6 +42742,18 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        }
+      ]
+    },
+    "12699": {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-05",
+          "from": "Healthy",
+          "to": "Out",
+          "team": "NYG"
         }
       ]
     },
@@ -49969,6 +50024,11 @@
           "to": "Questionable",
           "detail": "Quadriceps",
           "team": "ARI"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -50088,6 +50148,13 @@
           "date": "2026-10-19",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-05",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "DAL"
         }
       ]
     },
