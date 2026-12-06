@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-05T15:26:59.739Z",
+  "lastUpdated": "2026-12-06T03:06:25.625Z",
   "week": 13,
   "summary": {
     "total_players": 785,
-    "questionable": 34,
+    "questionable": 30,
     "doubtful": 0,
-    "out": 38
+    "out": 39
   },
   "questionable": [
     {
@@ -100,56 +100,17 @@
       "injury_comment": "Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN.com reports."
     },
     {
-      "player_id": "12506",
-      "source_id": "5083076",
-      "player_name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team_abbr": "CLE",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports."
-    },
-    {
-      "player_id": "13726",
-      "source_id": "4808759",
-      "player_name": "Camden Brown",
-      "position": "WR",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Illness",
-      "est_return_date": "2026-12-07",
-      "injury_comment": "questionable"
-    },
-    {
-      "player_id": "8110",
-      "source_id": "4242355",
-      "player_name": "Jake Ferguson",
-      "position": "TE",
-      "team_abbr": "DAL",
+      "player_id": "12489",
+      "source_id": "4568490",
+      "player_name": "RJ Harvey",
+      "position": "RB",
+      "team_abbr": "DEN",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Knee",
-      "est_return_date": "2026-12-07",
-      "injury_comment": "Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports."
-    },
-    {
-      "player_id": "10225",
-      "source_id": "4426485",
-      "player_name": "Jonathan Mingo",
-      "position": "WR",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-07",
-      "injury_comment": "Mingo (ankle) did not participate at the Cowboys' practice Thursday, Jon Machota of The Athletic reports."
+      "est_return_date": "2026-12-06",
+      "injury_comment": "The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports."
     },
     {
       "player_id": "12501",
@@ -201,7 +162,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Watson (concussion/rib) is practicing Friday and appears on track to clear the protocol for head injuries before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports."
+      "injury_comment": "Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports."
     },
     {
       "player_id": "11628",
@@ -214,7 +175,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Harrison (hamstring) is listed as questionable for Sunday night's game against the Steelers."
+      "injury_comment": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports."
     },
     {
       "player_id": "9502",
@@ -266,7 +227,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-06",
-      "injury_comment": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports."
+      "injury_comment": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports."
     },
     {
       "player_id": "4033",
@@ -319,6 +280,19 @@
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-06",
       "injury_comment": "Addison (thumb) is listed as questionable for Sunday's game against the Panthers."
+    },
+    {
+      "player_id": "8121",
+      "source_id": "4361432",
+      "player_name": "Romeo Doubs",
+      "position": "WR",
+      "team_abbr": "NE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports."
     },
     {
       "player_id": "11632",
@@ -399,43 +373,17 @@
       "injury_comment": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13."
     },
     {
-      "player_id": "8183",
-      "source_id": "4361741",
-      "player_name": "Brock Purdy",
-      "position": "QB",
-      "team_abbr": "SF",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Personal",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports."
-    },
-    {
-      "player_id": "4039",
-      "source_id": "2977187",
-      "player_name": "Cooper Kupp",
+      "player_id": "11618",
+      "source_id": "4430834",
+      "player_name": "Jalen McMillan",
       "position": "WR",
-      "team_abbr": "SEA",
+      "team_abbr": "TB",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Hip",
-      "est_return_date": "2026-12-07",
-      "injury_comment": "Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports."
-    },
-    {
-      "player_id": "13286",
-      "source_id": "4685512",
-      "player_name": "Jadarian Price",
-      "position": "RB",
-      "team_abbr": "SEA",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-07",
-      "injury_comment": "Price (knee) didn't participate in Friday's practice, John Boyle of the Seahawks' official site reports."
+      "injury_detail": "Knee - PCL",
+      "est_return_date": "2026-12-06",
+      "injury_comment": "The Buccaneers activated McMillan (knee) from injured reserve Saturday, but he remains questionable for Sunday's game against the Chargers."
     },
     {
       "player_id": "13279",
@@ -530,6 +478,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "8110",
+      "source_id": "4242355",
+      "player_name": "Jake Ferguson",
+      "position": "TE",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Ferguson (knee/ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports."
+    },
+    {
+      "player_id": "10225",
+      "source_id": "4426485",
+      "player_name": "Jonathan Mingo",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Mingo (ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports."
     },
     {
       "player_id": "8917",
@@ -714,19 +688,6 @@
       "injury_comment": "Davis (concussion) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
     },
     {
-      "player_id": "13380",
-      "source_id": "4685553",
-      "player_name": "Brenen Thompson",
-      "position": "WR",
-      "team_abbr": "LAC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Thompson (hamstring) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
-    },
-    {
       "player_id": "11647",
       "source_id": "4430968",
       "player_name": "Kimani Vidal",
@@ -896,6 +857,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "13286",
+      "source_id": "4685512",
+      "player_name": "Jadarian Price",
+      "position": "RB",
+      "team_abbr": "SEA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-07-01",
+      "injury_comment": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports."
+    },
+    {
       "player_id": "13047",
       "source_id": "4428943",
       "player_name": "Jacardia Wright",
@@ -907,19 +881,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "12540",
-      "source_id": "4431268",
-      "player_name": "Chimere Dike",
-      "position": "WR",
-      "team_abbr": "TEN",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Dike is slated to be placed on injured reserve due to a shoulder injury, Turron Davenport of ESPN.com reports."
     },
     {
       "player_id": "11650",
