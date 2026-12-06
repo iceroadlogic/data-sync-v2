@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T19:40:43.551Z",
+  "lastUpdated": "2026-12-06T01:20:25.340Z",
   "week": 13,
   "summary": {
     "total_players": 785,
-    "ir": 99,
+    "ir": 97,
     "suspended": 0
   },
   "ir": [
@@ -264,8 +264,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Large (abdomen) was a full participant in Wednesday's walkthrough practice."
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars."
     },
     {
       "player_id": "11299",
@@ -359,19 +359,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "12489",
-      "source_id": "4568490",
-      "player_name": "RJ Harvey",
-      "position": "RB",
-      "team_abbr": "DEN",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Harvey (knee), who was a full participant in Friday's practice, is listed as questionable for Sunday's game against the Dolphins."
-    },
-    {
       "player_id": "12735",
       "source_id": "4432208",
       "player_name": "Caleb Lohner",
@@ -420,8 +407,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Back",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Pacheco (back) is listed as questionable for Sunday's game in Atlanta."
+      "est_return_date": "2026-12-13",
+      "injury_comment": "The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports."
     },
     {
       "player_id": "10222",
@@ -658,6 +645,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "13380",
+      "source_id": "4685553",
+      "player_name": "Brenen Thompson",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "The Chargers placed Thompson (hamstring) on injured reserve Saturday."
+    },
+    {
       "player_id": "7610",
       "source_id": "4383351",
       "player_name": "Trey Lance",
@@ -853,19 +853,6 @@
       "injury_comment": "Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. \"We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,\" Vrabel said."
     },
     {
-      "player_id": "8121",
-      "source_id": "4361432",
-      "player_name": "Romeo Doubs",
-      "position": "WR",
-      "team_abbr": "NE",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports."
-    },
-    {
       "player_id": "12529",
       "source_id": "4432710",
       "player_name": "TreVeyon Henderson",
@@ -992,8 +979,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports."
+      "est_return_date": "2026-12-13",
+      "injury_comment": "The Giants didn't activate Tracy (hamstring) from injured reserve Saturday ahead of Sunday's game versus the 49ers."
     },
     {
       "player_id": "12539",
@@ -1018,8 +1005,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Bigsby (abdomen) is listed as doubtful for Sunday's game at Arizona."
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Bigsby (abdomen) has been ruled out for Sunday's game at Arizona."
     },
     {
       "player_id": "6904",
@@ -1191,17 +1178,17 @@
       "injury_comment": "Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports."
     },
     {
-      "player_id": "11618",
-      "source_id": "4430834",
-      "player_name": "Jalen McMillan",
+      "player_id": "12540",
+      "source_id": "4431268",
+      "player_name": "Chimere Dike",
       "position": "WR",
-      "team_abbr": "TB",
-      "injury_status": "day-to-day",
+      "team_abbr": "TEN",
+      "injury_status": "active",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - PCL",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "The Buccaneers are expected to active McMillan (knee/calf) from injured reserve ahead of Sunday's game against the Chargers, Tom Pelissero of Netflix reports."
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports."
     },
     {
       "player_id": "13422",
@@ -1241,19 +1228,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "7587",
-      "source_id": "4361577",
-      "player_name": "Dyami Brown",
-      "position": "WR",
-      "team_abbr": "WAS",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Calf",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Brown (calf) is questionable for Sunday's game against the Titans but is expected to be activated from injured reserve by the Commanders on Saturday, Cameron Wolfe of NFL Network reports."
     },
     {
       "player_id": "12641",
