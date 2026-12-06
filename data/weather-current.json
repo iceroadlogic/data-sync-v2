@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "lastUpdated": "2026-12-06T02:59:48.305Z",
+  "lastUpdated": "2026-12-06T21:39:20.696Z",
   "games": [
     {
       "game_id": "401873096",
@@ -9,10 +9,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 48,
-        "wind": "5 mph N",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "0%"
+        "temp": 68,
+        "wind": "5 mph WNW",
+        "conditions": "Sunny",
+        "precipitation": "2%"
       }
     },
     {
@@ -30,10 +30,10 @@
       "stadium": "Soldier Field",
       "is_dome": false,
       "weather": {
-        "temp": 50,
-        "wind": "5 to 20 mph NE",
+        "temp": 53,
+        "wind": "15 to 20 mph NNW",
         "conditions": "Rain",
-        "precipitation": "99%"
+        "precipitation": "77%"
       }
     },
     {
@@ -43,8 +43,8 @@
       "stadium": "Huntington Bank Field",
       "is_dome": false,
       "weather": {
-        "temp": 61,
-        "wind": "7 to 23 mph SE",
+        "temp": 62,
+        "wind": "21 mph S",
         "conditions": "Light Rain",
         "precipitation": "100%"
       }
@@ -58,8 +58,8 @@
       "weather": {
         "temp": 73,
         "wind": "15 mph SSW",
-        "conditions": "Showers And Thunderstorms",
-        "precipitation": "100%"
+        "conditions": "Chance Showers And Thunderstorms",
+        "precipitation": "32%"
       }
     },
     {
@@ -77,10 +77,10 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 55,
-        "wind": "7 to 10 mph E",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "7%"
+        "temp": 51,
+        "wind": "10 mph E",
+        "conditions": "Cloudy",
+        "precipitation": "2%"
       }
     },
     {
@@ -91,9 +91,9 @@
       "is_dome": false,
       "weather": {
         "temp": 84,
-        "wind": "3 to 8 mph SSE",
-        "conditions": "Patchy Fog then Sunny",
-        "precipitation": "1%"
+        "wind": "7 mph SSW",
+        "conditions": "Sunny",
+        "precipitation": "3%"
       }
     },
     {
@@ -104,9 +104,9 @@
       "is_dome": false,
       "weather": {
         "temp": 35,
-        "wind": "6 mph NNW",
-        "conditions": "Light Snow",
-        "precipitation": "88%"
+        "wind": "5 mph SW",
+        "conditions": "Mostly Cloudy",
+        "precipitation": "11%"
       }
     },
     {
@@ -132,10 +132,10 @@
       "stadium": "Gillette Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 46,
-        "wind": "3 to 7 mph NE",
+        "temp": 45,
+        "wind": "5 mph SE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "2%"
+        "precipitation": "0%"
       }
     },
     {
@@ -145,10 +145,10 @@
       "stadium": "Acrisure Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "17 mph S",
+        "temp": 42,
+        "wind": "15 to 20 mph S",
         "conditions": "Rain",
-        "precipitation": "100%"
+        "precipitation": "97%"
       }
     },
     {
@@ -159,9 +159,9 @@
       "is_dome": false,
       "weather": {
         "temp": 50,
-        "wind": "6 to 9 mph S",
+        "wind": "6 to 13 mph S",
         "conditions": "Mostly Cloudy then Chance Light Rain",
-        "precipitation": "32%"
+        "precipitation": "27%"
       }
     }
   ]
