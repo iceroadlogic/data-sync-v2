@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-06T21:36:10.356Z",
+  "lastUpdated": "2026-12-07T02:53:41.300Z",
   "week": 13,
   "summary": {
     "total_players": 785,
-    "questionable": 14,
+    "questionable": 13,
     "doubtful": 0,
-    "out": 64
+    "out": 67
   },
   "questionable": [
     {
@@ -44,7 +44,7 @@
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Head",
-      "est_return_date": "2026-12-06",
+      "est_return_date": "2026-12-13",
       "injury_comment": "Hooper is being evaluated for a possible concussion and is questionable to return to Sunday's game against the Lions, William McFadden of the Falcons' official site reports."
     },
     {
@@ -58,7 +58,20 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports."
+      "injury_comment": "Penix (back) is active for Sunday's Week 13 matchup against the Lions, Marc Raimondi of ESPN.com reports."
+    },
+    {
+      "player_id": "11560",
+      "source_id": "4431611",
+      "player_name": "Caleb Williams",
+      "position": "QB",
+      "team_abbr": "CHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Finger",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Williams said after Sunday's 27-9 win against the Jaguars that his injured right middle finger \"has not bothered me,\" but he'll continue to wear a splint or tape job for stability for an issue that'll take 4-to-6 weeks to subside, Chris Emma of 104.3 The Score Chicago reports."
     },
     {
       "player_id": "9221",
@@ -70,34 +83,8 @@
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Ankle",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Gibbs (ankle) finished with 17 carries for 34 yards and a touchdown to go with five receptions for 91 yards on five targets in Sunday's 20-12 win over the Falcons before exiting with 12:05 left in the fourth quarter."
-    },
-    {
-      "player_id": "11628",
-      "source_id": "4432708",
-      "player_name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "team_abbr": "HOU",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Harrison (hamstring) remains questionable for Sunday's game against the Steelers but is expected to play, Ian Rapoport of NFL Network reports."
-    },
-    {
-      "player_id": "9502",
-      "source_id": "4366031",
-      "player_name": "Tank Dell",
-      "position": "WR",
-      "team_abbr": "HOU",
-      "injury_status": "day-to-day",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Dell (shoulder) remains listed as questionable but is expected to play Sunday against the Steelers, Ian Rapoport of NFL Network reports."
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Lions head coach Dan Campbell said that Gibbs (ankle) was cleared to return to Sunday's 20-12 win over the Falcons in the fourth quarter but didn't check back into the contest for precautionary reasons, Dave Birkett of the Detroit Free Press reports."
     },
     {
       "player_id": "4995",
@@ -126,6 +113,19 @@
       "injury_comment": "Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports."
     },
     {
+      "player_id": "13429",
+      "source_id": "4714379",
+      "player_name": "Seydou Traore",
+      "position": "TE",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Traore (calf) has been ruled out for the remainder of Sunday's contest against the Broncos."
+    },
+    {
       "player_id": "13533",
       "source_id": "4698597",
       "player_name": "Barion Brown",
@@ -152,30 +152,17 @@
       "injury_comment": "Donaldson (knee) has been ruled out for the rest of Sunday's game against the Packers, Ross Jackson of WWL-TV reports."
     },
     {
-      "player_id": "7600",
-      "source_id": "4361411",
-      "player_name": "Pat Freiermuth",
-      "position": "TE",
+      "player_id": "7021",
+      "source_id": "4038815",
+      "player_name": "Rico Dowdle",
+      "position": "RB",
       "team_abbr": "PIT",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Illness",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Freiermuth (illness) is expected to play Sunday night against the Texans, Ian Rapoport of NFL Network reports."
-    },
-    {
-      "player_id": "6819",
-      "source_id": "4035687",
-      "player_name": "Michael Pittman Jr.",
-      "position": "WR",
-      "team_abbr": "PIT",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Foot",
-      "est_return_date": "2026-12-06",
-      "injury_comment": "Pittman (foot) is expected to play in Sunday night's 8:20 pm ET game against the Texans, Ian Rapoport of NFL Network reports."
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-14",
+      "injury_comment": "Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports."
     },
     {
       "player_id": "11566",
@@ -188,7 +175,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-13",
-      "injury_comment": "questionable"
+      "injury_comment": "Daniels' (ankle) is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports."
     }
   ],
   "doubtful": [],
@@ -269,7 +256,7 @@
       "injury_description": null,
       "injury_detail": "Coach's Decision",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Coleman is inactive for Sunday's game against the Patriots in a coach's decision."
+      "injury_comment": "Coleman will be active for the team's Week 14 matchup with the Packers, Lance Lysowski of The Buffalo News reports."
     },
     {
       "player_id": "13415",
@@ -503,7 +490,7 @@
       "injury_description": null,
       "injury_detail": "Hip",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Boutte (hip) has been ruled out for Sunday night's game against the Steelers."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "11588",
@@ -529,7 +516,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Remigio (concussion) has been ruled out for Sunday's game against the Steelers."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "13437",
@@ -894,6 +881,45 @@
       "injury_detail": "Coach's Decision",
       "est_return_date": "2026-12-13",
       "injury_comment": "Payton (coach's decision) is inactive but will serve as the Eagles' emergency third quarterback against the Cardinals on Sunday."
+    },
+    {
+      "player_id": "13289",
+      "source_id": "4714771",
+      "player_name": "Drew Allar",
+      "position": "QB",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-14",
+      "injury_comment": "Allar (coach's decision) is inactive but will serve as the Steelers' emergency third quarterback for Sunday night's matchup versus Houston."
+    },
+    {
+      "player_id": "13423",
+      "source_id": "5081508",
+      "player_name": "Eli Heidenreich",
+      "position": "RB",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-14",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13491",
+      "source_id": "5081338",
+      "player_name": "Kaden Wetjen",
+      "position": "WR",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-14",
+      "injury_comment": "inactive"
     },
     {
       "player_id": "12477",
