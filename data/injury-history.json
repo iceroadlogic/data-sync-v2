@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:57:02.908Z",
+  "lastUpdated": "2026-12-08T00:57:58.836Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -4920,6 +4920,19 @@
           "to": "IR",
           "detail": "Lower Leg",
           "team": "ARI"
+        }
+      ]
+    },
+    "4464": {
+      "name": "Nick Mullens",
+      "position": "QB",
+      "transitions": [
+        {
+          "date": "2026-12-08",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SEA"
         }
       ]
     },
@@ -24235,6 +24248,13 @@
           "date": "2025-12-28",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-08",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "NE"
         }
       ]
     },
@@ -25029,6 +25049,13 @@
           "date": "2026-12-06",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-08",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Thumb",
+          "team": "MIN"
         }
       ]
     },
@@ -39060,6 +39087,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-08",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "MIA"
         }
       ]
     },
@@ -49692,6 +49726,13 @@
           "to": "Questionable",
           "detail": "Calf",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-08",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Calf",
+          "team": "MIA"
         }
       ]
     },
@@ -50018,6 +50059,13 @@
           "date": "2026-12-06",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Knee",
+          "team": "NO"
+        },
+        {
+          "date": "2026-12-08",
+          "from": "Questionable",
+          "to": "Doubtful",
           "detail": "Knee",
           "team": "NO"
         }
