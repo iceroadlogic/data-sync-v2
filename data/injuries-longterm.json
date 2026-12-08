@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-08T00:57:58.836Z",
-  "week": 13,
+  "lastUpdated": "2026-12-08T22:47:32.414Z",
+  "week": 14,
   "summary": {
-    "total_players": 788,
-    "ir": 97,
+    "total_players": 787,
+    "ir": 98,
     "suspended": 0
   },
   "ir": [
@@ -408,7 +408,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-13",
-      "injury_comment": "The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports."
+      "injury_comment": "Lions head coach Dan Campbell said Tuesday that Pacheco (back) is \"in line to be activated\" from injured reserve if Jahmyr Gibbs (ankle) can't play Sunday versus the Titans, Dave Birkett of the Detroit Free Press reports."
     },
     {
       "player_id": "10222",
@@ -762,6 +762,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "13429",
+      "source_id": "4714379",
+      "player_name": "Seydou Traore",
+      "position": "TE",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2027-01-10",
+      "injury_comment": "ir"
+    },
+    {
       "player_id": "9226",
       "source_id": "4429160",
       "player_name": "De'Von Achane",
@@ -861,9 +874,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Illness",
-      "est_return_date": "2026-12-21",
-      "injury_comment": "Patriots head coach Mike Vrabel said Wednesday that Henderson (illness) is \"doing good\" and has been in the Patriots facility attending meetings and working out, Mark Daniels of MassLive.com reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "11371",
