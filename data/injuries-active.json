@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T18:57:02.908Z",
-  "week": 13,
+  "lastUpdated": "2026-12-08T06:55:33.511Z",
+  "week": 14,
   "summary": {
     "total_players": 786,
-    "questionable": 13,
-    "doubtful": 0,
-    "out": 40
+    "questionable": 14,
+    "doubtful": 1,
+    "out": 42
   },
   "questionable": [
     {
@@ -71,7 +71,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Tests have revealed that Gibbs suffered a low-ankle sprain during Sunday's 20-12 win over the Falcons, according to Adam Schefter of ESPN."
+      "injury_comment": "Gibbs was diagnosed with a low-ankle sprain after undergoing tests Monday, Adam Schefter and Ian Rapoport of ESPN report."
     },
     {
       "player_id": "4995",
@@ -110,33 +110,46 @@
       "injury_description": null,
       "injury_detail": "Toe",
       "est_return_date": "2026-12-13",
-      "injury_comment": "When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is is able to play, coach Sean McVay acknowledged Monday that the issue has \"limited the overall workload\" he's handled, Stu Jackson of the team's official site reports."
+      "injury_comment": "When asked whether Williams' toe injury is affecting the plays the Rams can call for him or how much the running back is able to play, head coach Sean McVay acknowledged Monday that the issue has \"limited the overall workload\" the running back has handled, Stu Jackson of the team's official site reports."
     },
     {
-      "player_id": "13429",
-      "source_id": "4714379",
-      "player_name": "Seydou Traore",
-      "position": "TE",
+      "player_id": "12495",
+      "source_id": "4711533",
+      "player_name": "Ollie Gordon II",
+      "position": "RB",
       "team_abbr": "MIA",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Calf",
+      "injury_detail": "Ankle",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Traore (calf) has been ruled out for the remainder of Sunday's contest against the Broncos."
+      "injury_comment": "Head coach Jeff Hafley said Monday that Gordon is dealing with a sore left ankle and will be evaluated on a day-to-day basis in Week 14, Travis Wingfield of the Dolphins' official site reports."
     },
     {
-      "player_id": "13533",
-      "source_id": "4698597",
-      "player_name": "Barion Brown",
+      "player_id": "9756",
+      "source_id": "4429205",
+      "player_name": "Jordan Addison",
       "position": "WR",
-      "team_abbr": "NO",
+      "team_abbr": "MIN",
+      "injury_status": "day-to-day",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2026-12-10",
+      "injury_comment": "Addison (thumb) was listed as a limited participant on Monday's estimated injury report."
+    },
+    {
+      "player_id": "9501",
+      "source_id": "4427095",
+      "player_name": "DeMario Douglas",
+      "position": "WR",
+      "team_abbr": "NE",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Brown (knee) has been ruled out for the remainder of Sunday's game against Green Bay, Ross Jackson of WWL-TV reports."
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-10",
+      "injury_comment": "Douglas (ankle) was listed as limited in Monday's walkthrough, Chad Graff of The Athletic reports."
     },
     {
       "player_id": "13277",
@@ -149,7 +162,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Donaldson (knee) has been ruled out for the rest of Sunday's game against the Packers, Ross Jackson of WWL-TV reports."
+      "injury_comment": "Saints coach Kellen Moore said Monday that Donaldson's knee injury isn't believed to be a long-term issue, but he could miss some time, Katherine Terrell of ESPN.com reports."
     },
     {
       "player_id": "7021",
@@ -162,7 +175,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-14",
-      "injury_comment": "Dowdle (concussion) has been ruled out for the rest of Sunday night's contest versus Houston, Burt Lauten of the team's official website reports."
+      "injury_comment": "Steelers head coach Mike McCarthy confirmed Monday that Dowdle is in \"good spirits\" after entering concussion protocol following Sunday's 13-10 win over the Texans, Nick Farabaugh of PennLive.com reports."
     },
     {
       "player_id": "11566",
@@ -175,10 +188,24 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Daniels, who is believed to have sustained a left ankle sprain during the first quarter of Sunday's 27-20 loss to the Titans, is slated to undergo an MRI on Monday, Ian Rapoport of NFL Network reports."
+      "injury_comment": "Commanders head coach Dan Quinn said that Daniels will practice this week an MRI on his left ankle came back clean Monday, Nicki Jhabvala of The Athletic reports."
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "player_id": "13533",
+      "source_id": "4698597",
+      "player_name": "Barion Brown",
+      "position": "WR",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Brown (knee) is expected to miss time after being injured in Sunday's loss to the Packers, Nick Underhill of NewOrleans.Football reports."
+    }
+  ],
   "out": [
     {
       "player_id": "13272",
@@ -191,7 +218,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-20",
-      "injury_comment": "out"
+      "injury_comment": "Cardinals coach Mike LaFleur reiterated Monday that Beck (back) should return to the lineup following the team's Week 14 bye, Dani Sureck of the Cardinals' official site reports."
     },
     {
       "player_id": "11716",
@@ -256,7 +283,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Higgins (hamstring) is inactive for Sunday's game against the Browns, Jay Morrison of SI.com reports."
+      "injury_comment": "Bengals head coach Zac Taylor was non-committal Monday when asked if Higgins (hamstring) will be able to play Sunday against the Chiefs, Kelsey Conway of the Cincinnati Enquirer reports. \"We'll see,\" Taylor said."
     },
     {
       "player_id": "11617",
@@ -295,7 +322,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Ferguson (knee/ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "10225",
@@ -308,7 +335,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Mingo (ankle) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "8917",
@@ -321,7 +348,7 @@
       "injury_description": null,
       "injury_detail": "Toe",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "9481",
@@ -493,6 +520,19 @@
       "injury_comment": "out"
     },
     {
+      "player_id": "13429",
+      "source_id": "4714379",
+      "player_name": "Seydou Traore",
+      "position": "TE",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Traore (calf) has been ruled out for next Sunday's game against the Bears, C. Isaiah Smalls II of the Miami Herald reports."
+    },
+    {
       "player_id": "11056",
       "source_id": "4430681",
       "player_name": "Jared Wayne",
@@ -516,7 +556,7 @@
       "injury_description": null,
       "injury_detail": "Groin",
       "est_return_date": "2026-12-10",
-      "injury_comment": "Price (groin) is inactive for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
+      "injury_comment": "Price (groin) did not participate in Monday's estimated practice."
     },
     {
       "player_id": "13890",
@@ -581,7 +621,7 @@
       "injury_description": null,
       "injury_detail": "Calf",
       "est_return_date": "2026-12-13",
-      "injury_comment": "out"
+      "injury_comment": "Giants head coach John Harbaugh said Monday that he's \"pretty optimistic\" about Skattebo's recovery from a calf injury and hopes he'll available to play Week 14 versus the Seahawks, Dan Duggan of The Athletic reports. \"Hopefully [Skattebo's return] will be [in Week 14],\" Harbaugh said. \"That's up in the air right now.\""
     },
     {
       "player_id": "12699",
@@ -633,7 +673,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-13",
-      "injury_comment": "out"
+      "injury_comment": "Head coach Kyle Shanahan said Monday that it's \"too early to tell\" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports."
     },
     {
       "player_id": "11651",
@@ -649,6 +689,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "4464",
+      "source_id": "3059989",
+      "player_name": "Nick Mullens",
+      "position": "QB",
+      "team_abbr": "SEA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback."
+    },
+    {
       "player_id": "13286",
       "source_id": "4685512",
       "player_name": "Jadarian Price",
@@ -659,7 +712,7 @@
       "injury_description": null,
       "injury_detail": "Knee - ACL",
       "est_return_date": "2027-02-15",
-      "injury_comment": "Price sustained a torn ACL in his knee during Thursday's practice and will require season-ending surgery, Tom Pelissero of Netflix reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "13047",
