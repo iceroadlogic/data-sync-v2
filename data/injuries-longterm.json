@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-08T22:47:32.414Z",
+  "lastUpdated": "2026-12-10T01:57:11.650Z",
   "week": 14,
   "summary": {
-    "total_players": 787,
-    "ir": 98,
+    "total_players": 793,
+    "ir": 101,
     "suspended": 0
   },
   "ir": [
@@ -99,6 +99,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "11559",
+      "source_id": "4360423",
+      "player_name": "Michael Penix Jr.",
+      "position": "QB",
+      "team_abbr": "ATL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports."
+    },
+    {
       "player_id": "8154",
       "source_id": "4241474",
       "player_name": "Brian Robinson Jr.",
@@ -107,9 +120,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports."
     },
     {
       "player_id": "7593",
@@ -186,8 +199,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the Bills Radio Network reports."
+      "est_return_date": "2026-12-19",
+      "injury_comment": "Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports."
     },
     {
       "player_id": "13353",
@@ -211,9 +224,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8423",
@@ -315,9 +328,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - ACL",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repair the torn ACL in his knee, Ian Rapoport and Adam Schefter of ESPN report."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8800",
@@ -328,9 +341,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Hip",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "11508",
@@ -368,8 +381,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Foot",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Lohner (foot) has been ruled out ahead of Sunday's game against the Dolphins, Aric DiLalla of the Broncos' official site reports."
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports."
     },
     {
       "player_id": "6588",
@@ -408,7 +421,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Lions head coach Dan Campbell said Tuesday that Pacheco (back) is \"in line to be activated\" from injured reserve if Jahmyr Gibbs (ankle) can't play Sunday versus the Titans, Dave Birkett of the Detroit Free Press reports."
+      "injury_comment": "Pacheco (back) was listed as a full participant in Wednesday's practice, Adam Schefter of ESPN reports."
     },
     {
       "player_id": "10222",
@@ -500,6 +513,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "5892",
+      "source_id": "4035538",
+      "player_name": "David Montgomery",
+      "position": "RB",
+      "team_abbr": "HOU",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Foot",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Montgomery (foot) was placed on injured reserve by the Texans on Wednesday."
     },
     {
       "player_id": "4054",
@@ -601,9 +627,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "The Chiefs placed Royals (ankle) on injured reserve Wednesday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "12455",
@@ -762,19 +788,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "13429",
-      "source_id": "4714379",
-      "player_name": "Seydou Traore",
-      "position": "TE",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Calf",
-      "est_return_date": "2027-01-10",
-      "injury_comment": "ir"
-    },
-    {
       "player_id": "9226",
       "source_id": "4429160",
       "player_name": "De'Von Achane",
@@ -786,6 +799,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "13429",
+      "source_id": "4714379",
+      "player_name": "Seydou Traore",
+      "position": "TE",
+      "team_abbr": "MIA",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Calf",
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Traore (calf) was placed on injured reserve Tuesday."
     },
     {
       "player_id": "8214",
@@ -824,7 +850,7 @@
       "injury_description": null,
       "injury_detail": "Groin",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Dolphins head coach Jeff Hafley said Monday that Willis (core) will be designated for return from injured reserve this week, Barry Jackson of the Miami Herald reports. \"He is progressing nicely,\" Hafley noted. \"Is he fully there and ready to play this week? I don't know yet. A lot of factors play into that.\""
+      "injury_comment": "Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
     },
     {
       "player_id": "13347",
@@ -861,9 +887,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. \"We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,\" Vrabel said."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "12529",
@@ -993,7 +1019,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Giants head coach John Harbaugh said Monday that he's \"pretty optimistic\" about Tracy's (hamstring) chances of returning from injured reserve this week but acknowledged that the running back's status for Sunday's game versus the Seahawks is \"up in the air right now,\" Dan Duggan of The Athletic reports."
+      "injury_comment": "Tracy (hamstring) practiced in a limited capacity Wednesday, Dan Salomone of the Giants' official site reports."
     },
     {
       "player_id": "12539",
@@ -1019,7 +1045,7 @@
       "injury_description": null,
       "injury_detail": "Abdomen",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Bigsby (abdomen) has been ruled out for Sunday's game at Arizona."
+      "injury_comment": "Bigsby (abdomen) was a full participant in Wednesday's practice."
     },
     {
       "player_id": "6904",
@@ -1108,9 +1134,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8698",
@@ -1176,6 +1202,19 @@
       "injury_detail": "Elbow",
       "est_return_date": "2027-02-15",
       "injury_comment": "Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports."
+    },
+    {
+      "player_id": "13286",
+      "source_id": "4685512",
+      "player_name": "Jadarian Price",
+      "position": "RB",
+      "team_abbr": "SEA",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports."
     },
     {
       "player_id": "7567",
