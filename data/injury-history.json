@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T01:57:11.650Z",
+  "lastUpdated": "2026-12-11T04:58:56.994Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -2083,6 +2083,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "MIN"
         }
       ]
     },
@@ -5141,6 +5148,19 @@
           "date": "2026-10-19",
           "from": "Out",
           "to": "Healthy"
+        }
+      ]
+    },
+    "4602": {
+      "name": "Robert Tonyan",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "PIT"
         }
       ]
     },
@@ -9231,6 +9251,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "JAX"
         }
       ]
     },
@@ -11130,6 +11157,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -11674,6 +11706,11 @@
           "to": "Questionable",
           "detail": "Hamstring",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -13721,6 +13758,13 @@
           "date": "2026-12-06",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Wrist",
+          "team": "CAR"
         }
       ]
     },
@@ -13946,6 +13990,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "JAX"
         }
       ]
     },
@@ -14485,6 +14536,11 @@
           "to": "Questionable",
           "detail": "Illness",
           "team": "LAR"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -15745,6 +15801,11 @@
           "to": "Questionable",
           "detail": "Illness",
           "team": "PHI"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -16484,6 +16545,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "CAR"
         }
       ]
     },
@@ -22074,6 +22142,13 @@
           "date": "2026-11-29",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "IND"
         }
       ]
     },
@@ -23233,6 +23308,13 @@
           "date": "2026-05-28",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "PIT"
         }
       ]
     },
@@ -23277,6 +23359,11 @@
           "to": "Questionable",
           "detail": "Concussion",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -30301,6 +30388,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -43055,6 +43147,19 @@
         }
       ]
     },
+    "12547": {
+      "name": "Kyle Williams",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NE"
+        }
+      ]
+    },
     "12634": {
       "name": "Jordan Watkins",
       "position": "WR",
@@ -43549,6 +43654,13 @@
           "date": "2026-10-30",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "MIN"
         }
       ]
     },
@@ -44129,6 +44241,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "MIN"
         }
       ]
     },
@@ -50488,6 +50607,13 @@
           "date": "2026-12-08",
           "from": "Questionable",
           "to": "Doubtful",
+          "detail": "Knee",
+          "team": "NO"
+        },
+        {
+          "date": "2026-12-11",
+          "from": "Doubtful",
+          "to": "Out",
           "detail": "Knee",
           "team": "NO"
         }
