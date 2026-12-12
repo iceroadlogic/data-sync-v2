@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-11T04:58:56.994Z",
+  "lastUpdated": "2026-12-12T04:45:30.946Z",
   "week": 14,
   "summary": {
     "total_players": 793,
-    "ir": 101,
+    "ir": 102,
     "suspended": 0
   },
   "ir": [
@@ -421,7 +421,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Pacheco (back) was a full participant in Thursday's practice, Tim Twentyman of the Lions' official site reports."
+      "injury_comment": "Pacheco (back) and Jahmyr Gibbs (ankle) are listed as questionable for Sunday's game against Tennessee."
     },
     {
       "player_id": "10222",
@@ -850,7 +850,7 @@
       "injury_description": null,
       "injury_detail": "Groin",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Willis (groin) remained a limited participant at practice Thursday, Marcel Louis-Jacques of ESPN.com reports."
+      "injury_comment": "Willis (groin) is listed as questionable for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
     },
     {
       "player_id": "13347",
@@ -874,9 +874,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Biceps",
+      "est_return_date": "2027-01-17",
+      "injury_comment": "Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports."
     },
     {
       "player_id": "5859",
@@ -944,6 +944,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "13277",
+      "source_id": "5081999",
+      "player_name": "CJ Donaldson",
+      "position": "RB",
+      "team_abbr": "NO",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-10",
+      "injury_comment": "The Saints are placing Donaldson (knee) on injured reserve, Mike Triplett of NewOrleans.Football reports."
+    },
+    {
       "player_id": "12480",
       "source_id": "4432731",
       "player_name": "Moliki Matavao",
@@ -991,9 +1004,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Knee - Meniscus",
+      "est_return_date": "2027-01-17",
+      "injury_comment": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports."
     },
     {
       "player_id": "6699",
@@ -1019,7 +1032,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Tracy (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports."
+      "injury_comment": "Tracy (hamstring) is listed as questionable for Sunday's game at Seattle, after head coach John Harbaugh said he expects the running back to play, Dan Duggan of The Athletic reports."
     },
     {
       "player_id": "12539",
@@ -1045,7 +1058,7 @@
       "injury_description": null,
       "injury_detail": "Abdomen",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Bigsby (abdomen) was a full participant in Wednesday's practice."
+      "injury_comment": "Bigsby (abdomen) is listed as questionable for Sunday's game against the Colts."
     },
     {
       "player_id": "6904",
@@ -1199,9 +1212,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Elbow",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "13286",
