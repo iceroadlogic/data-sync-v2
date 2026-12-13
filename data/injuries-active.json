@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-12T07:00:01.039Z",
+  "lastUpdated": "2026-12-13T05:33:08.196Z",
   "week": 14,
   "summary": {
-    "total_players": 793,
-    "questionable": 24,
+    "total_players": 792,
+    "questionable": 22,
     "doubtful": 2,
-    "out": 33
+    "out": 34
   },
   "questionable": [
     {
@@ -100,6 +100,19 @@
       "injury_comment": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports."
     },
     {
+      "player_id": "2750",
+      "source_id": "2580216",
+      "player_name": "DeAndre Carter",
+      "position": "WR",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans."
+    },
+    {
       "player_id": "9221",
       "source_id": "4429795",
       "player_name": "Jahmyr Gibbs",
@@ -111,6 +124,19 @@
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-13",
       "injury_comment": "Gibbs (ankle) is listed as questionable for Sunday's game against the Titans."
+    },
+    {
+      "player_id": "8205",
+      "source_id": "4361529",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans."
     },
     {
       "player_id": "5850",
@@ -139,19 +165,6 @@
       "injury_comment": "Dell (shoulder) is listed as questionable for Sunday's game against Washington after upgrading to full practice participation Friday."
     },
     {
-      "player_id": "13424",
-      "source_id": "4686468",
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "team_abbr": "IND",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "McGowan (hamstring) is listed as questionable for Sunday's game against the Eagles after he did not practice Friday."
-    },
-    {
       "player_id": "8489",
       "source_id": "4722908",
       "player_name": "Drew Ogletree",
@@ -165,32 +178,6 @@
       "injury_comment": "Ogletree (knee) is listed as questionable for Sunday's game against the Eagles."
     },
     {
-      "player_id": "5947",
-      "source_id": "3916433",
-      "player_name": "Jakobi Meyers",
-      "position": "WR",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-14",
-      "injury_comment": "Meyers (ankle) remained listed as limited at practice Friday."
-    },
-    {
-      "player_id": "7536",
-      "source_id": "4244049",
-      "player_name": "Quintin Morris",
-      "position": "TE",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-14",
-      "injury_comment": "Morris (ankle) was a limited participant at the Jaguars' practice Thursday."
-    },
-    {
       "player_id": "12490",
       "source_id": "4882093",
       "player_name": "Bhayshul Tuten",
@@ -201,20 +188,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-14",
-      "injury_comment": "Tuten (ankle) remained a limited participant on Friday's injury report."
-    },
-    {
-      "player_id": "9487",
-      "source_id": "4432620",
-      "player_name": "Parker Washington",
-      "position": "WR",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Shoulder - AC Joint",
-      "est_return_date": "2026-12-14",
-      "injury_comment": "Washington (shoulder) remained limited at practice Friday."
+      "injury_comment": "Tuten (ankle/foot) is listed as questionable for Monday's game versus the Steelers, Michael DiRocco of ESPN reports."
     },
     {
       "player_id": "11604",
@@ -243,17 +217,30 @@
       "injury_comment": "Harris (back) didn't practice Friday and is listed as listed as questionable for Sunday's game against the Raiders."
     },
     {
-      "player_id": "12860",
-      "source_id": "4426535",
-      "player_name": "Theo Wease Jr.",
-      "position": "WR",
-      "team_abbr": "LAC",
-      "injury_status": "practice-squad",
+      "player_id": "11655",
+      "source_id": "4360516",
+      "player_name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team_abbr": "NYG",
+      "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Groin",
+      "injury_detail": "Hamstring",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Wease (groin) is listed as questionable for Sunday's game against the Raiders."
+      "injury_comment": "Tracy (hamstring) was activated from injured reserve Saturday, but he remains questionable for Sunday's game at Seattle, Dan Salomone of the Giants' official site reports."
+    },
+    {
+      "player_id": "9225",
+      "source_id": "4429013",
+      "player_name": "Tank Bigsby",
+      "position": "RB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2026-12-13",
+      "injury_comment": "The Eagles activated Bigsby (abdomen) from injured reserve Saturday, but he remains questionable for Sunday's contest versus the Colts."
     },
     {
       "player_id": "7021",
@@ -264,22 +251,9 @@
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-14",
-      "injury_comment": "Dowdle (concussion) was a full participant at Friday's practice, Nick Farabaugh of PennLive.com reports."
-    },
-    {
-      "player_id": "4602",
-      "source_id": "2975674",
-      "player_name": "Robert Tonyan",
-      "position": "TE",
-      "team_abbr": "PIT",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2026-12-14",
-      "injury_comment": "Tonyan (illness) was a limited participant in Friday's practice, Teresa Varley of the Steelers' official site reports."
+      "injury_comment": "Dowdle (concussion/illness) is listed as questionable for Monday's game against the Jaguars, Mike DeFabo of The Athletic reports."
     },
     {
       "player_id": "2216",
@@ -292,7 +266,7 @@
       "injury_description": null,
       "injury_detail": "Achilles",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Evans (Achilles) is back at practice Friday, Matt Maiocco of NBC Sports Bay Area reports."
+      "injury_comment": "Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports."
     },
     {
       "player_id": "5872",
@@ -305,7 +279,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-13",
-      "injury_comment": "Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports."
+      "injury_comment": "Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports."
     },
     {
       "player_id": "4037",
@@ -533,6 +507,32 @@
       "injury_comment": "Colts head coach Shane Steichen said Friday that Mallory (hamstring) won't play Sunday against the Eagles, Kevin Bowen of 107.5 The Fan Indianapolis reports."
     },
     {
+      "player_id": "13424",
+      "source_id": "4686468",
+      "player_name": "Seth McGowan",
+      "position": "RB",
+      "team_abbr": "IND",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "McGowan (hamstring) has been downgraded to out for Sunday's game against the Eagles."
+    },
+    {
+      "player_id": "9487",
+      "source_id": "4432620",
+      "player_name": "Parker Washington",
+      "position": "WR",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Shoulder - AC Joint",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Washington (shoulder) has been ruled out for Monday's game against the Steelers, Ryan O'Halloran of The Florida Times-Union reports."
+    },
+    {
       "player_id": "11647",
       "source_id": "4430968",
       "player_name": "Kimani Vidal",
@@ -752,19 +752,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "11650",
-      "source_id": "4426948",
-      "player_name": "Luke McCaffrey",
-      "position": "WR",
-      "team_abbr": "WAS",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Neck",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports."
     },
     {
       "player_id": "13301",
