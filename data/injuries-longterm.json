@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-12T04:45:30.946Z",
+  "lastUpdated": "2026-12-13T03:31:50.655Z",
   "week": 14,
   "summary": {
-    "total_players": 793,
-    "ir": 102,
+    "total_players": 792,
+    "ir": 100,
     "suspended": 0
   },
   "ir": [
@@ -161,7 +161,7 @@
       "injury_description": null,
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-27",
-      "injury_comment": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports."
+      "injury_comment": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports."
     },
     {
       "player_id": "5008",
@@ -277,8 +277,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars."
+      "est_return_date": "2026-12-19",
+      "injury_comment": "Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami."
     },
     {
       "player_id": "11299",
@@ -409,19 +409,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "8205",
-      "source_id": "4361529",
-      "player_name": "Isiah Pacheco",
-      "position": "RB",
-      "team_abbr": "DET",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Back",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Pacheco (back) and Jahmyr Gibbs (ankle) are listed as questionable for Sunday's game against Tennessee."
     },
     {
       "player_id": "10222",
@@ -849,8 +836,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Groin",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Willis (groin) is listed as questionable for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
+      "est_return_date": "2026-12-20",
+      "injury_comment": "The Dolphins didn't activate Willis (groin) from injured reserve Saturday."
     },
     {
       "player_id": "13347",
@@ -1005,8 +992,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Knee - Meniscus",
-      "est_return_date": "2027-01-17",
-      "injury_comment": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports."
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Giants head coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports."
     },
     {
       "player_id": "6699",
@@ -1022,19 +1009,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "11655",
-      "source_id": "4360516",
-      "player_name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "team_abbr": "NYG",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Tracy (hamstring) is listed as questionable for Sunday's game at Seattle, after head coach John Harbaugh said he expects the running back to play, Dan Duggan of The Athletic reports."
-    },
-    {
       "player_id": "12539",
       "source_id": "4429105",
       "player_name": "Arian Smith",
@@ -1046,19 +1020,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "9225",
-      "source_id": "4429013",
-      "player_name": "Tank Bigsby",
-      "position": "RB",
-      "team_abbr": "PHI",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-13",
-      "injury_comment": "Bigsby (abdomen) is listed as questionable for Sunday's game against the Colts."
     },
     {
       "player_id": "6904",
@@ -1306,6 +1267,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "11650",
+      "source_id": "4426948",
+      "player_name": "Luke McCaffrey",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Neck",
+      "est_return_date": "2027-01-10",
+      "injury_comment": "The Commanders placed McCaffrey (neck) on injured reserve Saturday."
     },
     {
       "player_id": "5927",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T04:45:30.946Z",
+  "lastUpdated": "2026-12-13T03:31:50.655Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -1939,6 +1939,13 @@
           "date": "2026-03-24",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "DET"
         }
       ]
     },
@@ -5166,6 +5173,11 @@
           "to": "Questionable",
           "detail": "Illness",
           "team": "PIT"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -9270,6 +9282,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -14024,6 +14041,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -21070,6 +21092,13 @@
           "from": "Healthy",
           "to": "IR",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "IR",
+          "to": "Questionable",
+          "detail": "Back",
+          "team": "DET"
         }
       ]
     },
@@ -23015,6 +23044,13 @@
           "to": "IR",
           "detail": "Abdomen",
           "team": "PHI"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "IR",
+          "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "PHI"
         }
       ]
     },
@@ -23939,6 +23975,13 @@
           "from": "Out",
           "to": "Questionable",
           "detail": "Shoulder",
+          "team": "JAX"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Shoulder - AC Joint",
           "team": "JAX"
         }
       ]
@@ -35267,6 +35310,13 @@
           "to": "Out",
           "detail": "Neck",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Neck",
+          "team": "WAS"
         }
       ]
     },
@@ -35454,6 +35504,13 @@
           "date": "2026-10-27",
           "from": "Out",
           "to": "IR",
+          "detail": "Hamstring",
+          "team": "NYG"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "IR",
+          "to": "Questionable",
           "detail": "Hamstring",
           "team": "NYG"
         }
@@ -44590,6 +44647,11 @@
           "to": "Questionable",
           "detail": "Groin",
           "team": "LAC"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -50388,6 +50450,13 @@
           "date": "2026-12-08",
           "from": "Out",
           "to": "Questionable",
+          "detail": "Hamstring",
+          "team": "IND"
+        },
+        {
+          "date": "2026-12-13",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Hamstring",
           "team": "IND"
         }
