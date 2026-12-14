@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T03:31:50.655Z",
+  "lastUpdated": "2026-12-14T04:46:49.602Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -904,6 +904,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CHI"
         }
       ]
     },
@@ -1112,6 +1119,13 @@
           "date": "2026-11-16",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SF"
         }
       ]
     },
@@ -1338,6 +1352,11 @@
           "to": "Questionable",
           "detail": "Achilles",
           "team": "SF"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -1835,6 +1854,13 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "CAR"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Knee",
+          "team": "CAR"
         }
       ]
     },
@@ -1944,6 +1970,13 @@
           "date": "2026-12-13",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "DET"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Abdomen",
           "team": "DET"
         }
@@ -3515,6 +3548,13 @@
           "to": "Questionable",
           "detail": "Shoulder",
           "team": "TB"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Shoulder",
+          "team": "TB"
         }
       ]
     },
@@ -3656,6 +3696,13 @@
           "date": "2026-11-13",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Hamstring",
+          "team": "KC"
         }
       ]
     },
@@ -4844,6 +4891,13 @@
           "date": "2026-11-16",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYJ"
         }
       ]
     },
@@ -4995,6 +5049,13 @@
           "date": "2026-12-08",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SEA"
         }
       ]
     },
@@ -8266,6 +8327,11 @@
           "to": "Questionable",
           "detail": "Finger",
           "team": "GB"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -8766,6 +8832,11 @@
           "to": "Questionable",
           "detail": "Shoulder",
           "team": "SF"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -10230,6 +10301,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAC"
         }
       ]
     },
@@ -10555,6 +10633,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "TB"
         }
       ]
     },
@@ -10816,6 +10901,26 @@
           "date": "2026-10-23",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Toe",
+          "team": "IND"
+        }
+      ]
+    },
+    "6451": {
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "CHI"
         }
       ]
     },
@@ -11478,6 +11583,13 @@
           "date": "2026-12-10",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Knee",
+          "team": "CHI"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Knee",
           "team": "CHI"
         }
@@ -13219,6 +13331,13 @@
           "date": "2026-11-11",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "NYG"
         }
       ]
     },
@@ -13809,6 +13928,11 @@
           "to": "Questionable",
           "detail": "Wrist",
           "team": "CAR"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -14439,6 +14563,11 @@
           "to": "Questionable",
           "detail": "Foot",
           "team": "ATL"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -14822,6 +14951,13 @@
           "date": "2026-12-05",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "HOU"
         }
       ]
     },
@@ -15144,6 +15280,13 @@
           "to": "Doubtful",
           "detail": "Illness",
           "team": "BAL"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Doubtful",
+          "to": "Out",
+          "detail": "Illness",
+          "team": "BAL"
         }
       ]
     },
@@ -15348,6 +15491,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DEN"
         }
       ]
     },
@@ -15474,6 +15624,13 @@
           "date": "2026-12-06",
           "from": "IR",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "WAS"
         }
       ]
     },
@@ -17295,6 +17452,13 @@
           "date": "2026-11-30",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "IND"
         }
       ]
     },
@@ -21099,6 +21263,11 @@
           "to": "Questionable",
           "detail": "Back",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -21633,6 +21802,13 @@
           "date": "2026-11-30",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYJ"
         }
       ]
     },
@@ -22239,6 +22415,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "IND"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -22965,6 +23146,13 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Ankle",
+          "team": "DET"
         }
       ]
     },
@@ -23051,6 +23239,11 @@
           "to": "Questionable",
           "detail": "Abdomen",
           "team": "PHI"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -23621,6 +23814,13 @@
           "date": "2026-09-09",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Knee",
+          "team": "GB"
         }
       ]
     },
@@ -24733,6 +24933,11 @@
           "to": "Questionable",
           "detail": "Shoulder",
           "team": "HOU"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -29086,6 +29291,13 @@
           "date": "2026-02-10",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ribs",
+          "team": "NE"
         }
       ]
     },
@@ -29816,6 +30028,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAC"
         }
       ]
     },
@@ -31159,6 +31378,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "GB"
         }
       ]
     },
@@ -31862,6 +32088,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYG"
         }
       ]
     },
@@ -32427,6 +32660,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "LV"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -32551,6 +32789,13 @@
           "date": "2026-09-09",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SF"
         }
       ]
     },
@@ -33788,6 +34033,13 @@
           "date": "2026-09-16",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "BAL"
         }
       ]
     },
@@ -35513,6 +35765,11 @@
           "to": "Questionable",
           "detail": "Hamstring",
           "team": "NYG"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -35750,6 +36007,13 @@
           "date": "2026-11-22",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ribs",
+          "team": "DET"
         }
       ]
     },
@@ -38579,6 +38843,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SF"
         }
       ]
     },
@@ -38978,6 +39249,13 @@
           "date": "2026-10-31",
           "from": "IR",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "LV"
         }
       ]
     },
@@ -39704,6 +39982,13 @@
           "date": "2026-12-12",
           "from": "Questionable",
           "to": "Doubtful",
+          "detail": "Ankle",
+          "team": "MIA"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Doubtful",
+          "to": "Out",
           "detail": "Ankle",
           "team": "MIA"
         }
@@ -40458,6 +40743,13 @@
           "date": "2026-09-08",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -40966,6 +41258,13 @@
           "date": "2026-12-10",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Back",
+          "team": "LAC"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Back",
           "team": "LAC"
         }
@@ -43128,6 +43427,13 @@
           "date": "2026-11-30",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -44613,6 +44919,19 @@
         }
       ]
     },
+    "12848": {
+      "name": "Josh Kelly",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "HOU"
+        }
+      ]
+    },
     "12860": {
       "name": "Theo Wease Jr.",
       "position": "WR",
@@ -45131,6 +45450,19 @@
         }
       ]
     },
+    "13011": {
+      "name": "Brennan Presley",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
+        }
+      ]
+    },
     "13047": {
       "name": "Jacardia Wright",
       "position": "RB",
@@ -45493,6 +45825,13 @@
           "date": "2026-11-05",
           "from": "IR",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -46402,6 +46741,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
         }
       ]
     },
@@ -47559,6 +47905,13 @@
           "date": "2026-11-21",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Quadriceps",
+          "team": "MIA"
         }
       ]
     },
@@ -47783,6 +48136,13 @@
           "date": "2026-11-30",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "BAL"
         }
       ]
     },
@@ -47969,6 +48329,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -48035,6 +48402,13 @@
           "date": "2026-10-26",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "HOU"
         }
       ]
     },
@@ -48405,6 +48779,13 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -48764,6 +49145,13 @@
           "date": "2026-12-12",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "CLE"
         }
       ]
     },
@@ -49504,6 +49892,13 @@
           "date": "2026-11-30",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "BUF"
         }
       ]
     },
@@ -49642,6 +50037,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "KC"
         }
       ]
     },
@@ -50008,6 +50410,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CAR"
         }
       ]
     },
@@ -50174,6 +50583,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "WAS"
         }
       ]
     },
@@ -50224,6 +50640,13 @@
           "date": "2026-08-19",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NO"
         }
       ]
     },
@@ -50672,6 +51095,13 @@
           "date": "2026-11-14",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "MIA"
         }
       ]
     },
@@ -51098,6 +51528,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "WAS"
         }
       ]
     },
@@ -51236,6 +51673,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DEN"
         }
       ]
     },
@@ -51419,6 +51863,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ATL"
         }
       ]
     },
@@ -51453,6 +51904,19 @@
           "date": "2026-07-27",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "13621": {
+      "name": "Dillon Bell",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-14",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
