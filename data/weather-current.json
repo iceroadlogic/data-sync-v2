@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "lastUpdated": "2026-12-15T07:23:15.689Z",
+  "lastUpdated": "2026-12-15T15:20:36.554Z",
   "games": [
     {
       "game_id": "401873124",
@@ -23,9 +23,9 @@
       "is_dome": false,
       "weather": {
         "temp": 44,
-        "wind": "5 mph NW",
+        "wind": "0 to 5 mph NW",
         "conditions": "Mostly Sunny",
-        "precipitation": "1%"
+        "precipitation": "0%"
       }
     },
     {
@@ -77,7 +77,7 @@
         "temp": 46,
         "wind": "2 to 7 mph W",
         "conditions": "Mostly Sunny",
-        "precipitation": "4%"
+        "precipitation": "7%"
       }
     },
     {
@@ -184,10 +184,10 @@
       "stadium": "GEHA Field at Arrowhead Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 60,
-        "wind": "9 to 18 mph S",
-        "conditions": "Mostly Sunny",
-        "precipitation": "0%"
+        "temp": 44,
+        "wind": "15 mph SSW",
+        "conditions": "Partly Cloudy",
+        "precipitation": "2%"
       }
     }
   ]
