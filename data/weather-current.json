@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "lastUpdated": "2026-12-16T04:40:34.944Z",
+  "lastUpdated": "2026-12-16T19:48:14.675Z",
   "games": [
     {
       "game_id": "401873124",
@@ -10,7 +10,7 @@
       "is_dome": false,
       "weather": {
         "temp": 76,
-        "wind": "5 mph NW",
+        "wind": "5 mph NNW",
         "conditions": "Sunny",
         "precipitation": "0%"
       }
@@ -22,7 +22,7 @@
       "stadium": "Lincoln Financial Field",
       "is_dome": false,
       "weather": {
-        "temp": 44,
+        "temp": 43,
         "wind": "0 to 5 mph NW",
         "conditions": "Mostly Sunny",
         "precipitation": "0%"
@@ -35,10 +35,10 @@
       "stadium": "Highmark Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 27,
-        "wind": "2 to 7 mph SW",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "11%"
+        "temp": 28,
+        "wind": "3 to 9 mph SW",
+        "conditions": "Chance Snow Showers",
+        "precipitation": "31%"
       }
     },
     {
@@ -48,10 +48,10 @@
       "stadium": "Lambeau Field",
       "is_dome": false,
       "weather": {
-        "temp": 41,
-        "wind": "9 to 14 mph WSW",
-        "conditions": "Mostly Sunny",
-        "precipitation": "12%"
+        "temp": 40,
+        "wind": "7 to 12 mph WSW",
+        "conditions": "Partly Sunny",
+        "precipitation": "5%"
       }
     },
     {
@@ -61,8 +61,8 @@
       "stadium": "Nissan Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 55,
-        "wind": "5 to 10 mph SW",
+        "temp": 57,
+        "wind": "5 to 10 mph SSW",
         "conditions": "Sunny",
         "precipitation": "0%"
       }
@@ -75,9 +75,9 @@
       "is_dome": false,
       "weather": {
         "temp": 44,
-        "wind": "2 to 7 mph NW",
+        "wind": "2 to 7 mph W",
         "conditions": "Mostly Sunny",
-        "precipitation": "2%"
+        "precipitation": "3%"
       }
     },
     {
@@ -88,8 +88,8 @@
       "is_dome": false,
       "weather": {
         "temp": 43,
-        "wind": "7 to 15 mph SW",
-        "conditions": "Partly Sunny",
+        "wind": "10 to 16 mph SW",
+        "conditions": "Mostly Sunny",
         "precipitation": "14%"
       }
     },
@@ -100,10 +100,10 @@
       "stadium": "Raymond James Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 62,
-        "wind": "6 mph N",
-        "conditions": "Partly Sunny",
-        "precipitation": "2%"
+        "temp": 64,
+        "wind": "6 mph NNE",
+        "conditions": "Mostly Cloudy",
+        "precipitation": "0%"
       }
     },
     {
@@ -113,10 +113,10 @@
       "stadium": "Northwest Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 48,
-        "wind": "2 to 7 mph W",
-        "conditions": "Mostly Sunny",
-        "precipitation": "2%"
+        "temp": 49,
+        "wind": "2 to 8 mph W",
+        "conditions": "Sunny",
+        "precipitation": "1%"
       }
     },
     {
@@ -126,10 +126,10 @@
       "stadium": "Bank of America Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 52,
-        "wind": "1 to 8 mph WNW",
+        "temp": 54,
+        "wind": "1 to 7 mph WSW",
         "conditions": "Sunny",
-        "precipitation": "4%"
+        "precipitation": "0%"
       }
     },
     {
@@ -163,10 +163,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 76,
-        "wind": "0 to 5 mph E",
+        "temp": 74,
+        "wind": "0 to 10 mph ESE",
         "conditions": "Sunny",
-        "precipitation": "1%"
+        "precipitation": "4%"
       }
     },
     {
@@ -184,10 +184,10 @@
       "stadium": "GEHA Field at Arrowhead Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 46,
-        "wind": "14 to 17 mph SSW",
+        "temp": 50,
+        "wind": "18 mph SSW",
         "conditions": "Partly Cloudy",
-        "precipitation": "0%"
+        "precipitation": "4%"
       }
     }
   ]
