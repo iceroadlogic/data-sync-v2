@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-15T09:07:33.341Z",
+  "lastUpdated": "2026-12-16T05:23:37.225Z",
   "week": 15,
   "summary": {
     "total_players": 792,
-    "ir": 100,
+    "ir": 102,
     "suspended": 0
   },
   "ir": [
@@ -120,9 +120,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "7593",
@@ -161,7 +161,7 @@
       "injury_description": null,
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-27",
-      "injury_comment": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports."
+      "injury_comment": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports."
     },
     {
       "player_id": "5008",
@@ -199,8 +199,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-19",
-      "injury_comment": "Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports."
+      "est_return_date": "2026-12-25",
+      "injury_comment": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
     },
     {
       "player_id": "13353",
@@ -242,6 +242,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "6451",
+      "source_id": "3948283",
+      "player_name": "Stephen Carlson",
+      "position": "TE",
+      "team_abbr": "CHI",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - ACL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports."
+    },
+    {
       "player_id": "8107",
       "source_id": "4916349",
       "player_name": "Nikola Kalinic",
@@ -263,9 +276,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Knee",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports."
     },
     {
       "player_id": "13712",
@@ -278,7 +291,7 @@
       "injury_description": null,
       "injury_detail": "Abdomen",
       "est_return_date": "2026-12-19",
-      "injury_comment": "Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami."
+      "injury_comment": "Large (abdomen) was estimated to be a full participant at the Bears' walkthrough practice Tuesday."
     },
     {
       "player_id": "11299",
@@ -510,9 +523,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Foot",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Montgomery (foot) was placed on injured reserve by the Texans on Wednesday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "4054",
@@ -640,9 +653,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-01-17",
-      "injury_comment": "Chiefs coach Andy Reid said Monday that Thornton is \"doing good\" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "11595",
@@ -679,9 +692,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "The Chargers placed Thompson (hamstring) on injured reserve Saturday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "2133",
@@ -694,7 +707,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-20",
-      "injury_comment": "When asked Monday whether the Rams plan to open Adams' (hamstring) practice window this week, head coach Sean McVay replied, \"Not that I'm aware of,\"  Nate Atkins of The Athletic reports."
+      "injury_comment": "Rams head coach Sean McVay was non-committal about Adams (hamstring) being designated for return from injured reserve in Week 15,  Nate Atkins of The Athletic reports. \"Not that I'm aware of,\" McVay said Monday, when asked if Adams' 21-day practice window would be opened this week."
     },
     {
       "player_id": "10214",
@@ -759,7 +772,7 @@
       "injury_description": null,
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-02-15",
-      "injury_comment": "The NFL has lifted the suspension of Nacua, who remains on IR due to knee and toe injuries, Aaron Wilson of KPRC 2 Houston r reports."
+      "injury_comment": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports."
     },
     {
       "player_id": "11623",
@@ -840,6 +853,19 @@
       "injury_comment": "Dolphins head coach Jeff Hafley said Monday that Willis (groin) will be evaluated over the next few days before a decision is made on his availability for a Week 15 game against the Packers, Marcel Louis-Jacques of ESPN.com reports."
     },
     {
+      "player_id": "12700",
+      "source_id": "4708049",
+      "player_name": "Gavin Bartholomew",
+      "position": "TE",
+      "team_abbr": "MIN",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2027-01-16",
+      "injury_comment": "The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports."
+    },
+    {
       "player_id": "13347",
       "source_id": "4832846",
       "player_name": "Demond Claiborne",
@@ -862,7 +888,7 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Biceps",
-      "est_return_date": "2027-01-17",
+      "est_return_date": "2027-01-16",
       "injury_comment": "Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports."
     },
     {
@@ -874,9 +900,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Hamstring",
+      "est_return_date": "2027-01-16",
+      "injury_comment": "Brown is in the midst of a projected six-week recovery timeline for the hamstring injury he sustained Nov. 15, potentially putting him on pace to return from injured reserve for the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports."
     },
     {
       "player_id": "12529",
@@ -887,9 +913,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Illness",
+      "est_return_date": "2026-12-21",
+      "injury_comment": "Henderson (illness) is taking part in Tuesday's practice, indicating that the Patriots have designated him for return from injured reserve, Evan Lazar of the team's official site reports."
     },
     {
       "player_id": "11371",
@@ -1110,7 +1136,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-27",
-      "injury_comment": "San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports."
+      "injury_comment": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports."
     },
     {
       "player_id": "8698",
