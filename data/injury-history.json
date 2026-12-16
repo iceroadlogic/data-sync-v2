@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:58:04.527Z",
+  "lastUpdated": "2026-12-16T20:35:00.174Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -3605,6 +3605,11 @@
           "to": "Questionable",
           "detail": "Shoulder",
           "team": "TB"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -7854,6 +7859,13 @@
           "date": "2026-11-20",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "MIN"
         }
       ]
     },
@@ -10138,6 +10150,13 @@
           "date": "2026-12-15",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Ankle",
+          "team": "PIT"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Questionable",
+          "to": "IR",
           "detail": "Ankle",
           "team": "PIT"
         }
@@ -14076,6 +14095,13 @@
           "date": "2026-12-14",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Wrist",
+          "team": "CAR"
         }
       ]
     },
