@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-16T02:08:06.649Z",
+  "lastUpdated": "2026-12-16T16:58:04.527Z",
   "week": 15,
   "summary": {
     "total_players": 792,
-    "questionable": 43,
-    "doubtful": 2,
+    "questionable": 45,
+    "doubtful": 1,
     "out": 17
   },
   "questionable": [
@@ -399,6 +399,19 @@
       "injury_comment": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Sun Sentinel reports."
     },
     {
+      "player_id": "12495",
+      "source_id": "4711533",
+      "player_name": "Ollie Gordon II",
+      "position": "RB",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports."
+    },
+    {
       "player_id": "13434",
       "source_id": "4880236",
       "player_name": "Will Kacmarek",
@@ -539,7 +552,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-19",
-      "injury_comment": "questionable"
+      "injury_comment": "Shaheed (ankle) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports."
     },
     {
       "player_id": "4037",
@@ -553,6 +566,19 @@
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-20",
       "injury_comment": "questionable"
+    },
+    {
+      "player_id": "11584",
+      "source_id": "4596448",
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "team_abbr": "TB",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-20",
+      "injury_comment": "Irving \"is not expected to be in the Buccaneers facility Wednesday as he deals with an ankle injury\" sustained in Sunday's victory over the Ravens, Adam Schefter of ESPN reports."
     },
     {
       "player_id": "13301",
@@ -581,19 +607,6 @@
       "injury_detail": "Knee - MCL",
       "est_return_date": "2026-12-17",
       "injury_comment": "Vidal (knee) did not participate at the Chargers' practice Tuesday."
-    },
-    {
-      "player_id": "12495",
-      "source_id": "4711533",
-      "player_name": "Ollie Gordon II",
-      "position": "RB",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Doubtful",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "doubtful"
     }
   ],
   "out": [
