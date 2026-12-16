@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T15:08:17.387Z",
+  "lastUpdated": "2026-12-16T02:08:06.649Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -7129,6 +7129,13 @@
           "to": "Doubtful",
           "detail": "Shoulder",
           "team": "PHI"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Doubtful",
+          "to": "Questionable",
+          "detail": "Shoulder",
+          "team": "PHI"
         }
       ]
     },
@@ -11019,6 +11026,13 @@
           "to": "Out",
           "detail": "Knee - ACL",
           "team": "CHI"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Knee - ACL",
+          "team": "CHI"
         }
       ]
     },
@@ -11697,6 +11711,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "CHI"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -22886,6 +22905,13 @@
           "date": "2026-11-13",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "SEA"
         }
       ]
     },
@@ -28805,6 +28831,11 @@
           "to": "Questionable",
           "detail": "Quadriceps",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -44498,6 +44529,13 @@
           "to": "Out",
           "detail": "Knee - MCL",
           "team": "MIN"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Knee - MCL",
+          "team": "MIN"
         }
       ]
     },
@@ -44946,6 +44984,19 @@
           "date": "2026-08-26",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "12765": {
+      "name": "Keleki Latu",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Thumb",
+          "team": "BUF"
         }
       ]
     },
@@ -46249,6 +46300,13 @@
           "date": "2025-10-26",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "PHI"
         }
       ]
     },
@@ -49082,6 +49140,18 @@
           "date": "2026-12-12",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "13321": {
+      "name": "Dan Villari",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-16",
+          "from": "Healthy",
+          "to": "Out",
+          "team": "LAR"
         }
       ]
     },
