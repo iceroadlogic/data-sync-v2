@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T02:08:19.144Z",
+  "lastUpdated": "2026-12-17T18:54:05.669Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -20748,6 +20748,13 @@
           "date": "2026-12-12",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-17",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Undisclosed",
+          "team": "GB"
         }
       ]
     },
@@ -45221,6 +45228,13 @@
           "date": "2026-12-16",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Thumb",
+          "team": "BUF"
+        },
+        {
+          "date": "2026-12-17",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Thumb",
           "team": "BUF"
         }
