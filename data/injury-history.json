@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T00:05:46.489Z",
+  "lastUpdated": "2026-12-18T12:23:04.281Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -1386,6 +1386,13 @@
           "date": "2026-12-18",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-18",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Achilles",
+          "team": "SF"
         }
       ]
     },
@@ -9004,6 +9011,13 @@
           "date": "2026-12-18",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-18",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Shoulder",
+          "team": "SF"
         }
       ]
     },
