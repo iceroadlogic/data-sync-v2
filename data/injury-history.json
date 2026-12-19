@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:11:27.463Z",
+  "lastUpdated": "2026-12-19T22:39:40.254Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -2046,6 +2046,13 @@
           "date": "2026-12-17",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "DET"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Abdomen",
           "team": "DET"
         }
@@ -5188,6 +5195,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SEA"
         }
       ]
     },
@@ -14278,6 +14292,13 @@
           "to": "Out",
           "detail": "Wrist",
           "team": "CAR"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Wrist",
+          "team": "CAR"
         }
       ]
     },
@@ -16017,6 +16038,13 @@
           "to": "Out",
           "detail": "Knee",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Knee",
+          "team": "WAS"
         }
       ]
     },
@@ -16825,6 +16853,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "NE"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -20381,6 +20414,11 @@
           "to": "IR",
           "detail": "Hamstring",
           "team": "ATL"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "IR",
+          "to": "Healthy"
         }
       ]
     },
@@ -20618,6 +20656,13 @@
           "from": "Questionable",
           "to": "IR",
           "detail": "Abdomen",
+          "team": "MIA"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "IR",
+          "to": "Questionable",
+          "detail": "Groin",
           "team": "MIA"
         }
       ]
@@ -26080,6 +26125,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "SEA"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -34814,6 +34864,13 @@
           "date": "2026-12-18",
           "from": "Questionable",
           "to": "Out",
+          "detail": "Knee",
+          "team": "BAL"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Out",
+          "to": "IR",
           "detail": "Knee",
           "team": "BAL"
         }
@@ -50028,6 +50085,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "PHI"
         }
       ]
     },
@@ -51735,6 +51799,11 @@
           "to": "Questionable",
           "detail": "Illness",
           "team": "KC"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -53178,6 +53247,13 @@
           "date": "2026-09-22",
           "from": "Healthy",
           "to": "IR",
+          "team": "CHI"
+        },
+        {
+          "date": "2026-12-19",
+          "from": "IR",
+          "to": "Questionable",
+          "detail": "Abdomen",
           "team": "CHI"
         }
       ]

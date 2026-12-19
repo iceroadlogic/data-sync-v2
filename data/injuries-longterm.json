@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-19T16:15:36.476Z",
+  "lastUpdated": "2026-12-19T22:39:40.254Z",
   "week": 15,
   "summary": {
-    "total_players": 795,
-    "ir": 104,
+    "total_players": 796,
+    "ir": 105,
     "suspended": 0
   },
   "ir": [
@@ -69,8 +69,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Ankle",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals' official site."
+      "est_return_date": "2026-12-27",
+      "injury_comment": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports."
     },
     {
       "player_id": "6011",
@@ -110,19 +110,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "8154",
-      "source_id": "4241474",
-      "player_name": "Brian Robinson Jr.",
-      "position": "RB",
-      "team_abbr": "ATL",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Robinson (hamstring) is listed as questionable for Sunday's game in Washington, but he remains on injured reserve for the time being, Marc Raimondi of ESPN.com reports."
     },
     {
       "player_id": "7593",
@@ -190,6 +177,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "11629",
+      "source_id": "4696882",
+      "player_name": "Devontez Walker",
+      "position": "WR",
+      "team_abbr": "BAL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-17",
+      "injury_comment": "ir"
+    },
+    {
       "player_id": "7670",
       "source_id": "4242433",
       "player_name": "Joshua Palmer",
@@ -214,6 +214,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "7531",
+      "source_id": "4034948",
+      "player_name": "Feleipe Franks",
+      "position": "TE",
+      "team_abbr": "CAR",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Wrist",
+      "est_return_date": "2027-01-16",
+      "injury_comment": "Franks (wrist) has been ruled out for Sunday's game against the Bengals."
     },
     {
       "player_id": "11626",
@@ -279,19 +292,6 @@
       "injury_detail": "Knee",
       "est_return_date": "2027-02-15",
       "injury_comment": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports."
-    },
-    {
-      "player_id": "13712",
-      "source_id": "5150662",
-      "player_name": "Hayden Large",
-      "position": "TE",
-      "team_abbr": "CHI",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-19",
-      "injury_comment": "Large (abdomen) is listed as questionable for Saturday's game against the Bills."
     },
     {
       "player_id": "11299",
@@ -552,6 +552,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "10220",
+      "source_id": "4362523",
+      "player_name": "Will Mallory",
+      "position": "TE",
+      "team_abbr": "IND",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Mallory (hamstring) was placed on IR on Saturday."
     },
     {
       "player_id": "6453",
@@ -853,19 +866,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8161",
-      "source_id": "4242512",
-      "player_name": "Malik Willis",
-      "position": "QB",
-      "team_abbr": "MIA",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Groin",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Willis (groin) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
-    },
-    {
       "player_id": "12700",
       "source_id": "4708049",
       "player_name": "Gavin Bartholomew",
@@ -928,7 +928,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2026-12-21",
-      "injury_comment": "Henderson (illness) was listed as a limited participant on Friday's injury report."
+      "injury_comment": "Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports."
     },
     {
       "player_id": "11371",
@@ -1238,9 +1238,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - ACL",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Seahawks placed Price (knee) on injured reserve Wednesday, John Boyle of the team's official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "7567",
@@ -1319,6 +1319,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "7587",
+      "source_id": "4361577",
+      "player_name": "Dyami Brown",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-16",
+      "injury_comment": "The Commanders placed Brown (knee) on injured reserve Saturday."
     },
     {
       "player_id": "11650",
