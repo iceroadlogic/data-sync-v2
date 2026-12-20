@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-20T00:38:50.035Z",
+  "lastUpdated": "2026-12-20T18:06:46.821Z",
   "week": 15,
   "summary": {
     "total_players": 796,
-    "questionable": 17,
-    "doubtful": 1,
-    "out": 40
+    "questionable": 15,
+    "doubtful": 0,
+    "out": 60
   },
   "questionable": [
     {
@@ -19,7 +19,7 @@
       "injury_description": null,
       "injury_detail": "Back",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Beck (back) is listed as questionable for Sunday's contest against the Jets, Zach Gershman of the Cardinals' official site reports."
+      "injury_comment": "Beck (back) is expected to be available to serve as the backup to Kedon Slovis in Sunday's game against the Jets, Ian Rapoport of NFL Network reports."
     },
     {
       "player_id": "8227",
@@ -48,32 +48,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "4147",
-      "source_id": "3116389",
-      "player_name": "Samaje Perine",
-      "position": "RB",
-      "team_abbr": "CIN",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Hip",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "The Bengals didn't elevate a running back from their practice squad to their active roster ahead of Sunday's clash against Carolina, which could bode well for Perine's (hip) chances of playing, per Ben Baby of ESPN.com."
-    },
-    {
-      "player_id": "13346",
-      "source_id": "4832800",
-      "player_name": "Denzel Boston",
-      "position": "WR",
-      "team_abbr": "CLE",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Quadriceps",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants."
-    },
-    {
       "player_id": "8110",
       "source_id": "4242355",
       "player_name": "Jake Ferguson",
@@ -84,7 +58,7 @@
       "injury_description": null,
       "injury_detail": "Knee - MCL",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports."
+      "injury_comment": "Ferguson (knee/ankle) \"is not a slam dunk\" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com."
     },
     {
       "player_id": "8917",
@@ -100,19 +74,6 @@
       "injury_comment": "Turpin (toe) is officially listed as questionable for Sunday's game against the Rams, Todd Archer of ESPN.com reports."
     },
     {
-      "player_id": "8168",
-      "source_id": "4430191",
-      "player_name": "Skyy Moore",
-      "position": "WR",
-      "team_abbr": "GB",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ribs",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Moore (ribs) is questionable for Sunday's game against the Dolphins."
-    },
-    {
       "player_id": "12483",
       "source_id": "4603186",
       "player_name": "Jack Bech",
@@ -126,32 +87,6 @@
       "injury_comment": "Bech (concussion/neck) is listed as questionable for Sunday's game against the Broncos, Levi Edwards of the Raiders' official site reports."
     },
     {
-      "player_id": "12495",
-      "source_id": "4711533",
-      "player_name": "Ollie Gordon II",
-      "position": "RB",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Gordon (ankle) is listed as questionable for Sunday's game against the Packers, Barry Jackson of the Miami Herald reports."
-    },
-    {
-      "player_id": "8161",
-      "source_id": "4242512",
-      "player_name": "Malik Willis",
-      "position": "QB",
-      "team_abbr": "MIA",
-      "injury_status": "day-to-day",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Groin",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "The Dolphins activated Willis (groin) from injured reserve Saturday."
-    },
-    {
       "player_id": "5844",
       "source_id": "4036133",
       "player_name": "T.J. Hockenson",
@@ -162,7 +97,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2026-12-20",
-      "injury_comment": "Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions."
+      "injury_comment": "Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports."
     },
     {
       "player_id": "11292",
@@ -191,6 +126,45 @@
       "injury_comment": "Douglas (ankle/hip) is listed as questionable for Monday's game against the Chiefs."
     },
     {
+      "player_id": "4866",
+      "source_id": "3929630",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "11557",
+      "source_id": "4360698",
+      "player_name": "Joe Milton III",
+      "position": "QB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play Week 16 versus the Texans, Mike Garafolo of NFL Network reports."
+    },
+    {
+      "player_id": "11577",
+      "source_id": "4431545",
+      "player_name": "Will Shipley",
+      "position": "RB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Oblique",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "Shipley (oblique) is questionable to return to Saturday's game against the Seahawks."
+    },
+    {
       "player_id": "2216",
       "source_id": "16737",
       "player_name": "Mike Evans",
@@ -217,34 +191,20 @@
       "injury_comment": "Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports."
     },
     {
-      "player_id": "13301",
-      "source_id": "5081432",
-      "player_name": "Antonio Williams",
-      "position": "WR",
-      "team_abbr": "WAS",
+      "player_id": "9753",
+      "source_id": "4426385",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "team_abbr": "SEA",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Knee - Meniscus",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Williams (knee) is listed as questionable for Sunday's game against the Falcons."
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "Charbonnet (knee) is listed as active Saturday at Philadelphia."
     }
   ],
-  "doubtful": [
-    {
-      "player_id": "2505",
-      "source_id": "2576925",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Doubtful",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-20",
-      "injury_comment": "Waller (knee) is listed as doubtful but being treated as a game-time decision for Sunday's matchup with Cincinnati, Joe Person of The Athletic reports."
-    }
-  ],
+  "doubtful": [],
   "out": [
     {
       "player_id": "11716",
@@ -258,6 +218,58 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "13403",
+      "source_id": "4685477",
+      "player_name": "Jam Miller",
+      "position": "RB",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13602",
+      "source_id": "5344782",
+      "player_name": "Jack Strand",
+      "position": "QB",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "6271",
+      "source_id": "3917914",
+      "player_name": "Olamide Zaccheaus",
+      "position": "WR",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Zaccheaus (coach's decision) is listed as inactive Sunday at Washington, Tori McElhaney of the Falcons' official site reports."
+    },
+    {
+      "player_id": "13302",
+      "source_id": "4685526",
+      "player_name": "Adam Randall",
+      "position": "RB",
+      "team_abbr": "BAL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Randall (coach's decision) is inactive for Sunday's game against the Steelers."
     },
     {
       "player_id": "13402",
@@ -284,6 +296,32 @@
       "injury_detail": "Thumb",
       "est_return_date": "2026-12-25",
       "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13415",
+      "source_id": "4428993",
+      "player_name": "Haynes King",
+      "position": "QB",
+      "team_abbr": "CAR",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "King (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals, Darin Gantt of the Panthers' official site  reports."
+    },
+    {
+      "player_id": "2505",
+      "source_id": "2576925",
+      "player_name": "Darren Waller",
+      "position": "TE",
+      "team_abbr": "CAR",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Waller (knee) is listed as inactive Sunday against the Bengals, Darin Gantt of the Panthers' official site reports."
     },
     {
       "player_id": "6918",
@@ -325,6 +363,32 @@
       "injury_comment": "inactive"
     },
     {
+      "player_id": "12503",
+      "source_id": "4808839",
+      "player_name": "Isaiah Bond",
+      "position": "WR",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Bond (coach's decision) is inactive for Sunday's game against the Giants."
+    },
+    {
+      "player_id": "13306",
+      "source_id": "4431325",
+      "player_name": "Taylen Green",
+      "position": "QB",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Green (coach's decision) is inactive but will operate as the Browns' emergency third quarterback against the Giants on Sunday."
+    },
+    {
       "player_id": "12512",
       "source_id": "4685702",
       "player_name": "Quinshon Judkins",
@@ -335,7 +399,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "13435",
@@ -390,6 +454,32 @@
       "injury_comment": "Vaki (concussion) and Isiah Pacheco (ankle) have been ruled out for Sunday's game at Minnesota, while starter Jahmyr Gibbs (ankle) has been cleared to play, Eric Woodyard of ESPN.com reports."
     },
     {
+      "player_id": "13827",
+      "source_id": "4683308",
+      "player_name": "Tanner Arkin",
+      "position": "TE",
+      "team_abbr": "GB",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "Arkin (coach's decision) is inactive for Sunday's game against the Dolphins, Mike Spofford of the Packers' official site reports."
+    },
+    {
+      "player_id": "11581",
+      "source_id": "4429023",
+      "player_name": "MarShawn Lloyd",
+      "position": "RB",
+      "team_abbr": "GB",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "Lloyd (coach's decision) is inactive Sunday versus the Dolphins, Mike Spofford of the Packers' official site reports."
+    },
+    {
       "player_id": "9481",
       "source_id": "4428085",
       "player_name": "Luke Musgrave",
@@ -403,6 +493,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "9504",
+      "source_id": "4429022",
+      "player_name": "Kayshon Boutte",
+      "position": "WR",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "Boutte (coach's decision) is inactive for Sunday's game against the Jaguars."
+    },
+    {
       "player_id": "13307",
       "source_id": "4695705",
       "player_name": "Marlin Klein",
@@ -413,7 +516,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-24",
-      "injury_comment": "Klein (concussion) is officially listed as out for Sunday's game versus Jacksonville."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "13437",
@@ -429,6 +532,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "8002",
+      "source_id": "4039034",
+      "player_name": "Shane Buechele",
+      "position": "QB",
+      "team_abbr": "IND",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "Buechele (coach's decision) is inactive but will serve as the Colts' emergency third quarterback against the Titans on Sunday."
+    },
+    {
       "player_id": "8489",
       "source_id": "4722908",
       "player_name": "Drew Ogletree",
@@ -439,7 +555,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-26",
-      "injury_comment": "Ogletree (knee) has been ruled out for Sunday's game against the Titans."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "7523",
@@ -453,6 +569,19 @@
       "injury_detail": "Concussion",
       "est_return_date": "2026-12-27",
       "injury_comment": "The Jaguars are \"hopeful\" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the Cowboys on Sunday, Dec. 27, Jeremy Fowler of ESPN.com reports."
+    },
+    {
+      "player_id": "13554",
+      "source_id": "5085024",
+      "player_name": "CJ Williams",
+      "position": "WR",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Williams (coach's decision) is inactive for Sunday's game against Houston."
     },
     {
       "player_id": "6111",
@@ -507,6 +636,32 @@
       "injury_comment": null
     },
     {
+      "player_id": "12538",
+      "source_id": "4429435",
+      "player_name": "Brady Cook",
+      "position": "QB",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Cook (coach's decision) is inactive but will serve as the emergency third quarterback against the Packers."
+    },
+    {
+      "player_id": "12495",
+      "source_id": "4711533",
+      "player_name": "Ollie Gordon II",
+      "position": "RB",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Gordon (ankle) is inactive for Sunday's game against the Packers."
+    },
+    {
       "player_id": "13890",
       "source_id": "4688418",
       "player_name": "Michael Briscoe",
@@ -543,7 +698,20 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Brown (knee) is officially listed as out for Sunday's game at Tampa Bay."
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13420",
+      "source_id": "4879276",
+      "player_name": "Bryce Lance",
+      "position": "WR",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Lance (coach's decision) is inactive for Sunday's game against the Buccaneers."
     },
     {
       "player_id": "12545",
@@ -556,7 +724,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder - AC Joint",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so \"in the next week or two,\" Jeff Nowak of The Big 870 New Orleans reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "11895",
@@ -582,7 +750,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-28",
-      "injury_comment": "Mooney (knee) has been ruled out  for Sunday's game against the Browns."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "10228",
@@ -609,19 +777,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "4866",
-      "source_id": "3929630",
-      "player_name": "Saquon Barkley",
-      "position": "RB",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-24",
-      "injury_comment": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks."
     },
     {
       "player_id": "13150",
@@ -661,6 +816,45 @@
       "injury_detail": "Coach's Decision",
       "est_return_date": "2026-12-24",
       "injury_comment": "Payton (coach's decision) is inactive but will operate as the Eagles' emergency third quarterback against the Seahawks on Saturday."
+    },
+    {
+      "player_id": "13289",
+      "source_id": "4714771",
+      "player_name": "Drew Allar",
+      "position": "QB",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Ravens on Sunday."
+    },
+    {
+      "player_id": "13423",
+      "source_id": "5081508",
+      "player_name": "Eli Heidenreich",
+      "position": "RB",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Heidenreich (coach's decision) is inactive for Sunday's game against Baltimore."
+    },
+    {
+      "player_id": "13491",
+      "source_id": "5081338",
+      "player_name": "Kaden Wetjen",
+      "position": "WR",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Wetjen (coach's decision) is inactive for Sunday's game against the Ravens."
     },
     {
       "player_id": "2197",
@@ -715,19 +909,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "9753",
-      "source_id": "4426385",
-      "player_name": "Zach Charbonnet",
-      "position": "RB",
-      "team_abbr": "SEA",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": "Charbonnet (knee) is listed as active Saturday at Philadelphia."
-    },
-    {
       "player_id": "4464",
       "source_id": "3059989",
       "player_name": "Nick Mullens",
@@ -764,7 +945,46 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Mike Garafolo of NFL Network reported Saturday that there has been \"positive communication\" between Irving (ankle/personal) and the Buccaneers \"over the last day or so.\""
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "6185",
+      "source_id": "3120590",
+      "player_name": "Easton Stick",
+      "position": "QB",
+      "team_abbr": "TB",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Stick (coach's decision) is inactive for Sunday's game against the Saints but is available as the emergency third quarterback, Scott Smith of the Buccaneers' official site reports."
+    },
+    {
+      "player_id": "13418",
+      "source_id": "5151317",
+      "player_name": "Robert Henry Jr.",
+      "position": "RB",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13557",
+      "source_id": "4432722",
+      "player_name": "Athan Kaliakmanis",
+      "position": "QB",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Falcons on Sunday."
     }
   ]
 }

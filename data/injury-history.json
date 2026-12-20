@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:38:50.035Z",
+  "lastUpdated": "2026-12-20T18:06:46.821Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -1916,6 +1916,13 @@
           "date": "2026-12-17",
           "from": "Questionable",
           "to": "Doubtful",
+          "detail": "Knee",
+          "team": "CAR"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Doubtful",
+          "to": "Out",
           "detail": "Knee",
           "team": "CAR"
         }
@@ -4245,6 +4252,11 @@
           "to": "Questionable",
           "detail": "Hip",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -5618,6 +5630,13 @@
           "date": "2026-12-20",
           "from": "Healthy",
           "to": "Out",
+          "detail": "Shoulder",
+          "team": "PHI"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Out",
+          "to": "Questionable",
           "detail": "Shoulder",
           "team": "PHI"
         }
@@ -10902,6 +10921,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "TB"
         }
       ]
     },
@@ -10979,6 +11005,13 @@
           "date": "2026-11-01",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ATL"
         }
       ]
     },
@@ -17916,6 +17949,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "IND"
         }
       ]
     },
@@ -20685,6 +20725,11 @@
           "to": "Questionable",
           "detail": "Groin",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -21061,6 +21106,11 @@
           "to": "Questionable",
           "detail": "Ribs",
           "team": "GB"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -25731,6 +25781,13 @@
           "date": "2026-12-17",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "HOU"
         }
       ]
     },
@@ -26156,6 +26213,13 @@
           "date": "2026-12-20",
           "from": "Healthy",
           "to": "Out",
+          "team": "SEA"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Out",
+          "to": "Questionable",
+          "detail": "Concussion",
           "team": "SEA"
         }
       ]
@@ -30890,7 +30954,7 @@
       ]
     },
     "11557": {
-      "name": "Joe Milton",
+      "name": "Joe Milton III",
       "position": "QB",
       "transitions": [
         {
@@ -30904,6 +30968,13 @@
           "date": "2026-10-19",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "PHI"
         }
       ]
     },
@@ -31982,6 +32053,13 @@
           "date": "2026-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Oblique",
+          "team": "PHI"
         }
       ]
     },
@@ -32176,6 +32254,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "GB"
         }
       ]
     },
@@ -40927,6 +41012,13 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Ankle",
+          "team": "MIA"
         }
       ]
     },
@@ -41691,6 +41783,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -44159,6 +44258,13 @@
           "date": "2026-10-05",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "MIA"
         }
       ]
     },
@@ -48695,6 +48801,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "PIT"
         }
       ]
     },
@@ -49184,6 +49297,11 @@
           "to": "Questionable",
           "detail": "Knee - Meniscus",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -49272,6 +49390,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "BAL"
         }
       ]
     },
@@ -49470,6 +49595,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CLE"
         }
       ]
     },
@@ -50329,6 +50461,11 @@
           "to": "Questionable",
           "detail": "Concussion",
           "team": "CLE"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -51091,6 +51228,19 @@
         }
       ]
     },
+    "13403": {
+      "name": "Jam Miller",
+      "position": "RB",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ATL"
+        }
+      ]
+    },
     "13404": {
       "name": "Garrett Nussmeier",
       "position": "QB",
@@ -51616,6 +51766,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "CAR"
         }
       ]
     },
@@ -51794,6 +51951,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "WAS"
         }
       ]
     },
@@ -51868,6 +52032,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NO"
         }
       ]
     },
@@ -52074,6 +52245,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "PIT"
         }
       ]
     },
@@ -52509,6 +52687,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "PIT"
         }
       ]
     },
@@ -52700,6 +52885,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "JAX"
         }
       ]
     },
@@ -52814,6 +53006,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "WAS"
         }
       ]
     },
@@ -53159,6 +53358,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ATL"
         }
       ]
     },
@@ -53540,6 +53746,13 @@
           "date": "2026-10-19",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "GB"
         }
       ]
     },
