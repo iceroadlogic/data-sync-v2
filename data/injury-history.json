@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:06:46.821Z",
+  "lastUpdated": "2026-12-20T21:33:32.426Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -89,6 +89,19 @@
           "date": "2025-12-04",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "260": {
+      "name": "Josh Johnson",
+      "position": "QB",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ARI"
         }
       ]
     },
@@ -5051,6 +5064,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYJ"
         }
       ]
     },
@@ -9435,6 +9455,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DEN"
         }
       ]
     },
@@ -12078,6 +12105,19 @@
           "date": "2026-12-06",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "6798": {
+      "name": "Jalen Reagor",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Groin",
+          "team": "MIA"
         }
       ]
     },
@@ -15952,6 +15992,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DEN"
         }
       ]
     },
@@ -18082,6 +18129,13 @@
           "to": "Questionable",
           "detail": "Knee - MCL",
           "team": "DAL"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Knee - MCL",
+          "team": "DAL"
         }
       ]
     },
@@ -18285,6 +18339,13 @@
           "date": "2026-11-16",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "ATL"
         }
       ]
     },
@@ -22421,6 +22482,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYJ"
         }
       ]
     },
@@ -22535,6 +22603,13 @@
           "date": "2026-12-18",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Hamstring",
+          "team": "ARI"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Hamstring",
           "team": "ARI"
         }
@@ -23743,6 +23818,11 @@
           "to": "Questionable",
           "detail": "Toe",
           "team": "DAL"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -23834,6 +23914,13 @@
           "date": "2026-01-02",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "CIN"
         }
       ]
     },
@@ -26020,6 +26107,19 @@
           "to": "IR",
           "detail": "Knee",
           "team": "TEN"
+        }
+      ]
+    },
+    "9509": {
+      "name": "Bijan Robinson",
+      "position": "RB",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "ATL"
         }
       ]
     },
@@ -37983,6 +38083,18 @@
         }
       ]
     },
+    "11994": {
+      "name": "Kameron Johnson",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "team": "TB"
+        }
+      ]
+    },
     "12001": {
       "name": "Lawrence Keys III",
       "position": "WR",
@@ -40244,6 +40356,13 @@
           "date": "2026-12-14",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Concussion",
+          "team": "LV"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Concussion",
           "team": "LV"
         }
@@ -44526,6 +44645,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -44728,6 +44854,13 @@
           "date": "2026-11-21",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Shoulder",
+          "team": "JAX"
         }
       ]
     },
@@ -46623,6 +46756,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
         }
       ]
     },
@@ -47012,6 +47152,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LV"
         }
       ]
     },
@@ -47780,6 +47927,11 @@
           "to": "Questionable",
           "detail": "Back",
           "team": "ARI"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -47954,6 +48106,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
         }
       ]
     },
@@ -48296,6 +48455,13 @@
           "date": "2026-12-06",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "TEN"
         }
       ]
     },
@@ -52347,6 +52513,13 @@
           "date": "2026-12-07",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "ARI"
         }
       ]
     },
@@ -53163,6 +53336,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DEN"
         }
       ]
     },
@@ -53207,6 +53387,19 @@
           "date": "2026-10-16",
           "from": "Questionable",
           "to": "Healthy"
+        }
+      ]
+    },
+    "13582": {
+      "name": "Anthony Smith",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DAL"
         }
       ]
     },
@@ -53607,6 +53800,13 @@
           "date": "2026-12-06",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-20",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DAL"
         }
       ]
     },
