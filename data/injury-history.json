@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:33:32.426Z",
+  "lastUpdated": "2026-12-21T00:44:31.406Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -2238,6 +2238,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Back",
+          "team": "MIN"
         }
       ]
     },
@@ -8007,6 +8014,11 @@
           "to": "Questionable",
           "detail": "Illness",
           "team": "MIN"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -8571,6 +8583,13 @@
           "date": "2026-12-18",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "GB"
         }
       ]
     },
@@ -31075,6 +31094,13 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "PHI"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Questionable",
+          "to": "Doubtful",
+          "detail": "Ankle",
+          "team": "PHI"
         }
       ]
     },
@@ -36517,6 +36543,13 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "ARI"
         }
       ]
     },
@@ -37679,6 +37712,13 @@
           "date": "2026-11-21",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "MIN"
         }
       ]
     },
@@ -46053,6 +46093,13 @@
           "date": "2026-12-15",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "MIN"
         }
       ]
     },
