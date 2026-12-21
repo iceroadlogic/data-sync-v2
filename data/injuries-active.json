@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-21T00:44:31.406Z",
+  "lastUpdated": "2026-12-21T14:47:11.913Z",
   "week": 15,
   "summary": {
     "total_players": 796,
-    "questionable": 17,
+    "questionable": 19,
     "doubtful": 1,
     "out": 79
   },
@@ -19,7 +19,7 @@
       "injury_description": null,
       "injury_detail": "Abdomen",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Slovis (abdomen) has been ruled out for the rest of Sunday's game versus the Jets, Josh Weinfuss of ESPN.com reports."
+      "injury_comment": "Slovis suffered an abdominal injury during Sunday's game against the Jets, Bo Brack of GoPHNX.com reports."
     },
     {
       "player_id": "7597",
@@ -74,6 +74,19 @@
       "injury_comment": "Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury."
     },
     {
+      "player_id": "7547",
+      "source_id": "4374302",
+      "player_name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ribs",
+      "est_return_date": "2026-12-28",
+      "injury_comment": "Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports."
+    },
+    {
       "player_id": "5850",
       "source_id": "4047365",
       "player_name": "Josh Jacobs",
@@ -109,7 +122,7 @@
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Groin",
-      "est_return_date": "2026-12-20",
+      "est_return_date": "2026-12-27",
       "injury_comment": "Reagor (groin) is questionable to return to Sunday's game against the Packers."
     },
     {
@@ -123,7 +136,7 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-21",
-      "injury_comment": "DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports."
+      "injury_comment": "DeVito (chest/ribs) is expected to play Monday night against the Chiefs, Ian Rapoport of NFL Network reports."
     },
     {
       "player_id": "9501",
@@ -163,6 +176,19 @@
       "injury_detail": "Oblique",
       "est_return_date": "2026-12-24",
       "injury_comment": "Shipley (oblique) is questionable to return to Saturday's game against the Seahawks."
+    },
+    {
+      "player_id": "4972",
+      "source_id": "3116407",
+      "player_name": "Mason Rudolph",
+      "position": "QB",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens."
     },
     {
       "player_id": "2216",
@@ -227,7 +253,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports."
+      "injury_comment": "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any broken bones during the contest, Jim Wyatt of the team's official site reports."
     }
   ],
   "doubtful": [
@@ -906,7 +932,7 @@
       "injury_designation": "Out",
       "injury_description": null,
       "injury_detail": "Coach's Decision",
-      "est_return_date": null,
+      "est_return_date": "2026-12-26",
       "injury_comment": "inactive"
     },
     {

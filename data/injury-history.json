@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T00:44:31.406Z",
+  "lastUpdated": "2026-12-21T14:47:11.913Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -6206,6 +6206,19 @@
           "to": "IR",
           "detail": "Knee - Meniscus",
           "team": "SF"
+        }
+      ]
+    },
+    "4972": {
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "transitions": [
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Hamstring",
+          "team": "PIT"
         }
       ]
     },
@@ -14974,6 +14987,13 @@
           "date": "2026-11-15",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-21",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ribs",
+          "team": "DET"
         }
       ]
     },
