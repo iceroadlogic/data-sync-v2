@@ -1,194 +1,179 @@
 {
-  "week": 15,
-  "lastUpdated": "2026-12-22T03:47:51.635Z",
+  "week": 16,
+  "lastUpdated": "2026-12-22T17:25:31.807Z",
   "games": [
     {
-      "game_id": "401873124",
-      "home_team": "LAC",
-      "away_team": "SF",
-      "stadium": "SoFi Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 47,
-        "wind": "15 to 20 mph NNW",
-        "conditions": "Mostly Clear",
-        "precipitation": "1%"
-      }
-    },
-    {
-      "game_id": "401873125",
+      "game_id": "401873140",
       "home_team": "PHI",
-      "away_team": "SEA",
+      "away_team": "HOU",
       "stadium": "Lincoln Financial Field",
       "is_dome": false,
       "weather": {
-        "temp": 32,
-        "wind": "5 mph NW",
-        "conditions": "Clear",
-        "precipitation": "0%"
+        "temp": 36,
+        "wind": "10 mph W",
+        "conditions": "Light Rain then Rain And Snow",
+        "precipitation": "96%"
       }
     },
     {
-      "game_id": "401873126",
-      "home_team": "BUF",
-      "away_team": "CHI",
-      "stadium": "Highmark Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 29,
-        "wind": "1 to 5 mph SW",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "1%"
-      }
-    },
-    {
-      "game_id": "401873133",
-      "home_team": "GB",
-      "away_team": "MIA",
-      "stadium": "Lambeau Field",
-      "is_dome": false,
-      "weather": {
-        "temp": 31,
-        "wind": "8 to 12 mph SE",
-        "conditions": "Mostly Cloudy then Slight Chance Light Rain",
-        "precipitation": "20%"
-      }
-    },
-    {
-      "game_id": "401873131",
-      "home_team": "TEN",
-      "away_team": "IND",
-      "stadium": "Nissan Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 41,
-        "wind": "5 mph SSE",
-        "conditions": "Mostly Clear",
-        "precipitation": "0%"
-      }
-    },
-    {
-      "game_id": "401873130",
-      "home_team": "NYG",
-      "away_team": "CLE",
-      "stadium": "MetLife Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 33,
-        "wind": "6 mph W",
-        "conditions": "Clear",
-        "precipitation": "0%"
-      }
-    },
-    {
-      "game_id": "401873128",
-      "home_team": "PIT",
-      "away_team": "BAL",
-      "stadium": "Acrisure Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 31,
-        "wind": "2 mph E",
-        "conditions": "Partly Cloudy",
-        "precipitation": "1%"
-      }
-    },
-    {
-      "game_id": "401873134",
-      "home_team": "TB",
-      "away_team": "NO",
-      "stadium": "Raymond James Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 62,
-        "wind": "6 mph E",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "6%"
-      }
-    },
-    {
-      "game_id": "401873127",
-      "home_team": "WAS",
-      "away_team": "ATL",
-      "stadium": "Northwest Stadium",
-      "is_dome": false,
-      "weather": {
-        "temp": 33,
-        "wind": "0 to 3 mph N",
-        "conditions": "Mostly Clear",
-        "precipitation": "1%"
-      }
-    },
-    {
-      "game_id": "401873129",
-      "home_team": "CAR",
-      "away_team": "CIN",
-      "stadium": "Bank of America Stadium",
+      "game_id": "401873141",
+      "home_team": "CHI",
+      "away_team": "GB",
+      "stadium": "Soldier Field",
       "is_dome": false,
       "weather": {
         "temp": 36,
-        "wind": "1 mph ESE",
-        "conditions": "Clear",
+        "wind": "15 to 20 mph SW",
+        "conditions": "Mostly Sunny",
         "precipitation": "0%"
       }
     },
     {
-      "game_id": "401873132",
-      "home_team": "HOU",
-      "away_team": "JAX",
-      "stadium": "NRG Stadium",
-      "is_dome": true,
-      "weather": null
-    },
-    {
-      "game_id": "401873135",
-      "home_team": "ARI",
-      "away_team": "NYJ",
-      "stadium": "State Farm Stadium",
-      "is_dome": true,
-      "weather": null
-    },
-    {
-      "game_id": "401873137",
-      "home_team": "LV",
-      "away_team": "DEN",
-      "stadium": "Allegiant Stadium",
-      "is_dome": true,
-      "weather": null
-    },
-    {
-      "game_id": "401873136",
-      "home_team": "LAR",
-      "away_team": "DAL",
-      "stadium": "SoFi Stadium",
+      "game_id": "401873142",
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "stadium": "Empower Field at Mile High",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "15 to 20 mph NNW",
-        "conditions": "Mostly Clear",
-        "precipitation": "1%"
+        "temp": 52,
+        "wind": "3 to 9 mph SSW",
+        "conditions": "Mostly Sunny",
+        "precipitation": "4%"
       }
     },
     {
-      "game_id": "401873138",
+      "game_id": "401873143",
+      "home_team": "SEA",
+      "away_team": "LAR",
+      "stadium": "Lumen Field",
+      "is_dome": false,
+      "weather": {
+        "temp": 47,
+        "wind": "7 to 10 mph S",
+        "conditions": "Light Rain",
+        "precipitation": "81%"
+      }
+    },
+    {
+      "game_id": "401873146",
+      "home_team": "ATL",
+      "away_team": "TB",
+      "stadium": "Mercedes-Benz Stadium",
+      "is_dome": true,
+      "weather": null
+    },
+    {
+      "game_id": "401873145",
+      "home_team": "IND",
+      "away_team": "CIN",
+      "stadium": "Lucas Oil Stadium",
+      "is_dome": true,
+      "weather": null
+    },
+    {
+      "game_id": "401873147",
       "home_team": "MIN",
-      "away_team": "DET",
+      "away_team": "WAS",
       "stadium": "U.S. Bank Stadium",
       "is_dome": true,
       "weather": null
     },
     {
-      "game_id": "401873139",
-      "home_team": "KC",
+      "game_id": "401873144",
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "stadium": "Acrisure Stadium",
+      "is_dome": false,
+      "weather": {
+        "temp": 34,
+        "wind": "3 to 7 mph SW",
+        "conditions": "Mostly Cloudy then Slight Chance Rain And Snow",
+        "precipitation": "20%"
+      }
+    },
+    {
+      "game_id": "401873150",
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "stadium": "Hard Rock Stadium",
+      "is_dome": false,
+      "weather": {
+        "temp": 76,
+        "wind": "8 to 13 mph N",
+        "conditions": "Slight Chance Rain Showers",
+        "precipitation": "17%"
+      }
+    },
+    {
+      "game_id": "401873148",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "stadium": "Caesars Superdome",
+      "is_dome": true,
+      "weather": null
+    },
+    {
+      "game_id": "401873151",
+      "home_team": "NYJ",
       "away_team": "NE",
+      "stadium": "MetLife Stadium",
+      "is_dome": false,
+      "weather": {
+        "temp": 50,
+        "wind": "5 mph NW",
+        "conditions": "Partly Sunny",
+        "precipitation": "9%"
+      }
+    },
+    {
+      "game_id": "401873149",
+      "home_team": "BAL",
+      "away_team": "CLE",
+      "stadium": "M&T Bank Stadium",
+      "is_dome": false,
+      "weather": {
+        "temp": 52,
+        "wind": "1 to 6 mph NW",
+        "conditions": "Partly Sunny",
+        "precipitation": "11%"
+      }
+    },
+    {
+      "game_id": "401873152",
+      "home_team": "LV",
+      "away_team": "TEN",
+      "stadium": "Allegiant Stadium",
+      "is_dome": true,
+      "weather": null
+    },
+    {
+      "game_id": "401873153",
+      "home_team": "KC",
+      "away_team": "SF",
       "stadium": "GEHA Field at Arrowhead Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 56,
-        "wind": "20 mph SSW",
-        "conditions": "Mostly Cloudy",
+        "temp": 46,
+        "wind": "5 mph WSW",
+        "conditions": "Sunny",
         "precipitation": "0%"
       }
+    },
+    {
+      "game_id": "401873154",
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "stadium": "AT&T Stadium",
+      "is_dome": true,
+      "weather": null
+    },
+    {
+      "game_id": "401873155",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "stadium": "Ford Field",
+      "is_dome": true,
+      "weather": null
     }
   ]
 }
