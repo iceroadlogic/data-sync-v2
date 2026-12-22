@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22T13:47:25.062Z",
+  "lastUpdated": "2026-12-22T20:17:50.381Z",
   "week": 16,
   "summary": {
-    "total_players": 796,
-    "questionable": 39,
-    "doubtful": 5,
-    "out": 15
+    "total_players": 797,
+    "questionable": 40,
+    "doubtful": 4,
+    "out": 16
   },
   "questionable": [
     {
@@ -100,6 +100,19 @@
       "injury_comment": "questionable"
     },
     {
+      "player_id": "12517",
+      "source_id": "4723086",
+      "player_name": "Colston Loveland",
+      "position": "TE",
+      "team_abbr": "CHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "Loveland (knee) is getting closer to a return and has a chance to play Friday against the Packers, Cameron Wolfe of NFL Network reports."
+    },
+    {
       "player_id": "9224",
       "source_id": "4362238",
       "player_name": "Chase Brown",
@@ -110,7 +123,20 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-26",
-      "injury_comment": "Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury."
+      "injury_comment": "Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports."
+    },
+    {
+      "player_id": "6770",
+      "source_id": "3915511",
+      "player_name": "Joe Burrow",
+      "position": "QB",
+      "team_abbr": "CIN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Undisclosed",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports."
     },
     {
       "player_id": "12512",
@@ -162,7 +188,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-28",
-      "injury_comment": "questionable"
+      "injury_comment": "Head coach Dan Campbell said Tuesday that Pacheco (ankle) is uncertain to be available for the Lions' Week 16 game versus the Giants, Dave Birkett of the Detroit Free Press reports. \"He was a little bit better [Monday],\" Campbell said of Pacheco. \"I don't know if he's going to make it in time.\""
     },
     {
       "player_id": "7547",
@@ -175,20 +201,7 @@
       "injury_description": null,
       "injury_detail": "Ribs",
       "est_return_date": "2026-12-28",
-      "injury_comment": "St. Brown received good news regarding tests on his injured  ribs, according to Ian Rapoport of NFL Network, who indicates \"there's even a chance\" that the star wideout is able to play next Monday against the Giants."
-    },
-    {
-      "player_id": "11729",
-      "source_id": "4912274",
-      "player_name": "Sione Vaki",
-      "position": "RB",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "questionable"
+      "injury_comment": "Head coach Dan Campbell said Tuesday that the Lions received \"good news just on the scan overall\" regarding St. Brown's rib injury, but the wideout's availability for next Monday's game against the Giants is uncertain, Dave Birkett of the Detroit Free Press reports. \"If he can play, he's going to play, but I would say this: We got to see where he's at, too,\" Campbell said. \"I mean, this is one of those injuries that's not going to feel good. It can affect you, so we'll see.\""
     },
     {
       "player_id": "5850",
@@ -214,7 +227,7 @@
       "injury_description": null,
       "injury_detail": "Abdomen",
       "est_return_date": "2026-12-24",
-      "injury_comment": "Dell (abdomen) was estimated as a limited practice participant on Monday's report."
+      "injury_comment": "Dell (abdomen) was estimated as a limited practice participant on Monday's injury report."
     },
     {
       "player_id": "10218",
@@ -396,7 +409,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-24",
-      "injury_comment": "questionable"
+      "injury_comment": "Cooper (knee) was estimated as DNP on Monday's practice report."
     },
     {
       "player_id": "5022",
@@ -518,19 +531,6 @@
   ],
   "doubtful": [
     {
-      "player_id": "12517",
-      "source_id": "4723086",
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "team_abbr": "CHI",
-      "injury_status": "active",
-      "injury_designation": "Doubtful",
-      "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "doubtful"
-    },
-    {
       "player_id": "11647",
       "source_id": "4430968",
       "player_name": "Kimani Vidal",
@@ -567,7 +567,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-24",
-      "injury_comment": "Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
+      "injury_comment": "Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
     },
     {
       "player_id": "8135",
@@ -596,6 +596,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "7571",
+      "source_id": "4360939",
+      "player_name": "Rashod Bateman",
+      "position": "WR",
+      "team_abbr": "BAL",
+      "injury_status": "news",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Personal",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
     },
     {
       "player_id": "13435",
@@ -672,8 +685,8 @@
       "injury_designation": "Out",
       "injury_description": null,
       "injury_detail": "Lower Leg",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a \"best-case scenario\" for the quarterback, Ian Rapoport of NFL Network reports."
     },
     {
       "player_id": "12545",
