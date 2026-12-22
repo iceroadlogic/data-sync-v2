@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:47:25.062Z",
+  "lastUpdated": "2026-12-22T18:30:17.631Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -11761,6 +11761,13 @@
           "date": "2026-12-18",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-22",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Undisclosed",
+          "team": "CIN"
         }
       ]
     },
@@ -15921,6 +15928,13 @@
           "date": "2026-12-17",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-22",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Personal",
+          "team": "BAL"
         }
       ]
     },
@@ -37356,6 +37370,11 @@
           "to": "Questionable",
           "detail": "Concussion",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-22",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -43635,6 +43654,13 @@
           "date": "2026-12-22",
           "from": "Out",
           "to": "Doubtful",
+          "detail": "Knee - MCL",
+          "team": "CHI"
+        },
+        {
+          "date": "2026-12-22",
+          "from": "Doubtful",
+          "to": "Questionable",
           "detail": "Knee - MCL",
           "team": "CHI"
         }
