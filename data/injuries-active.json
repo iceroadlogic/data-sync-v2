@@ -1,13 +1,26 @@
 {
-  "lastUpdated": "2026-12-22T03:44:02.255Z",
-  "week": 15,
+  "lastUpdated": "2026-12-22T13:47:25.062Z",
+  "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 20,
-    "doubtful": 2,
-    "out": 38
+    "questionable": 39,
+    "doubtful": 5,
+    "out": 15
   },
   "questionable": [
+    {
+      "player_id": "8227",
+      "source_id": "4374045",
+      "player_name": "Teagan Quitoriano",
+      "position": "TE",
+      "team_abbr": "ARI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
     {
       "player_id": "11648",
       "source_id": "4428512",
@@ -61,6 +74,32 @@
       "injury_comment": "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered \"day-to-day,\" Tori McElhaney of the Falcons' official site reports."
     },
     {
+      "player_id": "12765",
+      "source_id": "4688552",
+      "player_name": "Keleki Latu",
+      "position": "TE",
+      "team_abbr": "BUF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "2505",
+      "source_id": "2576925",
+      "player_name": "Darren Waller",
+      "position": "TE",
+      "team_abbr": "CAR",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "9224",
       "source_id": "4362238",
       "player_name": "Chase Brown",
@@ -74,6 +113,58 @@
       "injury_comment": "Brown is questionable to return to Sunday's game against the Panthers after exiting in the fourth quarter due to a left ankle injury."
     },
     {
+      "player_id": "12512",
+      "source_id": "4685702",
+      "player_name": "Quinshon Judkins",
+      "position": "RB",
+      "team_abbr": "CLE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "8110",
+      "source_id": "4242355",
+      "player_name": "Jake Ferguson",
+      "position": "TE",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "2750",
+      "source_id": "2580216",
+      "player_name": "DeAndre Carter",
+      "position": "WR",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2026-12-28",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "8205",
+      "source_id": "4361529",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-28",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "7547",
       "source_id": "4374302",
       "player_name": "Amon-Ra St. Brown",
@@ -85,6 +176,19 @@
       "injury_detail": "Ribs",
       "est_return_date": "2026-12-28",
       "injury_comment": "St. Brown received good news regarding tests on his injured  ribs, according to Ian Rapoport of NFL Network, who indicates \"there's even a chance\" that the star wideout is able to play next Monday against the Giants."
+    },
+    {
+      "player_id": "11729",
+      "source_id": "4912274",
+      "player_name": "Sione Vaki",
+      "position": "RB",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-28",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "5850",
@@ -126,6 +230,32 @@
       "injury_comment": "Hutchinson (hip) was listed as a limited participant on Monday's estimated practice report."
     },
     {
+      "player_id": "13307",
+      "source_id": "4695705",
+      "player_name": "Marlin Klein",
+      "position": "TE",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "8489",
+      "source_id": "4722908",
+      "player_name": "Drew Ogletree",
+      "position": "TE",
+      "team_abbr": "IND",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "12544",
       "source_id": "4911851",
       "player_name": "LeQuint Allen Jr.",
@@ -137,6 +267,58 @@
       "injury_detail": "Shoulder",
       "est_return_date": "2026-12-27",
       "injury_comment": "Allen (shoulder) has been ruled out for the rest of Sunday's clash against Houston."
+    },
+    {
+      "player_id": "7523",
+      "source_id": "4360310",
+      "player_name": "Trevor Lawrence",
+      "position": "QB",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "12483",
+      "source_id": "4603186",
+      "player_name": "Jack Bech",
+      "position": "WR",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "12509",
+      "source_id": "4686612",
+      "player_name": "Tre' Harris",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "12495",
+      "source_id": "4711533",
+      "player_name": "Ollie Gordon II",
+      "position": "RB",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "6798",
@@ -165,6 +347,32 @@
       "injury_comment": "Head coach Jeff Hafley said Monday that Wright is being viewed as day-to-day after sustaining a shoulder injury during Sunday's 28-7 loss to the Packers, Travis Wingfield of the Dolphins' official site reports."
     },
     {
+      "player_id": "3161",
+      "source_id": "2573079",
+      "player_name": "Carson Wentz",
+      "position": "QB",
+      "team_abbr": "MIN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "7090",
+      "source_id": "4040655",
+      "player_name": "Darnell Mooney",
+      "position": "WR",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-28",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "4866",
       "source_id": "3929630",
       "player_name": "Saquon Barkley",
@@ -176,6 +384,32 @@
       "injury_detail": "Neck",
       "est_return_date": "2026-12-24",
       "injury_comment": "Barkley (neck) was listed as a non-participant for Monday's walkthrough."
+    },
+    {
+      "player_id": "13150",
+      "source_id": "4715355",
+      "player_name": "Darius Cooper",
+      "position": "WR",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "5022",
+      "source_id": "3121023",
+      "player_name": "Dallas Goedert",
+      "position": "TE",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2026-12-24",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "11577",
@@ -256,6 +490,19 @@
       "injury_comment": "Charbonnet (knee) is listed as active Saturday at Philadelphia."
     },
     {
+      "player_id": "11584",
+      "source_id": "4596448",
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "team_abbr": "TB",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Personal",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "13279",
       "source_id": "4871023",
       "player_name": "Carnell Tate",
@@ -270,6 +517,45 @@
     }
   ],
   "doubtful": [
+    {
+      "player_id": "12517",
+      "source_id": "4723086",
+      "player_name": "Colston Loveland",
+      "position": "TE",
+      "team_abbr": "CHI",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "doubtful"
+    },
+    {
+      "player_id": "11647",
+      "source_id": "4430968",
+      "player_name": "Kimani Vidal",
+      "position": "RB",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "doubtful"
+    },
+    {
+      "player_id": "13533",
+      "source_id": "4698597",
+      "player_name": "Barion Brown",
+      "position": "WR",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "doubtful"
+    },
     {
       "player_id": "11557",
       "source_id": "4360698",
@@ -299,19 +585,6 @@
   ],
   "out": [
     {
-      "player_id": "8227",
-      "source_id": "4374045",
-      "player_name": "Teagan Quitoriano",
-      "position": "TE",
-      "team_abbr": "ARI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Quitoriano (hamstring) is inactive for Sunday's Week 15 battle against the Jets, Darren Urban of the Cardinals' official site reports."
-    },
-    {
       "player_id": "11716",
       "source_id": "4696700",
       "player_name": "Tip Reiman",
@@ -323,58 +596,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "12765",
-      "source_id": "4688552",
-      "player_name": "Keleki Latu",
-      "position": "TE",
-      "team_abbr": "BUF",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Thumb",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "2505",
-      "source_id": "2576925",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "12517",
-      "source_id": "4723086",
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "team_abbr": "CHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "12512",
-      "source_id": "4685702",
-      "player_name": "Quinshon Judkins",
-      "position": "RB",
-      "team_abbr": "CLE",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Browns coach Todd Monken said Monday that he expects Judkins (concussion) to practice this week, Scott Petrak of the Elyria Chronicle-Telegram reports."
     },
     {
       "player_id": "13435",
@@ -390,58 +611,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8110",
-      "source_id": "4242355",
-      "player_name": "Jake Ferguson",
-      "position": "TE",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports."
-    },
-    {
-      "player_id": "2750",
-      "source_id": "2580216",
-      "player_name": "DeAndre Carter",
-      "position": "WR",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "8205",
-      "source_id": "4361529",
-      "player_name": "Isiah Pacheco",
-      "position": "RB",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "11729",
-      "source_id": "4912274",
-      "player_name": "Sione Vaki",
-      "position": "RB",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "9481",
       "source_id": "4428085",
       "player_name": "Luke Musgrave",
@@ -453,19 +622,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "13307",
-      "source_id": "4695705",
-      "player_name": "Marlin Klein",
-      "position": "TE",
-      "team_abbr": "HOU",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-24",
-      "injury_comment": "Klein (concussion) was considered to be a limited participant at the Texans' walkthrough practice Monday."
     },
     {
       "player_id": "13437",
@@ -481,84 +637,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8489",
-      "source_id": "4722908",
-      "player_name": "Drew Ogletree",
-      "position": "TE",
-      "team_abbr": "IND",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-26",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "7523",
-      "source_id": "4360310",
-      "player_name": "Trevor Lawrence",
-      "position": "QB",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O'Halloran of The Florida Times-Union reports."
-    },
-    {
-      "player_id": "13404",
-      "source_id": "4567747",
-      "player_name": "Garrett Nussmeier",
-      "position": "QB",
-      "team_abbr": "KC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Coach's Decision",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback for Monday's game versus the Patriots."
-    },
-    {
-      "player_id": "12483",
-      "source_id": "4603186",
-      "player_name": "Jack Bech",
-      "position": "WR",
-      "team_abbr": "LV",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "12509",
-      "source_id": "4686612",
-      "player_name": "Tre' Harris",
-      "position": "WR",
-      "team_abbr": "LAC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Back",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "11647",
-      "source_id": "4430968",
-      "player_name": "Kimani Vidal",
-      "position": "RB",
-      "team_abbr": "LAC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "13321",
       "source_id": "4608858",
       "player_name": "Dan Villari",
@@ -570,32 +648,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "12495",
-      "source_id": "4711533",
-      "player_name": "Ollie Gordon II",
-      "position": "RB",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "3161",
-      "source_id": "2573079",
-      "player_name": "Carson Wentz",
-      "position": "QB",
-      "team_abbr": "MIN",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Back",
-      "est_return_date": "2026-12-26",
-      "injury_comment": "out"
     },
     {
       "player_id": "13890",
@@ -621,19 +673,6 @@
       "injury_description": null,
       "injury_detail": "Lower Leg",
       "est_return_date": "2027-01-03",
-      "injury_comment": "inactive"
-    },
-    {
-      "player_id": "13533",
-      "source_id": "4698597",
-      "player_name": "Barion Brown",
-      "position": "WR",
-      "team_abbr": "NO",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
       "injury_comment": "out"
     },
     {
@@ -663,19 +702,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "7090",
-      "source_id": "4040655",
-      "player_name": "Darnell Mooney",
-      "position": "WR",
-      "team_abbr": "NYG",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "10228",
       "source_id": "4257188",
       "player_name": "Charlie Jones",
@@ -700,32 +726,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "13150",
-      "source_id": "4715355",
-      "player_name": "Darius Cooper",
-      "position": "WR",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-24",
-      "injury_comment": "Cooper (knee) was estimated as DNP on Monday's practice report."
-    },
-    {
-      "player_id": "5022",
-      "source_id": "3121023",
-      "player_name": "Dallas Goedert",
-      "position": "TE",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-24",
-      "injury_comment": "Goedert (shoulder) was estimated as a limited participant on Monday's practice."
     },
     {
       "player_id": "4972",
@@ -765,19 +765,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "11584",
-      "source_id": "4596448",
-      "player_name": "Bucky Irving",
-      "position": "RB",
-      "team_abbr": "TB",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Personal",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Buccaneers head coach Todd Bowles said Monday that Irving (ankle/personal) is \"doing better\" but didn't speculate on the running back's availability for the rest of the season, Scott Smith of the team's official site reports."
     },
     {
       "player_id": "11994",
