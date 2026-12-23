@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-23T18:24:19.770Z",
+  "lastUpdated": "2026-12-23T23:54:44.134Z",
   "week": 16,
   "summary": {
-    "total_players": 794,
-    "ir": 108,
+    "total_players": 792,
+    "ir": 110,
     "suspended": 0
   },
   "ir": [
@@ -70,7 +70,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports."
+      "injury_comment": "Head coach Mike LaFleur said Love (ankle) will be limited at Wednesday's practice, and he believes the Cardinals will activate the running back from injured reserve Thursday, Josh Weinfuss of ESPN.com reports."
     },
     {
       "player_id": "6011",
@@ -255,19 +255,6 @@
       "injury_comment": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
     },
     {
-      "player_id": "11299",
-      "source_id": "4257364",
-      "player_name": "Zavier Scott",
-      "position": "RB",
-      "team_abbr": "CHI",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Wrist",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "The Bears designated Scott (wrist) for return from injured reserve Tuesday."
-    },
-    {
       "player_id": "8423",
       "source_id": "4036032",
       "player_name": "Brittain Brown",
@@ -320,6 +307,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "11299",
+      "source_id": "4257364",
+      "player_name": "Zavier Scott",
+      "position": "RB",
+      "team_abbr": "CHI",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Wrist",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "The Bears designated Scott (wrist) for return from injured reserve Tuesday."
+    },
+    {
       "player_id": "11592",
       "source_id": "4427834",
       "player_name": "Erick All Jr.",
@@ -359,19 +359,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8110",
-      "source_id": "4242355",
-      "player_name": "Jake Ferguson",
-      "position": "TE",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday, Tommy Yarrish of the team's official site reports."
-    },
-    {
       "player_id": "8800",
       "source_id": "4240603",
       "player_name": "Malik Davis",
@@ -398,6 +385,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "8110",
+      "source_id": "4242355",
+      "player_name": "Jake Ferguson",
+      "position": "TE",
+      "team_abbr": "DAL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday."
+    },
+    {
       "player_id": "8207",
       "source_id": "4429676",
       "player_name": "Tyler Goodson",
@@ -406,9 +406,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Knee - ACL + MCL",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "Dallas opened Goodson's (knee) 21-day practice window Wednesday."
     },
     {
       "player_id": "12735",
@@ -419,9 +419,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Foot",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "6588",
@@ -758,8 +758,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-25",
-      "injury_comment": "Adams (hamstring) was designated to return from IR on Tuesday."
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
     },
     {
       "player_id": "10214",
@@ -926,9 +926,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Biceps",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "The Vikings designated Oliver (biceps) to return from injured reserve Wednesday, Ben Goessling of The Minnesota Star Tribune reports."
     },
     {
       "player_id": "5859",
@@ -954,7 +954,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Head coach Mike Vrabel wasn't willing to commit to Henderson (illness) returning from injured reserve ahead of Sunday's game against the Jets, Doug Kyed of the Boston Herald reports. \"As optimistic as I am about anybody else's chances at this point in time in the season,\" Vrabel said Tuesday, when asked if Henderson will play Week 16."
+      "injury_comment": "Henderson (illness) wasn't present for Wednesday's walkthrough practice, Mark Daniels of MassLive.com reports."
     },
     {
       "player_id": "11371",
@@ -1004,9 +1004,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-10",
-      "injury_comment": "The Saints are placing Donaldson (knee) on injured reserve, Mike Triplett of NewOrleans.Football reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "12480",
@@ -1056,9 +1056,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Knee - Meniscus",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports."
     },
     {
       "player_id": "6699",
@@ -1085,6 +1085,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "4866",
+      "source_id": "3929630",
+      "player_name": "Saquon Barkley",
+      "position": "RB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Neck",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
+    },
+    {
+      "player_id": "11557",
+      "source_id": "4360698",
+      "player_name": "Joe Milton III",
+      "position": "QB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
     },
     {
       "player_id": "6904",
@@ -1134,9 +1160,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-01-16",
-      "injury_comment": "Homer (ankle) was placed on injured reserve Wednesday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "7757",
@@ -1187,8 +1213,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Stribling (ankle) could have his practice window opened next week, David Lombardi of SFStandard.com reports."
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports."
     },
     {
       "player_id": "8698",
@@ -1269,19 +1295,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "11994",
-      "source_id": "5097554",
-      "player_name": "Kameron Johnson",
-      "position": "WR",
-      "team_abbr": "TB",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "ir"
-    },
-    {
       "player_id": "7567",
       "source_id": "4371733",
       "player_name": "Kenny Gainwell",
@@ -1293,6 +1306,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "11994",
+      "source_id": "5097554",
+      "player_name": "Kameron Johnson",
+      "position": "WR",
+      "team_abbr": "TB",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Buccaneers placed Johnson (ankle) on injured reserve Wednesday."
     },
     {
       "player_id": "12540",
