@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T18:30:17.631Z",
+  "lastUpdated": "2026-12-23T00:03:33.781Z",
   "week": 16,
   "summary": {
-    "total_players": 797,
-    "ir": 105,
+    "total_players": 794,
+    "ir": 106,
     "suspended": 0
   },
   "ir": [
@@ -84,6 +84,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "8227",
+      "source_id": "4374045",
+      "player_name": "Teagan Quitoriano",
+      "position": "TE",
+      "team_abbr": "ARI",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Cardinals placed Quitoriano (hamstring) on injured reserve Tuesday."
     },
     {
       "player_id": "10232",
@@ -199,7 +212,7 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2026-12-25",
+      "est_return_date": "2027-01-03",
       "injury_comment": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
     },
     {
@@ -242,6 +255,19 @@
       "injury_comment": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports."
     },
     {
+      "player_id": "11299",
+      "source_id": "4257364",
+      "player_name": "Zavier Scott",
+      "position": "RB",
+      "team_abbr": "CHI",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Wrist",
+      "est_return_date": "2026-12-25",
+      "injury_comment": "The Bears designated Scott (wrist) for return from injured reserve Tuesday."
+    },
+    {
       "player_id": "8423",
       "source_id": "4036032",
       "player_name": "Brittain Brown",
@@ -263,9 +289,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - ACL",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8107",
@@ -285,19 +311,6 @@
       "source_id": "4258595",
       "player_name": "Cole Kmet",
       "position": "TE",
-      "team_abbr": "CHI",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports."
-    },
-    {
-      "player_id": "11299",
-      "source_id": "4257364",
-      "player_name": "Zavier Scott",
-      "position": "RB",
       "team_abbr": "CHI",
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
@@ -733,7 +746,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2026-12-25",
-      "injury_comment": "Head coach Sean McVay said Monday that Adams (hamstring) will have his 21-day practice window opened this week, and the Rams are hopeful that the receiver will be able to return from injured reserve to play Friday against the Seahawks, Stu Jackson of the team's official site reports."
+      "injury_comment": "Adams (hamstring) was designated to return from injured reserve Tuesday."
     },
     {
       "player_id": "10214",
@@ -1329,9 +1342,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-16",
-      "injury_comment": "The Commanders placed Brown (knee) on injured reserve Saturday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "11650",
