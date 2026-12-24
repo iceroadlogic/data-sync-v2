@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T23:54:44.134Z",
+  "lastUpdated": "2026-12-24T18:03:26.520Z",
   "week": 16,
   "summary": {
-    "total_players": 792,
+    "total_players": 796,
     "ir": 110,
     "suspended": 0
   },
@@ -759,7 +759,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
+      "injury_comment": "Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
     },
     {
       "player_id": "10214",
@@ -1092,25 +1092,12 @@
       "player_name": "Saquon Barkley",
       "position": "RB",
       "team_abbr": "PHI",
-      "injury_status": "active",
+      "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Neck",
       "est_return_date": "2027-02-15",
-      "injury_comment": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
-    },
-    {
-      "player_id": "11557",
-      "source_id": "4360698",
-      "player_name": "Joe Milton III",
-      "position": "QB",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
+      "injury_comment": "The Eagles placed Barkley (neck) on injured reserve Wednesday."
     },
     {
       "player_id": "6904",
@@ -1124,6 +1111,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "11557",
+      "source_id": "4360698",
+      "player_name": "Joe Milton III",
+      "position": "QB",
+      "team_abbr": "PHI",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
     },
     {
       "player_id": "9486",
