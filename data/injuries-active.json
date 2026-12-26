@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T02:08:59.728Z",
+  "lastUpdated": "2026-12-26T12:45:41.267Z",
   "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 17,
+    "questionable": 19,
     "doubtful": 1,
     "out": 45
   },
@@ -33,6 +33,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "10236",
+      "source_id": "4385690",
+      "player_name": "Dalton Kincaid",
+      "position": "TE",
+      "team_abbr": "BUF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Leg",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "4983",
+      "source_id": "3915416",
+      "player_name": "DJ Moore",
+      "position": "WR",
+      "team_abbr": "BUF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Pretty severe at the time. Still hurts a little.\""
     },
     {
       "player_id": "11646",
@@ -149,7 +175,7 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-27",
-      "injury_comment": "DeVito (chest/ribs) is listed as questionable for Sunday's game against the Jets."
+      "injury_comment": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
     },
     {
       "player_id": "7611",
@@ -283,7 +309,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2027-01-03",
-      "injury_comment": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons&#39; official site reports."
+      "injury_comment": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
     },
     {
       "player_id": "9509",
@@ -387,7 +413,7 @@
       "injury_description": null,
       "injury_detail": "Collarbone",
       "est_return_date": "2027-01-03",
-      "injury_comment": "out"
+      "injury_comment": "Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports."
     },
     {
       "player_id": "13577",
