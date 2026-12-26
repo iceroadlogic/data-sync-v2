@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T17:07:32.459Z",
+  "lastUpdated": "2026-12-26T23:13:53.681Z",
   "week": 16,
   "summary": {
     "total_players": 796,
@@ -346,6 +346,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "13726",
+      "source_id": "4808759",
+      "player_name": "Camden Brown",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Collarbone",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "ir"
+    },
+    {
       "player_id": "8800",
       "source_id": "4240603",
       "player_name": "Malik Davis",
@@ -383,19 +396,6 @@
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-02-15",
       "injury_comment": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday."
-    },
-    {
-      "player_id": "8207",
-      "source_id": "4429676",
-      "player_name": "Tyler Goodson",
-      "position": "RB",
-      "team_abbr": "DAL",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Knee - ACL + MCL",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Goodson (knee) is listed as questionable for Sunday's game against the Jaguars, Patrik Walker of the Cowboys' official site reports."
     },
     {
       "player_id": "12735",
@@ -554,6 +554,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "10220",
+      "source_id": "4362523",
+      "player_name": "Will Mallory",
+      "position": "TE",
+      "team_abbr": "IND",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
+    },
+    {
       "player_id": "4054",
       "source_id": "2998565",
       "player_name": "Mo Alie-Cox",
@@ -565,19 +578,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "10220",
-      "source_id": "4362523",
-      "player_name": "Will Mallory",
-      "position": "TE",
-      "team_abbr": "IND",
-      "injury_status": "day-to-day",
-      "injury_designation": "Injured Reserve",
-      "injury_description": null,
-      "injury_detail": "Hamstring",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Mallory (hamstring) was placed on IR on Saturday."
     },
     {
       "player_id": "6453",

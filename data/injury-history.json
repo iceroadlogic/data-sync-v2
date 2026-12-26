@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T18:43:10.483Z",
+  "lastUpdated": "2026-12-26T23:13:53.681Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -2197,6 +2197,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "NYG"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -12567,6 +12572,12 @@
           "from": "Healthy",
           "to": "Questionable",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
+          "team": "WAS"
         }
       ]
     },
@@ -14067,6 +14078,13 @@
           "date": "2026-12-22",
           "from": "Out",
           "to": "Questionable",
+          "detail": "Knee",
+          "team": "NYG"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Knee",
           "team": "NYG"
         }
@@ -18409,6 +18427,13 @@
           "date": "2026-12-21",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "IND"
         }
       ]
     },
@@ -22542,6 +22567,13 @@
           "to": "IR",
           "detail": "Knee - ACL + MCL",
           "team": "DAL"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "IR",
+          "to": "Questionable",
+          "detail": "Knee - ACL + MCL",
+          "team": "DAL"
         }
       ]
     },
@@ -24423,6 +24455,13 @@
           "date": "2026-12-20",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Ankle",
+          "team": "CIN"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Ankle",
           "team": "CIN"
         }
@@ -53980,6 +54019,13 @@
           "to": "Questionable",
           "detail": "Ribs",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Ribs",
+          "team": "CIN"
         }
       ]
     },
@@ -55049,6 +55095,13 @@
           "date": "2026-12-26",
           "from": "Questionable",
           "to": "Out",
+          "detail": "Collarbone",
+          "team": "DAL"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Out",
+          "to": "IR",
           "detail": "Collarbone",
           "team": "DAL"
         }
