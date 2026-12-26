@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:37:57.533Z",
+  "lastUpdated": "2026-12-26T02:08:59.728Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -5387,6 +5387,13 @@
           "date": "2026-12-21",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "SEA"
         }
       ]
     },
@@ -24989,6 +24996,13 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "LV"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Knee",
+          "team": "LV"
         }
       ]
     },
@@ -41676,6 +41690,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -42421,6 +42440,11 @@
           "to": "Questionable",
           "detail": "Hip",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -45727,6 +45751,13 @@
           "to": "Questionable",
           "detail": "Shoulder",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Shoulder",
+          "team": "JAX"
         }
       ]
     },
@@ -47667,6 +47698,13 @@
           "date": "2026-12-21",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
         }
       ]
     },
@@ -49059,6 +49097,13 @@
           "date": "2026-12-21",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "LAR"
         }
       ]
     },
@@ -54976,6 +55021,13 @@
           "date": "2026-12-23",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Collarbone",
+          "team": "DAL"
+        },
+        {
+          "date": "2026-12-26",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Collarbone",
           "team": "DAL"
         }

@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-25T19:40:52.487Z",
+  "lastUpdated": "2026-12-26T02:08:59.728Z",
   "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 33,
-    "doubtful": 2,
-    "out": 28
+    "questionable": 17,
+    "doubtful": 1,
+    "out": 45
   },
   "questionable": [
     {
@@ -22,19 +22,6 @@
       "injury_comment": "questionable"
     },
     {
-      "player_id": "13287",
-      "source_id": "4870808",
-      "player_name": "Jeremiyah Love",
-      "position": "RB",
-      "team_abbr": "ARI",
-      "injury_status": "day-to-day",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a \"pitch count,\" Dani Sureck of the Cardinals' official site reports."
-    },
-    {
       "player_id": "7597",
       "source_id": "4044144",
       "player_name": "Kenny Yeboah",
@@ -48,58 +35,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8112",
-      "source_id": "4426502",
-      "player_name": "Drake London",
-      "position": "WR",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
-    },
-    {
-      "player_id": "7553",
-      "source_id": "4360248",
-      "player_name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Foot",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Pitts (foot) was listed as a limited participant on Thursday's injury report, Daniel Flick of The Atlanta Journal-Constitution reports."
-    },
-    {
-      "player_id": "9509",
-      "source_id": "4430807",
-      "player_name": "Bijan Robinson",
-      "position": "RB",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play Sunday against Tampa Bay, Josh Kendall of The Athletic reports."
-    },
-    {
-      "player_id": "13273",
-      "source_id": "4876132",
-      "player_name": "Josh Cuevas",
-      "position": "TE",
-      "team_abbr": "BAL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Cuevas (concussion) was a full participant in Thursday's practice."
-    },
-    {
       "player_id": "11646",
       "source_id": "4695883",
       "player_name": "Jalen Coker",
@@ -110,20 +45,20 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Coker didn't practice Thursday due to a quadriceps injury, Joe Person of The Athletic reports."
+      "injury_comment": "Coker (quadriceps) is listed as questionable for Sunday's game at Pittsburgh, Sheena Quick of Fox Sports Radio 1340 reports."
     },
     {
-      "player_id": "2505",
-      "source_id": "2576925",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "team_abbr": "CAR",
+      "player_id": "12534",
+      "source_id": "4608686",
+      "player_name": "Kyle Monangai",
+      "position": "RB",
+      "team_abbr": "CHI",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Waller (knee) did not practice Thursday."
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Monangai will undergo an MRI on Saturday to determine the extent of the left knee injury that he suffered during Friday's 21-19 win against the Packers, Ian Rapoport of NFL Network reports. After initial testing, Monangai's ACL is intact, but the situation is less clear for his meniscus and MCL."
     },
     {
       "player_id": "9224",
@@ -152,32 +87,6 @@
       "injury_comment": "Young (ribs) is listed as questionable for Saturday's game against the Colts."
     },
     {
-      "player_id": "11617",
-      "source_id": "4613104",
-      "player_name": "Malachi Corley",
-      "position": "WR",
-      "team_abbr": "CLE",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Quadriceps",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Corley (quadriceps) was listed as a limited participant in Wednesday's practice."
-    },
-    {
-      "player_id": "13726",
-      "source_id": "4808759",
-      "player_name": "Camden Brown",
-      "position": "WR",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Collarbone",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "questionable"
-    },
-    {
       "player_id": "8205",
       "source_id": "4361529",
       "player_name": "Isiah Pacheco",
@@ -188,7 +97,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-28",
-      "injury_comment": "Pacheco (ankle) was a limited participant in Thursday's practice, Tim Twentyman of the Lions' official site reports."
+      "injury_comment": "Pacheco (ankle) was listed as limited on Friday's practice estimate."
     },
     {
       "player_id": "7547",
@@ -201,72 +110,20 @@
       "injury_description": null,
       "injury_detail": "Ribs",
       "est_return_date": "2026-12-28",
-      "injury_comment": "St. Brown said Thursday that he has a broken rib, and his status for Monday's game versus the Giants will be dependent on \"pain tolerance,\" Tim Twentyman of the Lions' official site reports."
+      "injury_comment": "St. Brown (ribs) was listed as limited on Friday's practice estimate."
     },
     {
-      "player_id": "12544",
-      "source_id": "4911851",
-      "player_name": "LeQuint Allen Jr.",
-      "position": "RB",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Allen (shoulder) did not practice Wednesday."
-    },
-    {
-      "player_id": "12500",
-      "source_id": "4889929",
-      "player_name": "Quinn Ewers",
-      "position": "QB",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Hip",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury."
-    },
-    {
-      "player_id": "12490",
-      "source_id": "4882093",
-      "player_name": "Bhayshul Tuten",
-      "position": "RB",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Tuten (ankle/foot) remained a limited participant in practice Thursday."
-    },
-    {
-      "player_id": "9482",
-      "source_id": "4429086",
-      "player_name": "Michael Mayer",
+      "player_id": "4033",
+      "source_id": "3123076",
+      "player_name": "David Njoku",
       "position": "TE",
-      "team_abbr": "LV",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Mayer didn't practice Wednesday due to a knee injury."
-    },
-    {
-      "player_id": "12509",
-      "source_id": "4686612",
-      "player_name": "Tre' Harris",
-      "position": "WR",
       "team_abbr": "LAC",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Back",
+      "injury_detail": "Foot",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Harris (back) didn't participate in Wednesday's practice."
+      "injury_comment": "Njoku (foot) is questionable for Sunday's game against Miami."
     },
     {
       "player_id": "11647",
@@ -279,33 +136,7 @@
       "injury_description": null,
       "injury_detail": "Knee - MCL",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Vidal (knee) was a limited participant in Wednesday's practice."
-    },
-    {
-      "player_id": "12495",
-      "source_id": "4711533",
-      "player_name": "Ollie Gordon II",
-      "position": "RB",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Head coach Jeff Hafley said that Gordon (ankle) will remain a limited participant in Thursday's practice, but the running back is \"hopeful\" to play Sunday versus the Chargers, Marcel Louis-Jacques of ESPN.com reports."
-    },
-    {
-      "player_id": "11643",
-      "source_id": "4682745",
-      "player_name": "Jaylen Wright",
-      "position": "RB",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Dolphins head coach Jeff Hafley said that Wright (shoulder) will be a limited participant in Thursday's practice, Marcel Louis-Jacques of ESPN.com reports."
+      "injury_comment": "Vidal (knee) is listed as questionable for Sunday's game against the Dolphins."
     },
     {
       "player_id": "11292",
@@ -318,7 +149,7 @@
       "injury_description": null,
       "injury_detail": "Chest",
       "est_return_date": "2026-12-27",
-      "injury_comment": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
+      "injury_comment": "DeVito (chest/ribs) is listed as questionable for Sunday's game against the Jets."
     },
     {
       "player_id": "7611",
@@ -331,7 +162,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Stevenson (knee) was listed as a limited practice participant Thursday."
+      "injury_comment": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     },
     {
       "player_id": "3048",
@@ -357,7 +188,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-28",
-      "injury_comment": "Mooney (knee) didn't participate in Thursday's practice, Matt Citak of the Giants' official site reports."
+      "injury_comment": "Mooney (knee) was listed as a non-participant on Friday's estimated injury report, Dan Salomone of the Giants' official site reports."
     },
     {
       "player_id": "8145",
@@ -370,7 +201,7 @@
       "injury_description": null,
       "injury_detail": "Elbow",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Jets head coach Aaron Glenn said that Ruckert (elbow) will be a limited participant in practice for the second straight day Thursday, Zack Rosenblatt of The Athletic reports."
+      "injury_comment": "Ruckert (elbow) is questionable for Sunday's game against the Patriots but is expected to play, Rich Cimini of ESPN.com reports."
     },
     {
       "player_id": "7600",
@@ -383,46 +214,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports."
-    },
-    {
-      "player_id": "2216",
-      "source_id": "16737",
-      "player_name": "Mike Evans",
-      "position": "WR",
-      "team_abbr": "SF",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Achilles",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
-    },
-    {
-      "player_id": "5872",
-      "source_id": "3126486",
-      "player_name": "Deebo Samuel Sr.",
-      "position": "WR",
-      "team_abbr": "SF",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Samuel (shoulder) didn't take part in Thursday's practice, Matt Maiocco of NBC Sports Bay Area reports."
-    },
-    {
-      "player_id": "13279",
-      "source_id": "4871023",
-      "player_name": "Carnell Tate",
-      "position": "WR",
-      "team_abbr": "TEN",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Tate (ankle) remained sidelined at practice Thursday."
+      "injury_comment": "Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week."
     },
     {
       "player_id": "6803",
@@ -440,30 +232,17 @@
   ],
   "doubtful": [
     {
-      "player_id": "6798",
-      "source_id": "4241802",
-      "player_name": "Jalen Reagor",
-      "position": "WR",
-      "team_abbr": "MIA",
+      "player_id": "2505",
+      "source_id": "2576925",
+      "player_name": "Darren Waller",
+      "position": "TE",
+      "team_abbr": "CAR",
       "injury_status": "active",
       "injury_designation": "Doubtful",
       "injury_description": null,
-      "injury_detail": "Groin",
+      "injury_detail": "Knee",
       "est_return_date": "2026-12-27",
-      "injury_comment": "Head coach Jeff Hafley said Wednesday that Reagor (groin) is unlikely to suit up Sunday against the Chargers, Joe Schad of The Palm Beach Post reports."
-    },
-    {
-      "player_id": "11584",
-      "source_id": "4596448",
-      "player_name": "Bucky Irving",
-      "position": "RB",
-      "team_abbr": "TB",
-      "injury_status": "active",
-      "injury_designation": "Doubtful",
-      "injury_description": null,
-      "injury_detail": "Personal",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Irving (personal/ankle) remained a non-participant at Thursday's practice, Scott Smith of the Buccaneers' official site reports."
+      "injury_comment": "Waller (knee) is listed as doubtful for Sunday's game at Pittsburgh."
     }
   ],
   "out": [
@@ -494,6 +273,32 @@
       "injury_comment": null
     },
     {
+      "player_id": "8112",
+      "source_id": "4426502",
+      "player_name": "Drake London",
+      "position": "WR",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons&#39; official site reports."
+    },
+    {
+      "player_id": "9509",
+      "source_id": "4430807",
+      "player_name": "Bijan Robinson",
+      "position": "RB",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
+    },
+    {
       "player_id": "7571",
       "source_id": "4360939",
       "player_name": "Rashod Bateman",
@@ -505,6 +310,19 @@
       "injury_detail": "Personal",
       "est_return_date": "2027-02-15",
       "injury_comment": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
+    },
+    {
+      "player_id": "13402",
+      "source_id": "4683153",
+      "player_name": "Skyler Bell",
+      "position": "WR",
+      "team_abbr": "BUF",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "inactive"
     },
     {
       "player_id": "12765",
@@ -557,6 +375,45 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "13726",
+      "source_id": "4808759",
+      "player_name": "Camden Brown",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Collarbone",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "out"
+    },
+    {
+      "player_id": "13577",
+      "source_id": "5159802",
+      "player_name": "Dallen Bentley",
+      "position": "TE",
+      "team_abbr": "DEN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "7583",
+      "source_id": "4241820",
+      "player_name": "Sam Ehlinger",
+      "position": "QB",
+      "team_abbr": "DEN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Ehlinger (coach's decision) is inactive but will operate as the Broncos' emergency third quarterback against the Bills on Friday."
     },
     {
       "player_id": "12504",
@@ -624,6 +481,71 @@
       "injury_comment": null
     },
     {
+      "player_id": "12544",
+      "source_id": "4911851",
+      "player_name": "LeQuint Allen Jr.",
+      "position": "RB",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Allen (shoulder) is listed as out for Sunday's game against Dallas."
+    },
+    {
+      "player_id": "9482",
+      "source_id": "4429086",
+      "player_name": "Michael Mayer",
+      "position": "TE",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
+    },
+    {
+      "player_id": "12509",
+      "source_id": "4686612",
+      "player_name": "Tre' Harris",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Harris (back) has been ruled out for Sunday's game against the Dolphins."
+    },
+    {
+      "player_id": "13011",
+      "source_id": "4431342",
+      "player_name": "Brennan Presley",
+      "position": "WR",
+      "team_abbr": "LAR",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13275",
+      "source_id": "4685522",
+      "player_name": "Ty Simpson",
+      "position": "QB",
+      "team_abbr": "LAR",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Simpson (coach's decision) is inactive for Friday's game versus the Seahawks, though he is listed as the team's emergency quarterback, Nate Atkins of The Athletic reports."
+    },
+    {
       "player_id": "13321",
       "source_id": "4608858",
       "player_name": "Dan Villari",
@@ -635,6 +557,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "6798",
+      "source_id": "4241802",
+      "player_name": "Jalen Reagor",
+      "position": "WR",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Groin",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Reagor (groin) has been ruled out for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
     },
     {
       "player_id": "13890",
@@ -780,6 +715,32 @@
       "injury_comment": "The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports."
     },
     {
+      "player_id": "2216",
+      "source_id": "16737",
+      "player_name": "Mike Evans",
+      "position": "WR",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Achilles",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+    },
+    {
+      "player_id": "5872",
+      "source_id": "3126486",
+      "player_name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Samuel (shoulder) has been ruled out for Sunday's game in Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+    },
+    {
       "player_id": "11651",
       "source_id": "4372561",
       "player_name": "Isaac Guerendo",
@@ -803,7 +764,20 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Charbonnet (concussion) has been ruled out for Friday's game against the Rams, Bob Condotta of The Seattle Times reports."
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "4464",
+      "source_id": "3059989",
+      "player_name": "Nick Mullens",
+      "position": "QB",
+      "team_abbr": "SEA",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Mullens (coach's decision) is inactive but will operate as the Seahawks' emergency third quarterback against the Rams on Friday."
     },
     {
       "player_id": "13047",
@@ -817,6 +791,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "11584",
+      "source_id": "4596448",
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "team_abbr": "TB",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Personal",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports."
+    },
+    {
+      "player_id": "13279",
+      "source_id": "4871023",
+      "player_name": "Carnell Tate",
+      "position": "WR",
+      "team_abbr": "TEN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports."
     },
     {
       "player_id": "8135",
