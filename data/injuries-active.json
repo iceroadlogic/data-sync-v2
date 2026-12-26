@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-26T12:45:41.267Z",
+  "lastUpdated": "2026-12-26T18:43:10.483Z",
   "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 19,
+    "questionable": 18,
     "doubtful": 1,
-    "out": 45
+    "out": 46
   },
   "questionable": [
     {
@@ -136,7 +136,7 @@
       "injury_description": null,
       "injury_detail": "Ribs",
       "est_return_date": "2026-12-28",
-      "injury_comment": "St. Brown (ribs) was listed as limited on Friday's practice estimate."
+      "injury_comment": "Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports."
     },
     {
       "player_id": "4033",
@@ -228,19 +228,6 @@
       "injury_detail": "Elbow",
       "est_return_date": "2026-12-27",
       "injury_comment": "Ruckert (elbow) is questionable for Sunday's game against the Patriots but is expected to play, Rich Cimini of ESPN.com reports."
-    },
-    {
-      "player_id": "7600",
-      "source_id": "4361411",
-      "player_name": "Pat Freiermuth",
-      "position": "TE",
-      "team_abbr": "PIT",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week."
     },
     {
       "player_id": "6803",
@@ -726,6 +713,19 @@
       "injury_detail": "Oblique",
       "est_return_date": "2027-01-03",
       "injury_comment": "inactive"
+    },
+    {
+      "player_id": "7600",
+      "source_id": "4361411",
+      "player_name": "Pat Freiermuth",
+      "position": "TE",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports."
     },
     {
       "player_id": "4972",
