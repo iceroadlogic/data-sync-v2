@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-27T18:41:12.028Z",
+  "lastUpdated": "2026-12-27T22:40:04.319Z",
   "week": 16,
   "summary": {
     "total_players": 796,
     "questionable": 8,
     "doubtful": 1,
-    "out": 73
+    "out": 77
   },
   "questionable": [
     {
@@ -95,9 +95,9 @@
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Smith completed 18 of 23 passes for 261 yards, two touchdowns and one interception while rushing twice for minus-1 yard in Sunday's 35-14 win over the Cardinals. He also lost two fumbles."
+      "injury_detail": "Knee - MCL",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Jets head coach Aaron Glenn said after Sunday's 34-0 win over the Patriots that Smith (knee) is likely dealing with an MCL injury, but the quarterback will undergo further imaging before an official diagnosis is provided, Zack Rosenblatt of The Athletic reports."
     },
     {
       "player_id": "6803",
@@ -533,6 +533,19 @@
       "injury_comment": "Allen (shoulder) is listed as out for Sunday's game against Dallas."
     },
     {
+      "player_id": "13404",
+      "source_id": "4567747",
+      "player_name": "Garrett Nussmeier",
+      "position": "QB",
+      "team_abbr": "KC",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday."
+    },
+    {
       "player_id": "9482",
       "source_id": "4429086",
       "player_name": "Michael Mayer",
@@ -543,7 +556,33 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "12541",
+      "source_id": "4432775",
+      "player_name": "Dont'e Thornton Jr.",
+      "position": "WR",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13305",
+      "source_id": "4686658",
+      "player_name": "Mike Washington Jr.",
+      "position": "RB",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": "Washington turned his 12 carries into 64 yards during Sunday's 31-30 loss to the Broncos."
     },
     {
       "player_id": "6111",
@@ -933,7 +972,20 @@
       "injury_description": null,
       "injury_detail": "Achilles",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "12477",
+      "source_id": "4430431",
+      "player_name": "Kurtis Rourke",
+      "position": "QB",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "inactive"
     },
     {
       "player_id": "5872",
@@ -946,7 +998,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Samuel (shoulder) has been ruled out for Sunday's game in Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "11651",
@@ -1037,7 +1089,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports."
+      "injury_comment": "inactive"
     },
     {
       "player_id": "8135",
