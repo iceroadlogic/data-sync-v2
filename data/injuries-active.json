@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-26T18:43:10.483Z",
+  "lastUpdated": "2026-12-27T01:19:15.396Z",
   "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 18,
+    "questionable": 14,
     "doubtful": 1,
-    "out": 46
+    "out": 55
   },
   "questionable": [
     {
@@ -87,30 +87,17 @@
       "injury_comment": "Monangai will undergo an MRI on Saturday to determine the extent of the left knee injury that he suffered during Friday's 21-19 win against the Packers, Ian Rapoport of NFL Network reports. After initial testing, Monangai's ACL is intact, but the situation is less clear for his meniscus and MCL."
     },
     {
-      "player_id": "9224",
-      "source_id": "4362238",
-      "player_name": "Chase Brown",
+      "player_id": "8207",
+      "source_id": "4429676",
+      "player_name": "Tyler Goodson",
       "position": "RB",
-      "team_abbr": "CIN",
+      "team_abbr": "DAL",
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2026-12-26",
-      "injury_comment": "Brown (ankle) is listed as questionable for Saturday's game against the Colts."
-    },
-    {
-      "player_id": "13477",
-      "source_id": "5092508",
-      "player_name": "Colbie Young",
-      "position": "WR",
-      "team_abbr": "CIN",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Ribs",
-      "est_return_date": "2026-12-26",
-      "injury_comment": "Young (ribs) is listed as questionable for Saturday's game against the Colts."
+      "injury_detail": "Knee - ACL + MCL",
+      "est_return_date": "2026-12-27",
+      "injury_comment": "The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports."
     },
     {
       "player_id": "8205",
@@ -123,7 +110,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2026-12-28",
-      "injury_comment": "Pacheco (ankle) was listed as limited on Friday's practice estimate."
+      "injury_comment": "Pacheco (ankle) is listed as questionable for Monday's game against the Giants."
     },
     {
       "player_id": "7547",
@@ -136,7 +123,7 @@
       "injury_description": null,
       "injury_detail": "Ribs",
       "est_return_date": "2026-12-28",
-      "injury_comment": "Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports."
+      "injury_comment": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants."
     },
     {
       "player_id": "4033",
@@ -191,32 +178,6 @@
       "injury_comment": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     },
     {
-      "player_id": "3048",
-      "source_id": "2531358",
-      "player_name": "Chris Manhertz",
-      "position": "TE",
-      "team_abbr": "NYG",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "questionable"
-    },
-    {
-      "player_id": "7090",
-      "source_id": "4040655",
-      "player_name": "Darnell Mooney",
-      "position": "WR",
-      "team_abbr": "NYG",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-28",
-      "injury_comment": "Mooney (knee) was listed as a non-participant on Friday's estimated injury report, Dan Salomone of the Giants' official site reports."
-    },
-    {
       "player_id": "8145",
       "source_id": "4361372",
       "player_name": "Jeremy Ruckert",
@@ -228,19 +189,6 @@
       "injury_detail": "Elbow",
       "est_return_date": "2026-12-27",
       "injury_comment": "Ruckert (elbow) is questionable for Sunday's game against the Patriots but is expected to play, Rich Cimini of ESPN.com reports."
-    },
-    {
-      "player_id": "6803",
-      "source_id": "4360438",
-      "player_name": "Brandon Aiyuk",
-      "position": "WR",
-      "team_abbr": "WAS",
-      "injury_status": "practice-squad",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
     }
   ],
   "doubtful": [
@@ -377,6 +325,32 @@
       "injury_comment": "Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday."
     },
     {
+      "player_id": "9224",
+      "source_id": "4362238",
+      "player_name": "Chase Brown",
+      "position": "RB",
+      "team_abbr": "CIN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2026-12-31",
+      "injury_comment": "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports."
+    },
+    {
+      "player_id": "13477",
+      "source_id": "5092508",
+      "player_name": "Colbie Young",
+      "position": "WR",
+      "team_abbr": "CIN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ribs",
+      "est_return_date": "2026-12-26",
+      "injury_comment": "Young (ribs) is inactive for Saturday's game against the Colts."
+    },
+    {
       "player_id": "13435",
       "source_id": "4565859",
       "player_name": "Joe Royer",
@@ -388,19 +362,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "13726",
-      "source_id": "4808759",
-      "player_name": "Camden Brown",
-      "position": "WR",
-      "team_abbr": "DAL",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Collarbone",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports."
     },
     {
       "player_id": "13577",
@@ -494,6 +455,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "8002",
+      "source_id": "4039034",
+      "player_name": "Shane Buechele",
+      "position": "QB",
+      "team_abbr": "IND",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Buechele (coach's decision) is inactive but will be the Colts' emergency third quarterback Saturday against the Bengals."
+    },
+    {
       "player_id": "12544",
       "source_id": "4911851",
       "player_name": "LeQuint Allen Jr.",
@@ -585,6 +559,45 @@
       "injury_comment": "Reagor (groin) has been ruled out for Sunday's game against the Chargers, Marcel Louis-Jacques of ESPN.com reports."
     },
     {
+      "player_id": "12775",
+      "source_id": "4573398",
+      "player_name": "Max Brosmer",
+      "position": "QB",
+      "team_abbr": "MIN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": null,
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "11911",
+      "source_id": "4360637",
+      "player_name": "Jeshaun Jones",
+      "position": "WR",
+      "team_abbr": "MIN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": null,
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "3161",
+      "source_id": "2573079",
+      "player_name": "Carson Wentz",
+      "position": "QB",
+      "team_abbr": "MIN",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Wentz (coach's decision) is inactive and will be Minnesota's emergency third quarterback Saturday against the Commanders."
+    },
+    {
       "player_id": "13890",
       "source_id": "4688418",
       "player_name": "Michael Briscoe",
@@ -648,6 +661,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "7090",
+      "source_id": "4040655",
+      "player_name": "Darnell Mooney",
+      "position": "WR",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Mooney (knee) has been ruled out for Monday night's game against the Lions,  Dan Salomone of the Giants' official site reports."
     },
     {
       "player_id": "10228",
@@ -776,8 +802,8 @@
       "injury_designation": "Out",
       "injury_description": null,
       "injury_detail": "Pectoral",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "Guerendo (pectoral) was designated to return from the reserve/PUP list Wednesday."
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City."
     },
     {
       "player_id": "9753",
@@ -855,7 +881,46 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2027-01-02",
-      "injury_comment": "Burks (quadriceps) won't play Saturday against Minnesota, Tashan Reed of The Washington Post reports."
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13418",
+      "source_id": "5151317",
+      "player_name": "Robert Henry Jr.",
+      "position": "RB",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": null,
+      "injury_comment": "inactive"
+    },
+    {
+      "player_id": "13557",
+      "source_id": "4432722",
+      "player_name": "Athan Kaliakmanis",
+      "position": "QB",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Coach's Decision",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Kaliakmanis (coach's decision) is inactive but will operate as the Commanders' emergency third quarterback against the Vikings on Saturday."
+    },
+    {
+      "player_id": "6803",
+      "source_id": "4360438",
+      "player_name": "Brandon Aiyuk",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "practice-squad",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     }
   ]
 }
