@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "lastUpdated": "2026-12-26T16:02:54.923Z",
+  "lastUpdated": "2026-12-27T01:13:42.759Z",
   "games": [
     {
       "game_id": "401873140",
@@ -9,9 +9,9 @@
       "stadium": "Lincoln Financial Field",
       "is_dome": false,
       "weather": {
-        "temp": 48,
-        "wind": "5 to 10 mph SW",
-        "conditions": "Partly Sunny",
+        "temp": 30,
+        "wind": "0 to 5 mph SW",
+        "conditions": "Mostly Cloudy",
         "precipitation": "0%"
       }
     },
@@ -22,10 +22,10 @@
       "stadium": "Soldier Field",
       "is_dome": false,
       "weather": {
-        "temp": 44,
-        "wind": "5 to 10 mph SSW",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "12%"
+        "temp": 36,
+        "wind": "0 to 5 mph NE",
+        "conditions": "Light Rain Likely",
+        "precipitation": "59%"
       }
     },
     {
@@ -35,10 +35,10 @@
       "stadium": "Empower Field at Mile High",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "5 to 12 mph N",
-        "conditions": "Sunny",
-        "precipitation": "3%"
+        "temp": 25,
+        "wind": "7 mph SSW",
+        "conditions": "Partly Cloudy",
+        "precipitation": "0%"
       }
     },
     {
@@ -49,9 +49,9 @@
       "is_dome": false,
       "weather": {
         "temp": 47,
-        "wind": "8 to 13 mph S",
-        "conditions": "Light Rain",
-        "precipitation": "95%"
+        "wind": "13 mph S",
+        "conditions": "Rain Showers",
+        "precipitation": "76%"
       }
     },
     {
@@ -86,7 +86,7 @@
       "is_dome": false,
       "weather": {
         "temp": 30,
-        "wind": "0 to 5 mph S",
+        "wind": "2 mph SE",
         "conditions": "Mostly Cloudy",
         "precipitation": "1%"
       }
@@ -98,10 +98,10 @@
       "stadium": "Hard Rock Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 79,
-        "wind": "5 mph N",
-        "conditions": "Chance Rain Showers",
-        "precipitation": "33%"
+        "temp": 78,
+        "wind": "3 mph NE",
+        "conditions": "Scattered Rain Showers",
+        "precipitation": "30%"
       }
     },
     {
@@ -119,10 +119,10 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
+        "temp": 48,
         "wind": "0 to 3 mph SE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "7%"
+        "precipitation": "3%"
       }
     },
     {
@@ -132,10 +132,10 @@
       "stadium": "M&T Bank Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 50,
+        "temp": 47,
         "wind": "0 to 5 mph E",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "0%"
+        "conditions": "Cloudy",
+        "precipitation": "6%"
       }
     },
     {
@@ -153,8 +153,8 @@
       "stadium": "GEHA Field at Arrowhead Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 48,
-        "wind": "0 to 5 mph W",
+        "temp": 47,
+        "wind": "0 to 5 mph WNW",
         "conditions": "Sunny",
         "precipitation": "0%"
       }
