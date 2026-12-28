@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-28T02:23:35.975Z",
+  "lastUpdated": "2026-12-28T16:04:20.295Z",
   "week": 16,
   "summary": {
     "total_players": 796,
-    "questionable": 10,
+    "questionable": 13,
     "doubtful": 1,
     "out": 76
   },
@@ -48,6 +48,19 @@
       "injury_comment": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. \"First call was hyperextension,\" Moore added. \"Pretty severe at the time. Still hurts a little.\""
     },
     {
+      "player_id": "6786",
+      "source_id": "4241389",
+      "player_name": "CeeDee Lamb",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports."
+    },
+    {
       "player_id": "10871",
       "source_id": "4372096",
       "player_name": "Luke Schoonmaker",
@@ -57,8 +70,8 @@
       "injury_designation": "Questionable",
       "injury_description": null,
       "injury_detail": "Ankle",
-      "est_return_date": "2026-12-27",
-      "injury_comment": "questionable"
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Schoonmaker (ankle) has been ruled out for the rest of Sunday night's contest against the Jaguars, Tommy Yarrish of the Cowboys' official site reports."
     },
     {
       "player_id": "8205",
@@ -87,6 +100,32 @@
       "injury_comment": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam Schefter of ESPN reports."
     },
     {
+      "player_id": "13394",
+      "source_id": "4879194",
+      "player_name": "Josh Cameron",
+      "position": "WR",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Neck",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys."
+    },
+    {
+      "player_id": "11631",
+      "source_id": "4432773",
+      "player_name": "Brian Thomas Jr.",
+      "position": "WR",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hamstring",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars."
+    },
+    {
       "player_id": "4995",
       "source_id": "4045305",
       "player_name": "Ian Thomas",
@@ -95,7 +134,7 @@
       "injury_status": "active",
       "injury_designation": "Questionable",
       "injury_description": null,
-      "injury_detail": "Head",
+      "injury_detail": "Concussion",
       "est_return_date": "2027-01-03",
       "injury_comment": "Thomas (head) has been ruled out for the rest of Sunday's contest against the Titans."
     },

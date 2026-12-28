@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T02:23:35.975Z",
+  "lastUpdated": "2026-12-28T16:04:20.295Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -12138,6 +12138,13 @@
           "date": "2026-12-17",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Concussion",
+          "team": "DAL"
         }
       ]
     },
@@ -36132,6 +36139,13 @@
           "date": "2026-09-18",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Hamstring",
+          "team": "JAX"
         }
       ]
     },
@@ -52501,6 +52515,19 @@
           "from": "Healthy",
           "to": "IR",
           "team": "KC"
+        }
+      ]
+    },
+    "13394": {
+      "name": "Josh Cameron",
+      "position": "WR",
+      "transitions": [
+        {
+          "date": "2026-12-28",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Neck",
+          "team": "JAX"
         }
       ]
     },
