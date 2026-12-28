@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T22:40:04.319Z",
+  "lastUpdated": "2026-12-28T02:23:35.975Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -7040,6 +7040,13 @@
           "date": "2026-12-10",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Head",
+          "team": "LV"
         }
       ]
     },
@@ -22644,6 +22651,11 @@
           "to": "Questionable",
           "detail": "Knee - ACL + MCL",
           "team": "DAL"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -30095,6 +30107,13 @@
           "date": "2026-11-22",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "DAL"
         }
       ]
     },
@@ -50906,6 +50925,13 @@
           "date": "2026-12-27",
           "from": "Healthy",
           "to": "Out",
+          "team": "LV"
+        },
+        {
+          "date": "2026-12-28",
+          "from": "Out",
+          "to": "Questionable",
+          "detail": "Concussion",
           "team": "LV"
         }
       ]
