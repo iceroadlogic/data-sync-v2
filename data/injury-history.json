@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T21:48:47.366Z",
+  "lastUpdated": "2026-12-29T03:17:49.951Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -4447,6 +4447,13 @@
           "date": "2026-12-24",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "CIN"
         }
       ]
     },
@@ -15443,6 +15450,11 @@
           "to": "Questionable",
           "detail": "Ribs",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -21412,6 +21424,13 @@
           "to": "Questionable",
           "detail": "Groin",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Questionable",
+          "to": "Out",
+          "detail": "Groin",
+          "team": "MIA"
         }
       ]
     },
@@ -22585,6 +22604,13 @@
           "date": "2026-12-22",
           "from": "Out",
           "to": "Questionable",
+          "detail": "Ankle",
+          "team": "DET"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Ankle",
           "team": "DET"
         }
@@ -24646,6 +24672,11 @@
           "to": "Out",
           "detail": "Ankle",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Out",
+          "to": "Healthy"
         }
       ]
     },
@@ -30198,6 +30229,13 @@
           "date": "2026-12-28",
           "from": "Healthy",
           "to": "Questionable",
+          "detail": "Ankle",
+          "team": "DAL"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Ankle",
           "team": "DAL"
         }
@@ -45496,6 +45534,13 @@
           "date": "2025-11-27",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "DET"
         }
       ]
     },
@@ -46996,6 +47041,13 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Healthy",
+          "to": "Out",
+          "detail": "Coach's Decision",
+          "team": "NYG"
         }
       ]
     },
@@ -54499,6 +54551,11 @@
           "to": "Out",
           "detail": "Ribs",
           "team": "CIN"
+        },
+        {
+          "date": "2026-12-29",
+          "from": "Out",
+          "to": "Healthy"
         }
       ]
     },
