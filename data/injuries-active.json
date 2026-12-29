@@ -1,13 +1,26 @@
 {
-  "lastUpdated": "2026-12-29T04:35:42.159Z",
-  "week": 16,
+  "lastUpdated": "2026-12-29T14:49:47.713Z",
+  "week": 17,
   "summary": {
-    "total_players": 797,
-    "questionable": 12,
-    "doubtful": 1,
-    "out": 42
+    "total_players": 796,
+    "questionable": 35,
+    "doubtful": 2,
+    "out": 18
   },
   "questionable": [
+    {
+      "player_id": "11648",
+      "source_id": "4428512",
+      "player_name": "Kedon Slovis",
+      "position": "QB",
+      "team_abbr": "ARI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
     {
       "player_id": "7597",
       "source_id": "4044144",
@@ -20,6 +33,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "8112",
+      "source_id": "4426502",
+      "player_name": "Drake London",
+      "position": "WR",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports."
+    },
+    {
+      "player_id": "9509",
+      "source_id": "4430807",
+      "player_name": "Bijan Robinson",
+      "position": "RB",
+      "team_abbr": "ATL",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports."
     },
     {
       "player_id": "10236",
@@ -35,6 +74,19 @@
       "injury_comment": "Coach Joe Brady said Monday that the Bills got good news in terms of the injury evaluations of both Kincaid (hip) and WR DJ Moore (knee), Jay Skurski of The Buffalo News reports."
     },
     {
+      "player_id": "12765",
+      "source_id": "4688552",
+      "player_name": "Keleki Latu",
+      "position": "TE",
+      "team_abbr": "BUF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "4983",
       "source_id": "3915416",
       "player_name": "DJ Moore",
@@ -46,6 +98,19 @@
       "injury_detail": "Knee",
       "est_return_date": "2027-01-03",
       "injury_comment": "Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports."
+    },
+    {
+      "player_id": "2505",
+      "source_id": "2576925",
+      "player_name": "Darren Waller",
+      "position": "TE",
+      "team_abbr": "CAR",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "4147",
@@ -74,6 +139,71 @@
       "injury_comment": "Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports."
     },
     {
+      "player_id": "9221",
+      "source_id": "4429795",
+      "player_name": "Jahmyr Gibbs",
+      "position": "RB",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Hip",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with \"a little bit of a hip contusion,\" Jeremy Reisman of PrideOfDetroit.com reports."
+    },
+    {
+      "player_id": "8205",
+      "source_id": "4361529",
+      "player_name": "Isiah Pacheco",
+      "position": "RB",
+      "team_abbr": "DET",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Pacheco (ankle) is inactive for Monday's game against the Giants."
+    },
+    {
+      "player_id": "9502",
+      "source_id": "4366031",
+      "player_name": "Tank Dell",
+      "position": "WR",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2027-01-04",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "13307",
+      "source_id": "4695705",
+      "player_name": "Marlin Klein",
+      "position": "TE",
+      "team_abbr": "HOU",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-01-04",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "12544",
+      "source_id": "4911851",
+      "player_name": "LeQuint Allen Jr.",
+      "position": "RB",
+      "team_abbr": "JAX",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "13394",
       "source_id": "4879194",
       "player_name": "Josh Cameron",
@@ -98,6 +228,19 @@
       "injury_detail": "Hamstring",
       "est_return_date": "2027-01-02",
       "injury_comment": "Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars."
+    },
+    {
+      "player_id": "9482",
+      "source_id": "4429086",
+      "player_name": "Michael Mayer",
+      "position": "TE",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "4995",
@@ -126,6 +269,19 @@
       "injury_comment": "Washington has been ruled out for the rest of Sunday's game against the Titans due to a concussion."
     },
     {
+      "player_id": "12509",
+      "source_id": "4686612",
+      "player_name": "Tre' Harris",
+      "position": "WR",
+      "team_abbr": "LAC",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Back",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "6865",
       "source_id": "4242557",
       "player_name": "Colby Parkinson",
@@ -139,6 +295,45 @@
       "injury_comment": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today reports."
     },
     {
+      "player_id": "6798",
+      "source_id": "4241802",
+      "player_name": "Jalen Reagor",
+      "position": "WR",
+      "team_abbr": "MIA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Groin",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "11565",
+      "source_id": "4433970",
+      "player_name": "J.J. McCarthy",
+      "position": "QB",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports."
+    },
+    {
+      "player_id": "7090",
+      "source_id": "4040655",
+      "player_name": "Darnell Mooney",
+      "position": "WR",
+      "team_abbr": "NYG",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
       "player_id": "1373",
       "source_id": "15864",
       "player_name": "Geno Smith",
@@ -150,6 +345,110 @@
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-01-03",
       "injury_comment": "Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports."
+    },
+    {
+      "player_id": "13150",
+      "source_id": "4715355",
+      "player_name": "Darius Cooper",
+      "position": "WR",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "11577",
+      "source_id": "4431545",
+      "player_name": "Will Shipley",
+      "position": "RB",
+      "team_abbr": "PHI",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Oblique",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "7600",
+      "source_id": "4361411",
+      "player_name": "Pat Freiermuth",
+      "position": "TE",
+      "team_abbr": "PIT",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Freiermuth said Monday that he aggravated his knee and hamstring injuries during the Steelers' Week 15 tie with Baltimore, Brooke Pryor of ESPN.com reports."
+    },
+    {
+      "player_id": "2216",
+      "source_id": "16737",
+      "player_name": "Mike Evans",
+      "position": "WR",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Achilles",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports."
+    },
+    {
+      "player_id": "5872",
+      "source_id": "3126486",
+      "player_name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "team_abbr": "SF",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Shoulder",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Samuel (shoulder) or Mike Evans (Achilles) for the 49ers' Week 17 contest against the Eagles, Nick Wagoner of ESPN.com reports."
+    },
+    {
+      "player_id": "9753",
+      "source_id": "4426385",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "team_abbr": "SEA",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Seahawks head coach Mike Macdonald said Monday that he is \"optimistic\" Charbonnet (concussion) can play Sunday against the Panthers, Gregg Bell of The Tacoma News Tribune reports."
+    },
+    {
+      "player_id": "13279",
+      "source_id": "4871023",
+      "player_name": "Carnell Tate",
+      "position": "WR",
+      "team_abbr": "TEN",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "questionable"
+    },
+    {
+      "player_id": "8135",
+      "source_id": "4567156",
+      "player_name": "Treylon Burks",
+      "position": "WR",
+      "team_abbr": "WAS",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Quadriceps",
+      "est_return_date": "2027-01-02",
+      "injury_comment": "questionable"
     },
     {
       "player_id": "6803",
@@ -178,22 +477,22 @@
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-01-03",
       "injury_comment": "Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports."
+    },
+    {
+      "player_id": "13533",
+      "source_id": "4698597",
+      "player_name": "Barion Brown",
+      "position": "WR",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Doubtful",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "doubtful"
     }
   ],
   "out": [
-    {
-      "player_id": "11648",
-      "source_id": "4428512",
-      "player_name": "Kedon Slovis",
-      "position": "QB",
-      "team_abbr": "ARI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
     {
       "player_id": "11716",
       "source_id": "4696700",
@@ -208,32 +507,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "8112",
-      "source_id": "4426502",
-      "player_name": "Drake London",
-      "position": "WR",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports."
-    },
-    {
-      "player_id": "9509",
-      "source_id": "4430807",
-      "player_name": "Bijan Robinson",
-      "position": "RB",
-      "team_abbr": "ATL",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports."
-    },
-    {
       "player_id": "7571",
       "source_id": "4360939",
       "player_name": "Rashod Bateman",
@@ -245,32 +518,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "12765",
-      "source_id": "4688552",
-      "player_name": "Keleki Latu",
-      "position": "TE",
-      "team_abbr": "BUF",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Thumb",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "2505",
-      "source_id": "2576925",
-      "player_name": "Darren Waller",
-      "position": "TE",
-      "team_abbr": "CAR",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
     },
     {
       "player_id": "13435",
@@ -299,32 +546,6 @@
       "injury_comment": "Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports."
     },
     {
-      "player_id": "8205",
-      "source_id": "4361529",
-      "player_name": "Isiah Pacheco",
-      "position": "RB",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Pacheco (ankle) is inactive for Monday's game against the Giants."
-    },
-    {
-      "player_id": "12535",
-      "source_id": "5123663",
-      "player_name": "Isaac TeSlaa",
-      "position": "WR",
-      "team_abbr": "DET",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Coach's Decision",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "TeSlaa (coach's decision) is inactive for Monday's game against the Giants."
-    },
-    {
       "player_id": "9481",
       "source_id": "4428085",
       "player_name": "Luke Musgrave",
@@ -336,32 +557,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "9502",
-      "source_id": "4366031",
-      "player_name": "Tank Dell",
-      "position": "WR",
-      "team_abbr": "HOU",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Abdomen",
-      "est_return_date": "2027-01-04",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "13307",
-      "source_id": "4695705",
-      "player_name": "Marlin Klein",
-      "position": "TE",
-      "team_abbr": "HOU",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2027-01-04",
-      "injury_comment": "out"
     },
     {
       "player_id": "13437",
@@ -377,45 +572,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "12544",
-      "source_id": "4911851",
-      "player_name": "LeQuint Allen Jr.",
-      "position": "RB",
-      "team_abbr": "JAX",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2027-01-02",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "9482",
-      "source_id": "4429086",
-      "player_name": "Michael Mayer",
-      "position": "TE",
-      "team_abbr": "LV",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "12509",
-      "source_id": "4686612",
-      "player_name": "Tre' Harris",
-      "position": "WR",
-      "team_abbr": "LAC",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Back",
-      "est_return_date": "2027-01-02",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "13321",
       "source_id": "4608858",
       "player_name": "Dan Villari",
@@ -427,19 +583,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "6798",
-      "source_id": "4241802",
-      "player_name": "Jalen Reagor",
-      "position": "WR",
-      "team_abbr": "MIA",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Groin",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
     },
     {
       "player_id": "8161",
@@ -481,19 +624,6 @@
       "injury_comment": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports."
     },
     {
-      "player_id": "13533",
-      "source_id": "4698597",
-      "player_name": "Barion Brown",
-      "position": "WR",
-      "team_abbr": "NO",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
       "player_id": "12545",
       "source_id": "4360689",
       "player_name": "Tyler Shough",
@@ -518,32 +648,6 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
-    },
-    {
-      "player_id": "12715",
-      "source_id": "4590292",
-      "player_name": "Thomas Fidone II",
-      "position": "TE",
-      "team_abbr": "NYG",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Coach's Decision",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "inactive"
-    },
-    {
-      "player_id": "7090",
-      "source_id": "4040655",
-      "player_name": "Darnell Mooney",
-      "position": "WR",
-      "team_abbr": "NYG",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "inactive"
     },
     {
       "player_id": "10228",
@@ -572,45 +676,6 @@
       "injury_comment": null
     },
     {
-      "player_id": "13150",
-      "source_id": "4715355",
-      "player_name": "Darius Cooper",
-      "position": "WR",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "11577",
-      "source_id": "4431545",
-      "player_name": "Will Shipley",
-      "position": "RB",
-      "team_abbr": "PHI",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Oblique",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "7600",
-      "source_id": "4361411",
-      "player_name": "Pat Freiermuth",
-      "position": "TE",
-      "team_abbr": "PIT",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Freiermuth said Monday that he aggravated his knee and hamstring injuries during the Steelers' Week 15 tie with Baltimore, Brooke Pryor of ESPN.com reports."
-    },
-    {
       "player_id": "4972",
       "source_id": "3116407",
       "player_name": "Mason Rudolph",
@@ -624,32 +689,6 @@
       "injury_comment": "Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports."
     },
     {
-      "player_id": "2216",
-      "source_id": "16737",
-      "player_name": "Mike Evans",
-      "position": "WR",
-      "team_abbr": "SF",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Achilles",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports."
-    },
-    {
-      "player_id": "5872",
-      "source_id": "3126486",
-      "player_name": "Deebo Samuel Sr.",
-      "position": "WR",
-      "team_abbr": "SF",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Shoulder",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Samuel (shoulder) or Mike Evans (Achilles) for the 49ers' Week 17 contest against the Eagles, Nick Wagoner of ESPN.com reports."
-    },
-    {
       "player_id": "11651",
       "source_id": "4372561",
       "player_name": "Isaac Guerendo",
@@ -661,19 +700,6 @@
       "injury_detail": "Pectoral",
       "est_return_date": "2027-01-03",
       "injury_comment": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City."
-    },
-    {
-      "player_id": "9753",
-      "source_id": "4426385",
-      "player_name": "Zach Charbonnet",
-      "position": "RB",
-      "team_abbr": "SEA",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Concussion",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Seahawks head coach Mike Macdonald said Monday that he is \"optimistic\" Charbonnet (concussion) can play Sunday against the Panthers, Gregg Bell of The Tacoma News Tribune reports."
     },
     {
       "player_id": "13047",
@@ -700,32 +726,6 @@
       "injury_detail": "Personal",
       "est_return_date": "2027-02-15",
       "injury_comment": "Head coach Todd Bowles said Monday that the Buccaneers are keeping Irving (personal) on the 53-man roster for now and that it's \"possible\" the running back could return before the end of the season, River Wells of SI.com reports."
-    },
-    {
-      "player_id": "13279",
-      "source_id": "4871023",
-      "player_name": "Carnell Tate",
-      "position": "WR",
-      "team_abbr": "TEN",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "out"
-    },
-    {
-      "player_id": "8135",
-      "source_id": "4567156",
-      "player_name": "Treylon Burks",
-      "position": "WR",
-      "team_abbr": "WAS",
-      "injury_status": "active",
-      "injury_designation": "Out",
-      "injury_description": null,
-      "injury_detail": "Quadriceps",
-      "est_return_date": "2027-01-02",
-      "injury_comment": "out"
     }
   ]
 }
