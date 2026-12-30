@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "lastUpdated": "2026-12-30T02:28:40.097Z",
+  "lastUpdated": "2026-12-30T17:28:55.854Z",
   "games": [
     {
       "game_id": "401873156",
@@ -9,10 +9,10 @@
       "stadium": "Paycor Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 31,
-        "wind": "3 mph S",
+        "temp": 30,
+        "wind": "2 mph S",
         "conditions": "Partly Cloudy",
-        "precipitation": "3%"
+        "precipitation": "0%"
       }
     },
     {
@@ -23,9 +23,9 @@
       "is_dome": false,
       "weather": {
         "temp": 24,
-        "wind": "6 mph N",
-        "conditions": "Chance Rain And Snow",
-        "precipitation": "28%"
+        "wind": "7 mph N",
+        "conditions": "Slight Chance Rain And Snow",
+        "precipitation": "23%"
       }
     },
     {
@@ -36,9 +36,9 @@
       "is_dome": false,
       "weather": {
         "temp": 47,
-        "wind": "0 to 15 mph NNW",
-        "conditions": "Partly Cloudy",
-        "precipitation": "12%"
+        "wind": "0 to 10 mph NNW",
+        "conditions": "Mostly Clear",
+        "precipitation": "2%"
       }
     },
     {
@@ -48,7 +48,7 @@
       "stadium": "Raymond James Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 52,
+        "temp": 48,
         "wind": "3 mph NNE",
         "conditions": "Mostly Clear",
         "precipitation": "0%"
@@ -61,10 +61,10 @@
       "stadium": "EverBank Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 49,
-        "wind": "3 mph NW",
+        "temp": 46,
+        "wind": "2 mph W",
         "conditions": "Mostly Clear",
-        "precipitation": "3%"
+        "precipitation": "0%"
       }
     },
     {
@@ -83,8 +83,8 @@
       "is_dome": false,
       "weather": {
         "temp": 42,
-        "wind": "3 to 7 mph NE",
-        "conditions": "Partly Sunny",
+        "wind": "3 to 8 mph NE",
+        "conditions": "Mostly Sunny",
         "precipitation": "1%"
       }
     },
@@ -103,10 +103,10 @@
       "stadium": "Nissan Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 60,
-        "wind": "5 to 10 mph ESE",
+        "temp": 63,
+        "wind": "5 to 10 mph SE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "9%"
+        "precipitation": "12%"
       }
     },
     {
@@ -117,9 +117,9 @@
       "is_dome": false,
       "weather": {
         "temp": 76,
-        "wind": "5 to 9 mph NE",
+        "wind": "5 to 8 mph NE",
         "conditions": "Sunny",
-        "precipitation": "4%"
+        "precipitation": "2%"
       }
     },
     {
@@ -129,10 +129,10 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 42,
-        "wind": "10 mph N",
-        "conditions": "Slight Chance Light Snow then Mostly Sunny",
-        "precipitation": "19%"
+        "temp": 41,
+        "wind": "7 to 10 mph N",
+        "conditions": "Slight Chance Light Snow then Sunny",
+        "precipitation": "15%"
       }
     },
     {
@@ -142,7 +142,7 @@
       "stadium": "Bank of America Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 52,
+        "temp": 54,
         "wind": "5 mph NE",
         "conditions": "Mostly Sunny",
         "precipitation": "0%"
@@ -163,10 +163,10 @@
       "stadium": "Soldier Field",
       "is_dome": false,
       "weather": {
-        "temp": 45,
-        "wind": "5 to 10 mph ESE",
+        "temp": 46,
+        "wind": "10 to 15 mph ESE",
         "conditions": "Partly Sunny",
-        "precipitation": "12%"
+        "precipitation": "13%"
       }
     },
     {
@@ -177,9 +177,9 @@
       "is_dome": false,
       "weather": {
         "temp": 58,
-        "wind": "10 to 18 mph SSE",
+        "wind": "8 to 18 mph S",
         "conditions": "Rain",
-        "precipitation": "88%"
+        "precipitation": "98%"
       }
     },
     {
@@ -190,9 +190,9 @@
       "is_dome": false,
       "weather": {
         "temp": 37,
-        "wind": "9 mph E",
-        "conditions": "Chance Rain And Snow",
-        "precipitation": "44%"
+        "wind": "8 to 12 mph ESE",
+        "conditions": "Chance Light Rain",
+        "precipitation": "49%"
       }
     }
   ]
