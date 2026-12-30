@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "lastUpdated": "2026-12-29T17:45:25.154Z",
+  "lastUpdated": "2026-12-30T02:28:40.097Z",
   "games": [
     {
       "game_id": "401873156",
@@ -9,8 +9,8 @@
       "stadium": "Paycor Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 30,
-        "wind": "0 to 3 mph S",
+        "temp": 31,
+        "wind": "3 mph S",
         "conditions": "Partly Cloudy",
         "precipitation": "3%"
       }
@@ -24,8 +24,8 @@
       "weather": {
         "temp": 24,
         "wind": "6 mph N",
-        "conditions": "Slight Chance Light Snow",
-        "precipitation": "18%"
+        "conditions": "Chance Rain And Snow",
+        "precipitation": "28%"
       }
     },
     {
@@ -35,10 +35,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 46,
-        "wind": "0 to 10 mph N",
-        "conditions": "Mostly Clear",
-        "precipitation": "4%"
+        "temp": 47,
+        "wind": "0 to 15 mph NNW",
+        "conditions": "Partly Cloudy",
+        "precipitation": "12%"
       }
     },
     {
@@ -48,8 +48,8 @@
       "stadium": "Raymond James Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 51,
-        "wind": "5 mph NNE",
+        "temp": 52,
+        "wind": "3 mph NNE",
         "conditions": "Mostly Clear",
         "precipitation": "0%"
       }
@@ -61,10 +61,10 @@
       "stadium": "EverBank Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 48,
-        "wind": "5 mph N",
+        "temp": 49,
+        "wind": "3 mph NW",
         "conditions": "Mostly Clear",
-        "precipitation": "1%"
+        "precipitation": "3%"
       }
     },
     {
@@ -82,9 +82,9 @@
       "stadium": "Huntington Bank Field",
       "is_dome": false,
       "weather": {
-        "temp": 41,
-        "wind": "3 to 7 mph E",
-        "conditions": "Mostly Sunny",
+        "temp": 42,
+        "wind": "3 to 7 mph NE",
+        "conditions": "Partly Sunny",
         "precipitation": "1%"
       }
     },
@@ -103,10 +103,10 @@
       "stadium": "Nissan Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 59,
-        "wind": "5 to 10 mph SE",
+        "temp": 60,
+        "wind": "5 to 10 mph ESE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "4%"
+        "precipitation": "9%"
       }
     },
     {
@@ -116,10 +116,10 @@
       "stadium": "Hard Rock Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 75,
+        "temp": 76,
         "wind": "5 to 9 mph NE",
-        "conditions": "Mostly Sunny",
-        "precipitation": "9%"
+        "conditions": "Sunny",
+        "precipitation": "4%"
       }
     },
     {
@@ -129,10 +129,10 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 40,
-        "wind": "9 mph N",
-        "conditions": "Sunny",
-        "precipitation": "9%"
+        "temp": 42,
+        "wind": "10 mph N",
+        "conditions": "Slight Chance Light Snow then Mostly Sunny",
+        "precipitation": "19%"
       }
     },
     {
@@ -142,9 +142,9 @@
       "stadium": "Bank of America Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 50,
+        "temp": 52,
         "wind": "5 mph NE",
-        "conditions": "Sunny",
+        "conditions": "Mostly Sunny",
         "precipitation": "0%"
       }
     },
@@ -164,9 +164,9 @@
       "is_dome": false,
       "weather": {
         "temp": 45,
-        "wind": "5 to 10 mph SE",
-        "conditions": "Mostly Cloudy",
-        "precipitation": "8%"
+        "wind": "5 to 10 mph ESE",
+        "conditions": "Partly Sunny",
+        "precipitation": "12%"
       }
     },
     {
@@ -176,10 +176,10 @@
       "stadium": "Levi's Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 59,
-        "wind": "12 to 20 mph SSE",
+        "temp": 58,
+        "wind": "10 to 18 mph SSE",
         "conditions": "Rain",
-        "precipitation": "94%"
+        "precipitation": "88%"
       }
     },
     {
@@ -189,10 +189,10 @@
       "stadium": "Lambeau Field",
       "is_dome": false,
       "weather": {
-        "temp": 36,
-        "wind": "8 mph ESE",
-        "conditions": "Chance Light Rain",
-        "precipitation": "53%"
+        "temp": 37,
+        "wind": "9 mph E",
+        "conditions": "Chance Rain And Snow",
+        "precipitation": "44%"
       }
     }
   ]
