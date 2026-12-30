@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:22:54.719Z",
+  "lastUpdated": "2026-12-30T01:00:09.274Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -1813,6 +1813,13 @@
           "date": "2026-12-24",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "WAS"
         }
       ]
     },
@@ -21487,6 +21494,13 @@
           "to": "Out",
           "detail": "Groin",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Out",
+          "to": "IR",
+          "detail": "Abdomen",
+          "team": "MIA"
         }
       ]
     },
@@ -25346,6 +25360,13 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "LV"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Questionable",
+          "to": "IR",
+          "detail": "Knee",
+          "team": "LV"
         }
       ]
     },
@@ -28158,6 +28179,13 @@
           "date": "2026-12-24",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Neck",
+          "team": "JAX"
         }
       ]
     },
@@ -32592,6 +32620,13 @@
           "date": "2026-12-29",
           "from": "Questionable",
           "to": "Doubtful",
+          "detail": "Thumb",
+          "team": "NYG"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Doubtful",
+          "to": "Out",
           "detail": "Thumb",
           "team": "NYG"
         }
@@ -39795,6 +39830,13 @@
           "date": "2026-10-16",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Healthy",
+          "to": "IR",
+          "detail": "Undisclosed",
+          "team": "TEN"
         }
       ]
     },
@@ -45633,6 +45675,13 @@
           "date": "2026-12-27",
           "from": "Questionable",
           "to": "Doubtful",
+          "detail": "Knee - MCL",
+          "team": "CHI"
+        },
+        {
+          "date": "2026-12-30",
+          "from": "Doubtful",
+          "to": "Out",
           "detail": "Knee - MCL",
           "team": "CHI"
         }

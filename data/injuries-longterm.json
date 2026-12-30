@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-29T19:22:54.719Z",
+  "lastUpdated": "2026-12-30T01:00:09.274Z",
   "week": 17,
   "summary": {
-    "total_players": 796,
-    "ir": 109,
+    "total_players": 797,
+    "ir": 112,
     "suspended": 0
   },
   "ir": [
@@ -710,6 +710,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "9482",
+      "source_id": "4429086",
+      "player_name": "Michael Mayer",
+      "position": "TE",
+      "team_abbr": "LV",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports."
+    },
+    {
       "player_id": "7610",
       "source_id": "4383351",
       "player_name": "Trey Lance",
@@ -879,6 +892,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "8161",
+      "source_id": "4242512",
+      "player_name": "Malik Willis",
+      "position": "QB",
+      "team_abbr": "MIA",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Abdomen",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Dolphins placed Willis (core) on injured reserve Tuesday."
+    },
+    {
       "player_id": "12700",
       "source_id": "4708049",
       "player_name": "Gavin Bartholomew",
@@ -1045,7 +1071,7 @@
       "injury_description": null,
       "injury_detail": "Knee - Meniscus",
       "est_return_date": "2027-02-15",
-      "injury_comment": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports."
+      "injury_comment": "Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is \"on schedule\" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports."
     },
     {
       "player_id": "6699",
@@ -1332,6 +1358,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "12357",
+      "source_id": "4360978",
+      "player_name": "David Martin-Robinson",
+      "position": "TE",
+      "team_abbr": "TEN",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Undisclosed",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports."
     },
     {
       "player_id": "8126",
