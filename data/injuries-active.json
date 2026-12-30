@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-30T13:57:35.850Z",
+  "lastUpdated": "2026-12-30T20:39:34.504Z",
   "week": 17,
   "summary": {
     "total_players": 797,
-    "questionable": 36,
+    "questionable": 35,
     "doubtful": 1,
-    "out": 19
+    "out": 20
   },
   "questionable": [
     {
@@ -45,7 +45,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Coach Kevin Stefanski said Monday that London (concussion) is considered day-to-day as this coming Sunday's game against the Saints approaches, Marc Raimondi of ESPN.com reports."
+      "injury_comment": "Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is \"trending in the right direction,\" Marc Raimondi of ESPN.com reports."
     },
     {
       "player_id": "9509",
@@ -58,7 +58,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Robinson (knee) remains day-to-day, with head coach Kevin Stefanski saying Monday that a \"better update\" is expected Wednesday, Marc Raimondi of ESPN.com reports."
+      "injury_comment": "Robinson (knee) said Wednesday that he feels \"ready to go\" for Sunday's game versus the Saints, Daniel Flick of The Atlanta Journal-Constitution reports."
     },
     {
       "player_id": "10236",
@@ -97,7 +97,7 @@
       "injury_description": null,
       "injury_detail": "Knee",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports."
+      "injury_comment": "Moore (knee) will be deemed non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
     },
     {
       "player_id": "2505",
@@ -113,19 +113,6 @@
       "injury_comment": "questionable"
     },
     {
-      "player_id": "4147",
-      "source_id": "3116389",
-      "player_name": "Samaje Perine",
-      "position": "RB",
-      "team_abbr": "CIN",
-      "injury_status": "active",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": "Knee",
-      "est_return_date": "2026-12-31",
-      "injury_comment": "Perine (knee) was listed as a limited participant in Tuesday's practice."
-    },
-    {
       "player_id": "6786",
       "source_id": "4241389",
       "player_name": "CeeDee Lamb",
@@ -136,7 +123,7 @@
       "injury_description": null,
       "injury_detail": "Concussion",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Lamb has been diagnosed with a concussion and placed in the protocol for head injuries following Sunday's 30-24 loss to the Jaguars, per head coach Brian Schottenheimer, Tommy Yarrish of the Cowboys' official site reports."
+      "injury_comment": "Lamb (concussion) didn't take part in Wednesday's walkthrough, Todd Archer of ESPN.com reports."
     },
     {
       "player_id": "9221",
@@ -240,7 +227,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2027-01-02",
-      "injury_comment": "Thomas (hamstring) was deemed a non-participant in Tuesday's practice walkthrough."
+      "injury_comment": "Thomas (hamstring) wasn't spotted at practice Wednesday, John Shipley of SI.com reports."
     },
     {
       "player_id": "11624",
@@ -253,7 +240,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2027-01-02",
-      "injury_comment": "Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports."
+      "injury_comment": "Worthy (shoulder) wasn't participating in Wednesday's practice, Pete Sweeney of The Kansas City Star reports."
     },
     {
       "player_id": "4995",
@@ -321,6 +308,19 @@
       "injury_comment": "questionable"
     },
     {
+      "player_id": "7611",
+      "source_id": "4569173",
+      "player_name": "Rhamondre Stevenson",
+      "position": "RB",
+      "team_abbr": "NE",
+      "injury_status": "active",
+      "injury_designation": "Questionable",
+      "injury_description": null,
+      "injury_detail": "Knee",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Stevenson (knee) wasn't present for Wednesday's practice, Evan Lazar of the Patriots' official site reports."
+    },
+    {
       "player_id": "7090",
       "source_id": "4040655",
       "player_name": "Darnell Mooney",
@@ -344,7 +344,7 @@
       "injury_description": null,
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports."
+      "injury_comment": "Smith (knee) will be listed as limited in Wednesday's walkthrough, according to Jets coach Aaron Glenn."
     },
     {
       "player_id": "13150",
@@ -370,7 +370,7 @@
       "injury_description": null,
       "injury_detail": "Oblique",
       "est_return_date": "2027-01-03",
-      "injury_comment": "questionable"
+      "injury_comment": "Shipley (oblique) wasn't spotted on the field for Wednesday's practice, Olivia Reiner of The Philadelphia Inquirer reports."
     },
     {
       "player_id": "7600",
@@ -396,7 +396,7 @@
       "injury_description": null,
       "injury_detail": "Achilles",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Evans (Achilles) or Deebo Samuel (shoulder) for the 49ers' Week 17 game against the Eagles, Nick Wagoner of ESPN.com reports."
+      "injury_comment": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
     },
     {
       "player_id": "5872",
@@ -409,7 +409,7 @@
       "injury_description": null,
       "injury_detail": "Shoulder",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan said Monday that he won't rule out Samuel (shoulder) or Mike Evans (Achilles) for the 49ers' Week 17 contest against the Eagles, Nick Wagoner of ESPN.com reports."
+      "injury_comment": "San Francisco head coach Kyle Shanahan said that Samuel (shoulder) won't practice Wednesday, Matt Barrows of The Athletic reports."
     },
     {
       "player_id": "9753",
@@ -435,7 +435,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2027-01-03",
-      "injury_comment": "questionable"
+      "injury_comment": "Tate (ankle) won't practice Wednesday, Jim Wyatt of the Titans&#39; official site reports."
     },
     {
       "player_id": "8135",
@@ -448,7 +448,7 @@
       "injury_description": null,
       "injury_detail": "Quadriceps",
       "est_return_date": "2027-01-02",
-      "injury_comment": "Burks (quadriceps) did not practice Tuesday."
+      "injury_comment": "Burks (quadriceps) isn't participating in Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports."
     },
     {
       "player_id": "2449",
@@ -461,20 +461,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2027-01-02",
-      "injury_comment": "Diggs (illness) was listed as a non-participant on Tuesday's injury report."
-    },
-    {
-      "player_id": "6803",
-      "source_id": "4360438",
-      "player_name": "Brandon Aiyuk",
-      "position": "WR",
-      "team_abbr": "WAS",
-      "injury_status": "practice-squad",
-      "injury_designation": "Questionable",
-      "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_comment": "Diggs (illness) wasn't on the field for the open portion of Wednesday's practice, Ben Standig of The Team 980 Washington D.C. reports."
     }
   ],
   "doubtful": [
@@ -544,6 +531,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "10225",
+      "source_id": "4426485",
+      "player_name": "Jonathan Mingo",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "active",
+      "injury_designation": "Out",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Mingo is expected to have tendon surgery performed on his ankle next week, Todd Archer of ESPN.com reports."
     },
     {
       "player_id": "10871",
