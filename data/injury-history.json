@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T00:44:32.819Z",
+  "lastUpdated": "2026-12-31T19:14:25.320Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -12753,6 +12753,12 @@
           "date": "2026-12-30",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Out",
+          "team": "WAS"
         }
       ]
     },
@@ -20205,6 +20211,13 @@
           "date": "2026-12-29",
           "from": "Out",
           "to": "Questionable",
+          "detail": "Quadriceps",
+          "team": "WAS"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Out",
           "detail": "Quadriceps",
           "team": "WAS"
         }
