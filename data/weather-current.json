@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "lastUpdated": "2026-12-30T17:28:55.854Z",
+  "lastUpdated": "2026-12-31T02:13:36.825Z",
   "games": [
     {
       "game_id": "401873156",
@@ -24,8 +24,8 @@
       "weather": {
         "temp": 24,
         "wind": "7 mph N",
-        "conditions": "Slight Chance Rain And Snow",
-        "precipitation": "23%"
+        "conditions": "Chance Light Snow",
+        "precipitation": "33%"
       }
     },
     {
@@ -35,8 +35,8 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "0 to 10 mph NNW",
+        "temp": 46,
+        "wind": "0 to 15 mph NW",
         "conditions": "Mostly Clear",
         "precipitation": "2%"
       }
@@ -50,7 +50,7 @@
       "weather": {
         "temp": 48,
         "wind": "3 mph NNE",
-        "conditions": "Mostly Clear",
+        "conditions": "Clear",
         "precipitation": "0%"
       }
     },
@@ -61,8 +61,8 @@
       "stadium": "EverBank Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 46,
-        "wind": "2 mph W",
+        "temp": 48,
+        "wind": "3 mph NW",
         "conditions": "Mostly Clear",
         "precipitation": "0%"
       }
@@ -83,9 +83,9 @@
       "is_dome": false,
       "weather": {
         "temp": 42,
-        "wind": "3 to 8 mph NE",
+        "wind": "3 to 8 mph E",
         "conditions": "Mostly Sunny",
-        "precipitation": "1%"
+        "precipitation": "0%"
       }
     },
     {
@@ -117,9 +117,9 @@
       "is_dome": false,
       "weather": {
         "temp": 76,
-        "wind": "5 to 8 mph NE",
+        "wind": "3 to 8 mph NE",
         "conditions": "Sunny",
-        "precipitation": "2%"
+        "precipitation": "1%"
       }
     },
     {
@@ -131,8 +131,8 @@
       "weather": {
         "temp": 41,
         "wind": "7 to 10 mph N",
-        "conditions": "Slight Chance Light Snow then Sunny",
-        "precipitation": "15%"
+        "conditions": "Sunny",
+        "precipitation": "10%"
       }
     },
     {
@@ -142,7 +142,7 @@
       "stadium": "Bank of America Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 54,
+        "temp": 51,
         "wind": "5 mph NE",
         "conditions": "Mostly Sunny",
         "precipitation": "0%"
@@ -164,9 +164,9 @@
       "is_dome": false,
       "weather": {
         "temp": 46,
-        "wind": "10 to 15 mph ESE",
-        "conditions": "Partly Sunny",
-        "precipitation": "13%"
+        "wind": "10 to 15 mph SE",
+        "conditions": "Mostly Cloudy",
+        "precipitation": "9%"
       }
     },
     {
@@ -178,8 +178,8 @@
       "weather": {
         "temp": 58,
         "wind": "8 to 18 mph S",
-        "conditions": "Rain",
-        "precipitation": "98%"
+        "conditions": "Light Rain",
+        "precipitation": "99%"
       }
     },
     {
@@ -189,10 +189,10 @@
       "stadium": "Lambeau Field",
       "is_dome": false,
       "weather": {
-        "temp": 37,
-        "wind": "8 to 12 mph ESE",
+        "temp": 38,
+        "wind": "7 to 12 mph SE",
         "conditions": "Chance Light Rain",
-        "precipitation": "49%"
+        "precipitation": "33%"
       }
     }
   ]
