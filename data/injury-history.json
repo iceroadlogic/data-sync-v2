@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T20:39:34.504Z",
+  "lastUpdated": "2026-12-31T00:44:32.819Z",
   "recordedSince": "2025-10-03",
   "players": {
     "19": {
@@ -5680,6 +5680,13 @@
           "date": "2026-12-13",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Hip",
+          "team": "PIT"
         }
       ]
     },
@@ -9586,6 +9593,13 @@
           "date": "2026-01-02",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "BUF"
         }
       ]
     },
@@ -13615,6 +13629,19 @@
         }
       ]
     },
+    "6931": {
+      "name": "DeeJay Dallas",
+      "position": "RB",
+      "transitions": [
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Chest",
+          "team": "MIN"
+        }
+      ]
+    },
     "6945": {
       "name": "Antonio Gibson",
       "position": "RB",
@@ -14267,6 +14294,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "NYG"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -14544,6 +14576,13 @@
           "date": "2026-12-23",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Calf",
+          "team": "PHI"
         }
       ]
     },
@@ -15604,6 +15643,13 @@
           "date": "2026-12-25",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Foot",
+          "team": "ATL"
         }
       ]
     },
@@ -19823,6 +19869,19 @@
         }
       ]
     },
+    "8130": {
+      "name": "Trey McBride",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "ARI"
+        }
+      ]
+    },
     "8131": {
       "name": "Isaiah Likely",
       "position": "TE",
@@ -22707,6 +22766,11 @@
           "to": "Questionable",
           "detail": "Ankle",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -22852,6 +22916,13 @@
           "date": "2026-12-28",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Knee",
+          "team": "DAL"
         }
       ]
     },
@@ -24742,6 +24813,11 @@
           "to": "Questionable",
           "detail": "Hip",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -27062,6 +27138,11 @@
           "to": "Questionable",
           "detail": "Knee",
           "team": "ATL"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -28203,6 +28284,11 @@
           "to": "Questionable",
           "detail": "Neck",
           "team": "JAX"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Questionable",
+          "to": "Healthy"
         }
       ]
     },
@@ -29872,6 +29958,13 @@
           "date": "2026-01-26",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Suspended",
+          "detail": "Suspension",
+          "team": "LAR"
         }
       ]
     },
@@ -31281,6 +31374,13 @@
           "date": "2026-12-27",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Chest",
+          "team": "NE"
         }
       ]
     },
@@ -31950,6 +32050,13 @@
           "date": "2026-12-12",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Shoulder",
+          "team": "SEA"
         }
       ]
     },
@@ -33351,6 +33458,13 @@
           "date": "2026-11-23",
           "from": "Out",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "NO"
         }
       ]
     },
@@ -38324,6 +38438,13 @@
           "date": "2026-12-22",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ribs",
+          "team": "DET"
         }
       ]
     },
@@ -42492,6 +42613,13 @@
           "date": "2026-12-25",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Ankle",
+          "team": "MIA"
         }
       ]
     },
@@ -46419,6 +46547,13 @@
           "date": "2026-12-02",
           "from": "Questionable",
           "to": "Out",
+          "detail": "Shoulder - AC Joint",
+          "team": "NO"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Out",
+          "to": "IR",
           "detail": "Shoulder - AC Joint",
           "team": "NO"
         }
@@ -51177,6 +51312,13 @@
           "date": "2026-10-16",
           "from": "Questionable",
           "to": "Healthy"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Illness",
+          "team": "JAX"
         }
       ]
     },
@@ -51992,6 +52134,19 @@
           "from": "Healthy",
           "to": "Out",
           "team": "LAR"
+        }
+      ]
+    },
+    "13322": {
+      "name": "Sam Roush",
+      "position": "TE",
+      "transitions": [
+        {
+          "date": "2026-12-31",
+          "from": "Healthy",
+          "to": "Questionable",
+          "detail": "Abdomen",
+          "team": "CHI"
         }
       ]
     },
@@ -54976,6 +55131,13 @@
           "date": "2026-12-29",
           "from": "Out",
           "to": "Doubtful",
+          "detail": "Knee",
+          "team": "NO"
+        },
+        {
+          "date": "2026-12-31",
+          "from": "Doubtful",
+          "to": "Questionable",
           "detail": "Knee",
           "team": "NO"
         }

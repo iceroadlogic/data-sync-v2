@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-30T18:51:57.538Z",
+  "lastUpdated": "2026-12-31T00:44:32.819Z",
   "week": 17,
   "summary": {
-    "total_players": 797,
-    "ir": 112,
-    "suspended": 0
+    "total_players": 794,
+    "ir": 113,
+    "suspended": 1
   },
   "ir": [
     {
@@ -199,8 +199,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
     },
     {
       "player_id": "13353",
@@ -393,9 +393,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Knee - MCL",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "12735",
@@ -602,7 +602,7 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Heel",
-      "est_return_date": "2027-01-03",
+      "est_return_date": "2027-01-10",
       "injury_comment": "Colts head coach Shane Steichen said Tuesday that Pierce (heel) is \"progressing well\" but won't be ready to resume practicing in Week 16, Jake Arthur of Roundtable.io reports."
     },
     {
@@ -758,8 +758,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Hamstring",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "According to Sarah Barshop of ESPN.com, coach Sean McVay said Monday that it's \"less likely than likely\" Adams (hamstring) will be able to play against the Buccaneers on Sunday."
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, Adam Grosbard of The Orange County Register reports."
     },
     {
       "player_id": "10214",
@@ -941,7 +941,7 @@
       "injury_description": null,
       "injury_detail": "Biceps",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports."
+      "injury_comment": "Oliver (biceps, IR) was a full participant in Wednesday's practice."
     },
     {
       "player_id": "5859",
@@ -994,6 +994,19 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "12545",
+      "source_id": "4360689",
+      "player_name": "Tyler Shough",
+      "position": "QB",
+      "team_abbr": "NO",
+      "injury_status": "active",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Shoulder - AC Joint",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports."
     },
     {
       "player_id": "8230",
@@ -1071,7 +1084,7 @@
       "injury_description": null,
       "injury_detail": "Knee - Meniscus",
       "est_return_date": "2027-02-15",
-      "injury_comment": "Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is \"on schedule\" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports."
+      "injury_comment": "Giants head coach John Harbaugh said Wednesday that it would be a \"stretch\" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports."
     },
     {
       "player_id": "6699",
@@ -1227,7 +1240,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan told reporters Monday that the hope is that Stribling (ankle) is cleared to participate in Wednesday's practice, Harrison Rich of the San Francisco Chronicle reports."
+      "injury_comment": "Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports."
     },
     {
       "player_id": "8698",
@@ -1279,7 +1292,7 @@
       "injury_description": null,
       "injury_detail": "Knee - MCL",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports."
+      "injury_comment": "The Seahawks opened Holani's (knee) 21-day practice window Wednesday, John Boyle of the team's official site reports."
     },
     {
       "player_id": "5854",
@@ -1329,9 +1342,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Ankle",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "The Buccaneers placed Johnson (ankle) on injured reserve Wednesday."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "12540",
@@ -1368,9 +1381,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Undisclosed",
+      "injury_detail": "Thumb",
       "est_return_date": "2027-02-15",
-      "injury_comment": "The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports."
+      "injury_comment": "Martin-Robertson was placed on IR on Tuesday because of a fractured thumb, Jim Wyatt of the Titans' official site reports."
     },
     {
       "player_id": "8126",
@@ -1464,5 +1477,19 @@
       "injury_comment": null
     }
   ],
-  "suspended": []
+  "suspended": [
+    {
+      "player_id": "10857",
+      "source_id": "4259553",
+      "player_name": "Stetson Bennett IV",
+      "position": "QB",
+      "team_abbr": "LAR",
+      "injury_status": "news",
+      "injury_designation": "Suspension",
+      "injury_description": null,
+      "injury_detail": "Suspension",
+      "est_return_date": "2027-01-16",
+      "injury_comment": "The NFL announced Wednesday that Bennett has been suspended for the final two weeks of the 2026 regular season for violating the league's performance-enhancing substance policy, Greg Beacham of the Associated Press reports."
+    }
+  ]
 }
