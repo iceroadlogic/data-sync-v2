@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T07:41:58.280Z",
+  "generated": "2027-01-01T17:59:28.867Z",
   "unmatched_sleeper": [
     {
       "player_id": "138",
@@ -125,13 +125,6 @@
       "name": "Wyatt Houston",
       "position": "TE",
       "team": "CAR",
-      "ambiguous_espn_candidates": 0
-    },
-    {
-      "player_id": "4683",
-      "name": "Aaron Bailey",
-      "position": "QB",
-      "team": "BAL",
       "ambiguous_espn_candidates": 0
     },
     {
@@ -275,24 +268,10 @@
       "ambiguous_espn_candidates": 0
     },
     {
-      "player_id": "6847",
-      "name": "Devin Duvernay",
-      "position": "WR",
-      "team": "ARI",
-      "ambiguous_espn_candidates": 0
-    },
-    {
       "player_id": "6866",
       "name": "KJ Hill",
       "position": "WR",
       "team": "LAC",
-      "ambiguous_espn_candidates": 0
-    },
-    {
-      "player_id": "6964",
-      "name": "Sean McKeon",
-      "position": "TE",
-      "team": "IND",
       "ambiguous_espn_candidates": 0
     },
     {
@@ -345,13 +324,6 @@
       "ambiguous_espn_candidates": 0
     },
     {
-      "player_id": "7561",
-      "name": "Elijah Mitchell",
-      "position": "RB",
-      "team": "PHI",
-      "ambiguous_espn_candidates": 0
-    },
-    {
       "player_id": "7618",
       "name": "Micah Simon",
       "position": "WR",
@@ -380,6 +352,13 @@
       "ambiguous_espn_candidates": 0
     },
     {
+      "player_id": "8220",
+      "name": "Sincere McCormick",
+      "position": "RB",
+      "team": "SEA",
+      "ambiguous_espn_candidates": 0
+    },
+    {
       "player_id": "8223",
       "name": "Velus Jones Jr.",
       "position": "WR",
@@ -391,6 +370,13 @@
       "name": "Stone Smartt",
       "position": "TE",
       "team": "NO",
+      "ambiguous_espn_candidates": 0
+    },
+    {
+      "player_id": "8849",
+      "name": "Tanner Conner",
+      "position": "TE",
+      "team": "NE",
       "ambiguous_espn_candidates": 0
     },
     {
@@ -408,10 +394,10 @@
       "ambiguous_espn_candidates": 0
     },
     {
-      "player_id": "11257",
-      "name": "Shedrick Jackson",
-      "position": "WR",
-      "team": "ARI",
+      "player_id": "11186",
+      "name": "Carlos Washington Jr.",
+      "position": "RB",
+      "team": "MIA",
       "ambiguous_espn_candidates": 0
     },
     {
@@ -443,27 +429,6 @@
       "ambiguous_espn_candidates": 0
     },
     {
-      "player_id": "11748",
-      "name": "Bub Means",
-      "position": "WR",
-      "team": "ARI",
-      "ambiguous_espn_candidates": 0
-    },
-    {
-      "player_id": "12267",
-      "name": "Qadir Ismail",
-      "position": "WR",
-      "team": "CHI",
-      "ambiguous_espn_candidates": 0
-    },
-    {
-      "player_id": "12457",
-      "name": "Jaydon Blue",
-      "position": "RB",
-      "team": "PHI",
-      "ambiguous_espn_candidates": 0
-    },
-    {
       "player_id": "12656",
       "name": "Robbie Ouzts",
       "position": "RB",
@@ -492,6 +457,13 @@
       "ambiguous_espn_candidates": 0
     },
     {
+      "player_id": "13034",
+      "name": "Tyrone Broden",
+      "position": "WR",
+      "team": "SEA",
+      "ambiguous_espn_candidates": 0
+    },
+    {
       "player_id": "13433",
       "name": "Riley Nowakowski",
       "position": "RB",
@@ -514,9 +486,9 @@
     },
     {
       "player_id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "position": "RB",
-      "team": "NYG",
+      "team": "LAC",
       "ambiguous_espn_candidates": 0
     },
     {
@@ -548,16 +520,10 @@
       "team": "ARI"
     },
     {
-      "espn_id": "4379769",
-      "name": "Qadir Ismail",
+      "espn_id": "4044144",
+      "name": "Kenny Yeboah",
       "position": "TE",
-      "team": "CHI"
-    },
-    {
-      "espn_id": "4690070",
-      "name": "Mitchell Tinsley",
-      "position": "WR",
-      "team": "CIN"
+      "team": "ARI"
     },
     {
       "espn_id": "3116136",
@@ -590,22 +556,22 @@
       "team": "JAX"
     },
     {
-      "espn_id": "3138744",
-      "name": "Chris Myarick",
+      "espn_id": "4691889",
+      "name": "Greg Desrosiers Jr.",
+      "position": "RB",
+      "team": "LAC"
+    },
+    {
+      "espn_id": "4687486",
+      "name": "Matt Lauter",
       "position": "TE",
-      "team": "LV"
+      "team": "MIN"
     },
     {
       "espn_id": "4426990",
       "name": "Jalen Moreno-Cropper",
       "position": "WR",
       "team": "NO"
-    },
-    {
-      "espn_id": "4691889",
-      "name": "Greg Desrosiers Jr.",
-      "position": "RB",
-      "team": "NYG"
     },
     {
       "espn_id": "4430185",
@@ -626,14 +592,14 @@
       "team": "NYJ"
     },
     {
-      "espn_id": "5192448",
-      "name": "Cole Burgess",
+      "espn_id": "4361426",
+      "name": "Justin Shorter",
       "position": "WR",
-      "team": "PIT"
+      "team": "PHI"
     },
     {
-      "espn_id": "3051738",
-      "name": "Marquez Valdes-Scantling",
+      "espn_id": "5192448",
+      "name": "Cole Burgess",
       "position": "WR",
       "team": "PIT"
     },
@@ -660,13 +626,7 @@
       "name": "Garrett Greene",
       "position": "WR",
       "team": "TB"
-    },
-    {
-      "espn_id": "4689988",
-      "name": "Jason Brownlee",
-      "position": "WR",
-      "team": "TEN"
     }
   ],
-  "unmatched_espn_total": 22
+  "unmatched_espn_total": 20
 }
