@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T19:14:25.320Z",
+  "lastUpdated": "2027-01-01T01:00:53.486Z",
   "week": 17,
   "summary": {
-    "total_players": 794,
-    "ir": 113,
+    "total_players": 797,
+    "ir": 115,
     "suspended": 1
   },
   "ir": [
@@ -354,9 +354,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Collarbone",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "ir"
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "8800",
@@ -396,6 +396,32 @@
       "injury_detail": null,
       "est_return_date": null,
       "injury_comment": null
+    },
+    {
+      "player_id": "10225",
+      "source_id": "4426485",
+      "player_name": "Jonathan Mingo",
+      "position": "WR",
+      "team_abbr": "DAL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports."
+    },
+    {
+      "player_id": "10871",
+      "source_id": "4372096",
+      "player_name": "Luke Schoonmaker",
+      "position": "TE",
+      "team_abbr": "DAL",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Ankle",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports."
     },
     {
       "player_id": "12735",
@@ -967,7 +993,7 @@
       "injury_description": null,
       "injury_detail": "Illness",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports."
+      "injury_comment": "Henderson (illness) remained sidelined at practice Thursday."
     },
     {
       "player_id": "11371",
@@ -1240,7 +1266,7 @@
       "injury_description": null,
       "injury_detail": "Ankle",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Head coach Kyle Shanahan said Stribling's (ankle) 21-day practice window is opening Wednesday, David Lombardi of SFStandard.com reports."
+      "injury_comment": "Stribling (ankle) practiced in a limited capacity Thursday."
     },
     {
       "player_id": "8698",
