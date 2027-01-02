@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T19:14:20.848Z",
+  "lastUpdated": "2027-01-02T00:59:29.353Z",
   "week": 17,
   "summary": {
-    "total_players": 797,
-    "ir": 115,
+    "total_players": 800,
+    "ir": 117,
     "suspended": 1
   },
   "ir": [
@@ -146,9 +146,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": "Thumb",
-      "est_return_date": "2027-02-15",
-      "injury_comment": "Jackson (thumb) will not play in Baltimore's final two games of the 2026 season, Brian Wacker of The Baltimore Sun reports."
+      "injury_detail": null,
+      "est_return_date": null,
+      "injury_comment": null
     },
     {
       "player_id": "5008",
@@ -302,9 +302,9 @@
       "injury_status": "day-to-day",
       "injury_designation": "Injured Reserve",
       "injury_description": null,
-      "injury_detail": null,
-      "est_return_date": null,
-      "injury_comment": null
+      "injury_detail": "Thumb",
+      "est_return_date": "2027-01-03",
+      "injury_comment": "Scott (thumb) is listed as questionable for Sunday's game against the Lions."
     },
     {
       "player_id": "11592",
@@ -580,6 +580,19 @@
       "injury_comment": null
     },
     {
+      "player_id": "11320",
+      "source_id": "4372716",
+      "player_name": "Nikko Remigio",
+      "position": "WR",
+      "team_abbr": "HOU",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Concussion",
+      "est_return_date": "2027-02-15",
+      "injury_comment": "Remigio (concussion) didn't practice Thursday."
+    },
+    {
       "player_id": "10220",
       "source_id": "4362523",
       "player_name": "Will Mallory",
@@ -785,7 +798,7 @@
       "injury_description": null,
       "injury_detail": "Hamstring",
       "est_return_date": "2027-01-10",
-      "injury_comment": "Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, Adam Grosbard of The Orange County Register reports."
+      "injury_comment": "Adams (hamstring) has been ruled out for Sunday's game against the Buccaneers, Brianna Dix of the Buccaneers&#39; official site reports."
     },
     {
       "player_id": "10214",
@@ -967,7 +980,7 @@
       "injury_description": null,
       "injury_detail": "Biceps",
       "est_return_date": "2027-01-03",
-      "injury_comment": "Oliver (biceps, IR) was a full participant in Wednesday's practice."
+      "injury_comment": "Oliver (biceps) is listed as questionable for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports."
     },
     {
       "player_id": "5859",
@@ -1111,6 +1124,19 @@
       "injury_detail": "Knee - Meniscus",
       "est_return_date": "2027-02-15",
       "injury_comment": "Giants head coach John Harbaugh said Wednesday that it would be a \"stretch\" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports."
+    },
+    {
+      "player_id": "11565",
+      "source_id": "4433970",
+      "player_name": "J.J. McCarthy",
+      "position": "QB",
+      "team_abbr": "NYG",
+      "injury_status": "day-to-day",
+      "injury_designation": "Injured Reserve",
+      "injury_description": null,
+      "injury_detail": "Thumb",
+      "est_return_date": "2027-01-31",
+      "injury_comment": "McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports."
     },
     {
       "player_id": "6699",
@@ -1265,8 +1291,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Ankle",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Stribling (ankle) practiced in a limited capacity Thursday."
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports."
     },
     {
       "player_id": "8698",
@@ -1317,8 +1343,8 @@
       "injury_designation": "Injured Reserve",
       "injury_description": null,
       "injury_detail": "Knee - MCL",
-      "est_return_date": "2027-01-03",
-      "injury_comment": "Holani (knee) fully participated in practice Wednesday, John Boyle of the Seahawks' official site reports."
+      "est_return_date": "2027-01-10",
+      "injury_comment": "Holani (knee) has been ruled out for Sunday's game at Carolina, Bob Condotta of The Seattle Times reports."
     },
     {
       "player_id": "5854",
