@@ -1,6 +1,6 @@
 {
   "week": 17,
-  "lastUpdated": "2027-01-01T17:57:37.904Z",
+  "lastUpdated": "2027-01-02T02:27:25.750Z",
   "games": [
     {
       "game_id": "401873156",
@@ -9,8 +9,8 @@
       "stadium": "Paycor Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "5 mph SW",
+        "temp": 33,
+        "wind": "2 mph N",
         "conditions": "Mostly Cloudy",
         "precipitation": "2%"
       }
@@ -22,10 +22,10 @@
       "stadium": "Gillette Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 22,
-        "wind": "7 mph N",
-        "conditions": "Slight Chance Light Snow",
-        "precipitation": "15%"
+        "temp": 24,
+        "wind": "8 mph N",
+        "conditions": "Partly Cloudy",
+        "precipitation": "8%"
       }
     },
     {
@@ -35,10 +35,10 @@
       "stadium": "SoFi Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 46,
-        "wind": "5 to 10 mph NW",
+        "temp": 45,
+        "wind": "5 to 10 mph N",
         "conditions": "Partly Cloudy",
-        "precipitation": "0%"
+        "precipitation": "3%"
       }
     },
     {
@@ -61,10 +61,10 @@
       "stadium": "EverBank Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 47,
-        "wind": "5 to 9 mph NW",
+        "temp": 51,
+        "wind": "2 to 8 mph NW",
         "conditions": "Partly Cloudy",
-        "precipitation": "1%"
+        "precipitation": "0%"
       }
     },
     {
@@ -103,10 +103,10 @@
       "stadium": "Nissan Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 60,
+        "temp": 59,
         "wind": "5 to 10 mph ESE",
         "conditions": "Mostly Cloudy",
-        "precipitation": "14%"
+        "precipitation": "7%"
       }
     },
     {
@@ -116,10 +116,10 @@
       "stadium": "Hard Rock Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 73,
-        "wind": "6 mph NE",
+        "temp": 72,
+        "wind": "7 mph N",
         "conditions": "Sunny",
-        "precipitation": "0%"
+        "precipitation": "1%"
       }
     },
     {
@@ -129,7 +129,7 @@
       "stadium": "MetLife Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 41,
+        "temp": 40,
         "wind": "12 mph N",
         "conditions": "Sunny",
         "precipitation": "0%"
@@ -143,7 +143,7 @@
       "is_dome": false,
       "weather": {
         "temp": 51,
-        "wind": "3 mph NE",
+        "wind": "5 mph NNE",
         "conditions": "Sunny",
         "precipitation": "0%"
       }
@@ -176,8 +176,8 @@
       "stadium": "Levi's Stadium",
       "is_dome": false,
       "weather": {
-        "temp": 59,
-        "wind": "5 to 16 mph S",
+        "temp": 58,
+        "wind": "6 to 18 mph SSW",
         "conditions": "Rain",
         "precipitation": "100%"
       }
@@ -189,10 +189,10 @@
       "stadium": "Lambeau Field",
       "is_dome": false,
       "weather": {
-        "temp": 40,
+        "temp": 39,
         "wind": "5 to 12 mph S",
         "conditions": "Slight Chance Light Rain then Mostly Cloudy",
-        "precipitation": "16%"
+        "precipitation": "15%"
       }
     }
   ]
